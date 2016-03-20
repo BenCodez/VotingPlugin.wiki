@@ -6,7 +6,7 @@ Adding a VoteSite:
 Configure votifier if not done so (very important)
 Cast a vote and in console (or log) you will see it will say unregistered site - if not registered in config (and received a vote from "SiteHere") - This is the Site that must be added, see below.
 Now in VoteSites.yml add:
-[SPOILER="Basic VoteSite"][CODE]VoteSites:
+VoteSites:
   # SiteName (Can be anything, just don't have 2 the same name)
   PMC:
     # The serviceName from the vote, has to be correct to work correctly
@@ -19,13 +19,13 @@ Configuring Rewards:
 Money:
 Can give money directly if vault is installed
 Another option is to use commands to give money, see below
-[SPOILER="Money Example"][CODE]# Example gives $500 to player, set to 0 for none (Requires vault)
-VoteSites:
-  PMC:
-    Money: 500[/CODE][/SPOILER]
+`# Example gives 00 to player, set to 0 for none (Requires vault)`
+`VoteSites:`
+  `PMC:`
+    `Money: 500`
 Items:
 Can have a name, lore, enchants
-[SPOILER="Items Example"]
+
 [CODE]# Voting sites - Example gives 1 diamond with name and lore specified
 VoteSites:
   # SiteName (Can be anything, just don't have 2 the same name)
