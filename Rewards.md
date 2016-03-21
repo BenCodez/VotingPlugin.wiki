@@ -3,11 +3,12 @@
 
 ### Money:
 #### * Can give money directly if vault is installed
-#### * Another option is to use commands to give money
+#### * Another option is to use commands to give money if you wish
 
 *** Money Example
 
     # Example gives $500 to player, set to 0 for none (Requires vault)
+    # You could also use a command
     VoteSites:
       PMC:
         Money: 500
