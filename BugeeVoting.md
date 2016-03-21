@@ -1,0 +1,11 @@
+### Wanna have players rewarded on multiple servers on one vote? Here's how!  
+
+##### 1. Make sure this plugin is installed on all the servers you want players to recieve votes on
+##### 2. Make sure votifier is linked to one of these servers
+##### 3. Now in the Config.yml of the server that is linked to votifier, set sendbungeevotes to true (sendbungeevotes: true)
+##### 4. On all the other servers have recievbuneevotes set to true (recievebungeevotes: true)
+##### 5. Now finally make sure bungeeport is the same on all servers (1335 by default, change this if you run into port already taken issues, etc)
+##### 6. Restart servers (not just /av reload)
+##### 7. Vote and watch players get rewarded on multiple servers! 
+
+#### If you run into issues, leave them in the issues section (or on spigot page)
