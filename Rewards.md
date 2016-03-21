@@ -13,7 +13,7 @@
       PMC:
         Money: 500
 ### Items:
-####* Can have a name, lore, enchants
+####* Can have a name, lore, enchants, chance to give item
 
 *** Item Example
 
