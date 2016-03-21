@@ -1,3 +1,9 @@
+## Requirements:
+### - Votifier
+### - Java 8
+### - Vault (Optional)
+
+## Installing
 #### 1. Download from [spigot](https://www.spigotmc.org/resources/votingplugin.15358/)
 #### 2. Add jar to to plugins folder
 #### 3. Restart server
