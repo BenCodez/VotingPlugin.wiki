@@ -63,5 +63,3 @@
           # Player commands
           Player:
           - 'vote total'
-
-#### Using the same layout in BonusReward.yml
