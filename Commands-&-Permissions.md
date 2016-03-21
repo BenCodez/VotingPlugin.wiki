@@ -24,4 +24,4 @@
 - /av sites [site] - See list of sites and site info
 - /av reset top - Reset top voter
 
-Premissions found [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/plugin.yml)
+## Premissions found [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/plugin.yml)
