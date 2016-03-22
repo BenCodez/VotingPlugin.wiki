@@ -2,9 +2,9 @@
 #### [] = optional
 #### () = needed
 
-## Aliases:
+## Aliases:  
 - /vote, /v
-- /adminvote, /av
+- /adminvote, /av  
 
 - /v - list vote urls (from config)
 - /v next [player] - See your next vote
