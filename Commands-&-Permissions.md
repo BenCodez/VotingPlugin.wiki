@@ -15,8 +15,9 @@
 - /v info [player] - See player info
 - /v today [page] - See who voted today
 - /av help - See admin command help
-- /av vote (player) (votesite) - manually trigger a vote
+- /av vote (player) (votesite) - manually trigger a vote on this server only
 - /av bungeevote (player) (votesite) - manually send a bungee vote
+- /av globalvote (player) (votesite) - manually trigger a bungee vote and a server vote
 - /av uuid (player) - See players uui
 - /av reload - Reload configs
 - /av settotal (player) (sitename) - See players total votes
