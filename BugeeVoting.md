@@ -8,4 +8,7 @@
 ##### 6. Restart servers (not just /av reload)
 ##### 7. Vote and watch players get rewarded on multiple servers! 
 
+
+#### You could also get any plugin that allows bungee voting as well, as long as it triggers the same votifier event it will work
+
 #### If you run into issues, leave them in the issues section (or on spigot page)
