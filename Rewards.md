@@ -56,9 +56,9 @@
       Player:
       - 'vote total'
 
-*** ChanceRewards
-#### * No commands current to set these, manual for now!
-
+### ChanceRewards
+#### * No commands currently to set these, manual for now!
+***  
     # Rewards to give based on a chance
     # Can use the same rewards as above
     # Follows same rules
