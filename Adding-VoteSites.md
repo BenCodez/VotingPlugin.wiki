@@ -1,6 +1,6 @@
 See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/VoteSites.yml)
 
-**Note: This is for version 3.0+, so just copying and pasting won't work!**
+**Note: This is for version 3.0+, so just copying and pasting won't work for older versions, as it is different!**
 
 Adding a VoteSite:
 * Configure votifier if not done so (very important)
