@@ -57,8 +57,7 @@
       - 'vote total'
 
 ### ChanceRewards
-#### * No commands currently to set these, manual for now!
-***  
+#### * You can use commands to set these to
     # Rewards to give based on a chance
     # Can use the same rewards as above
     # Follows same rules
