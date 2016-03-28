@@ -3,7 +3,7 @@
 ##### 1. Make sure this plugin is installed on all the servers you want players to recieve votes on
 ##### 2. Make sure votifier is linked to one of these servers
 ##### 3. Now in the BungeeVoting.yml of the server that is linked to votifier, set SendBungeeVotes to true (SendBungeeVotes: true)
-##### 4. On all the other servers have RecieveBuneeVotes set to true (RecieveBungeeVotes: true)
+##### 4. On all the other servers have RecieveBuneeVotes set to true (RecieveBungeeVotes: true), and copy settings like VoteSites, BonusRewards over to other servers as well
 ##### 5. Now finally make sure RecievePort is the same as one of the send ports on your main server with send votes on and make sure your SendPorts (atleast one of them) are the same as your RecievePort on the other servers (1335 by default, change this if you run into port already taken issues, etc)
 ##### 6. Restart servers (not just /av reload)
 ##### 7. Vote and watch players get rewarded on multiple servers! 
