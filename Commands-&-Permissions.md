@@ -3,9 +3,9 @@
 #### () = needed
 
 ## Aliases:  
-- /vote, /v  
-- /adminvote, /av  
-  
+- /vote, /v
+- /adminvote, /av
+
 - /v - list vote urls (from config)
 - /v next [player] - See your next vote
 - /v total [player/All] - See total votes
