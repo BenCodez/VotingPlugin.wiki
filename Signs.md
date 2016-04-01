@@ -12,5 +12,5 @@ Line 3: All/VoteSiteName
 ## Heads:  
 ![Heads](http://imgur.com/XF4LqES.png)
 
-## 3x3 Cube of heads (Center of cube is sign, max size, as sign by first head)
+## 3x3 Cube of heads (Center of cube is sign, max size, as shown by first head)
 ![3x3 Cube of heads](http://imgur.com/RNVPNJv.png)
