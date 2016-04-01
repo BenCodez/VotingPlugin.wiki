@@ -3,9 +3,9 @@
 #### () = needed
 
 ## Aliases:  
-- /vote, /v
+- /vote, /v  
 - /adminvote, /av  
-
+  
 - /v - list vote urls (from config)
 - /v next [player] - See your next vote
 - /v total [player/All] - See total votes
@@ -49,5 +49,7 @@
 - /adminvote Config SetBroadcastVote (true/false) - Set broadcastvote
 - /adminvote Config SetUpdateReminder (true/false) - Set updatereminder
 - /adminvote Config SetAllowUnjoined (true/false) - Set allowunjoined
+- /adminvote Config SetDisableTopVoterAwards (true/false) - Set disabletopvoterawards
+- /adminvote ServerData SetPrevMonth - Set prevmonth, DO NOT USE
 
 ## Premissions found [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/plugin.yml)
