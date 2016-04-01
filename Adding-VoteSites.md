@@ -13,9 +13,9 @@ Now run /av VoteSites (SiteName) create - This will create a file in VoteSites f
 
 *** All Together, using rewards example from above
 
-    Site: 'PlanetMinecraft.com'
+    ServiceSite: 'PlanetMinecraft.com'
     VoteURL: 'link to vote URL here, used in /vote'
-    votedelay: 24
+    VoteDelay: 24
     Money: 500
     Items:
       Diamond:
@@ -37,9 +37,9 @@ Now run /av VoteSites (SiteName) create - This will create a file in VoteSites f
 
 *** Basic Example: No Commands, No lore/name on items, No chance rewards
 
-    Site: 'PlanetMinecraft.com'
+    ServiceSite: 'PlanetMinecraft.com'
     VoteURL: 'link to vote URL here, used in /vote'
-    votedelay: 24
+    VoteDelay: 24
     Money: 500
     Items:
       Diamond:
