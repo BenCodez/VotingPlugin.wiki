@@ -62,14 +62,16 @@
     # Can use the same rewards as above
     # Follows same rules
     ChanceReward:
-      # Chance out of 1000
-      # Must be an integer
-      Chance: 40
-      Items:
-        ID: 264
-        Data: 0
-        Amount: 1
-      Money: 1000
-      Commands:
-        Console:
-        - 'say %player% was lucky'
+      # Can have more than 1 reward, works just like items above
+      reward1:
+        # Chance out of 1000
+        # Must be an integer
+        Chance: 40
+        Items:
+          ID: 264
+          Data: 0
+          Amount: 1
+        Money: 1000
+        Commands:
+          Console:
+          - 'say %player% was lucky'
