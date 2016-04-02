@@ -46,6 +46,7 @@
 #### * Add ingame with /av VoteSites (SiteName) AddCommandPlayer/AddCommandConsole (CMD) - Command with the / (or /av BonusReward AddCommandPlayer/AddCommandConsole (CMD))
 
 *** Command Example
+
     # Commands to run on vote (when player is online)
     # use %player% for the player's name
     Commands:
