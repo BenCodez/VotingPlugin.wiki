@@ -1,7 +1,7 @@
 ### VoteSites and BonusRewards follow the same rules for rewards
 #### Different possible rewards are Items, Money, Commands
 
-#### New in 3.0: Set rewards with commands
+#### New in 3.0: Set rewards with [commands](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)
 
 ### Money:
 #### * Can give money directly if vault is installed
