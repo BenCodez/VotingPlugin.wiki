@@ -4,7 +4,9 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
 
 Adding a VoteSite:
 * Configure votifier if not done so (very important)
-* Cast a vote and in console (or log) you will see it will say unregistered site - if not registered in config (and received a vote from "SiteHere") - This is the Site that must be added, see below. In newer versions, the vote site file will be auto generated. Or manually generate it by runnin g/av VoteSites (SiteName) create.
+* Cast a vote and in console (or log) you will see it will say unregistered site - if not registered in config (and received a vote from "SiteHere") - This is the Site that must be added. 
+ 
+**Note:** In newer versions, the vote site file will be auto generated. Or manually generate it by running /av VoteSites (SiteName) create.
 
 ### [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)
 
