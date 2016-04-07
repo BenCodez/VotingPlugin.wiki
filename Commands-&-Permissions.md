@@ -6,7 +6,7 @@
 - /vote, /v
 - /adminvote, /av
 
-- /v - list vote urls (from config)
+- /v - list vote urls
 - /v next [player] - See your next vote
 - /v total [player/All] - See total votes
 - /v last [player] - See last votes
@@ -30,21 +30,21 @@
 - /adminvote VoteSite (SiteName) SetVoteDelay (Delay) - Set votesite votedelay
 - /adminvote VoteSite (SiteName) AddCommandPlayer (Command) - Add player command to votesite
 - /adminvote VoteSite (SiteName) AddCommandConsole (Command) - Add console command to votesite
-- /adminvote VoteSite (SiteName) AddExtraRewardItem (Item) - Add ExtraReward item in hand to votesite
-- /adminvote VoteSite (SiteName) SetExtraRewardMoney (Money) - Set ExtraReward money for votesite
-- /adminvote VoteSite (SiteName) SetExtraRewardChance (Chance) - Set ExtraReward chance
-- /adminvote VoteSite (SiteName) AddExtraRewardCommandPlayer (Command) - Add ExtraReward player command to votesite
-- /adminvote VoteSite (SiteName) AddExtraRewardCommandConsole (Command) - Add ExtraReward console command to votesite
+- /adminvote VoteSite (SiteName) AddExtraRewardItem (Reward) (Item) - Add ExtraReward item in hand to votesite
+- /adminvote VoteSite (SiteName) SetExtraRewardMoney (Reward) (Money) - Set ExtraReward money for votesite
+- /adminvote VoteSite (SiteName) SetExtraRewardChance (Reward) (Chance) - Set ExtraReward chance
+- /adminvote VoteSite (SiteName) AddExtraRewardCommandPlayer (Reward) (Command) - Add ExtraReward player command to votesite
+- /adminvote VoteSite (SiteName) AddExtraRewardCommandConsole (Reward) (Command) - Add ExtraReward console command to votesite
 - /adminvote BonusReward AddItem (Item) - Add item in hand
 - /adminvote BonusReward SetMoney (Money) - Set money
 - /adminvote BonusReward SetGiveBonusReward (Disabled) - Set bonus reward enabled
 - /adminvote BonusReward AddCommandPlayer (Command) - Add player command
 - /adminvote BonusReward AddCommandConsole (Command) - Add console command
-- /adminvote BonusReward AddExtraRewardItem (Item) - Add ExtraReward item in hand
-- /adminvote BonusReward SetExtraRewardMoney (Money) - Set ExtraReward money
-- /adminvote BonusReward SetExtraRewardChance (Chance) - Set ExtraReward chance
-- /adminvote BonusReward AddExtraRewardCommandPlayer (Command) - Add ExtraReward player command
-- /adminvote BonusReward AddExtraRewardCommandConsole (Command) - Add ExtraReward console command
+- /adminvote BonusReward AddExtraRewardItem (Reward) (Item) - Add ExtraReward item in hand
+- /adminvote BonusReward SetExtraRewardMoney (Reward) (Money) - Set ExtraReward money
+- /adminvote BonusReward SetExtraRewardChance (Reward) (Chance) - Set ExtraReward chance
+- /adminvote BonusReward AddExtraRewardCommandPlayer (Reward) (Command) - Add ExtraReward player command
+- /adminvote BonusReward AddExtraRewardCommandConsole (Reward) (Command) - Add ExtraReward console command
 - /adminvote Config SetDebug (true/false) - Set debug
 - /adminvote Config SetBroadcastVote (true/false) - Set broadcastvote
 - /adminvote Config SetUpdateReminder (true/false) - Set updatereminder
