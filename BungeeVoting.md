@@ -1,5 +1,7 @@
 ### Wanna have players rewarded on multiple servers on one vote? Here's how!  
 
+#### NOTE: Servers must be on the same host! You may run into problems if that is not the case.
+
 ##### 1. Make sure this plugin is installed on all the servers you want players to recieve votes on
 ##### 2. Make sure votifier is linked to one of these servers
 ##### 3. Now in the BungeeVoting.yml of the server that is linked to votifier, set SendBungeeVotes to true (SendBungeeVotes: true)
