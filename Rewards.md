@@ -57,12 +57,12 @@
       Player:
       - 'vote total'
 
-### ChanceRewards
+### ExtraRewards
 #### * You can use commands to set these to
     # Rewards to give based on a chance
     # Can use the same rewards as above
     # Follows same rules
-    ChanceReward:
+    ExtraReward:
       # Can have more than 1 reward, works just like items above
       reward1:
         # Chance out of 1000
