@@ -1,6 +1,6 @@
 ### Wanna have players rewarded on multiple servers on one vote? Here's how!  
 
-#### NOTE: Servers must be on the same host! You may run into problems if that is not the case.
+#### NOTE: Version 3.3+ adds support for servers on different hosts, older versions will require servers to be on the same host.
 
 ##### 1. Make sure this plugin is installed on all the servers you want players to recieve votes on
 ##### 2. Make sure votifier is linked to one of these servers
