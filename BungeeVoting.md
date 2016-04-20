@@ -1,5 +1,7 @@
 ### Wanna have players rewarded on multiple servers on one vote? Here's how!  
 
+### This is for the basic version of BungeeVoting (which means servers must be on same host), advanced version is for advanced users only.
+
 #### NOTE: Version 3.3+ adds support for servers on different hosts, older versions will require servers to be on the same host.
 
 ##### 1. Make sure this plugin is installed on all the servers you want players to recieve votes on
