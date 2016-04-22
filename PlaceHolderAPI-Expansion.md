@@ -1,5 +1,5 @@
-There is a placeholderapi expansion available to be downloaded on the expansion cloud of the plugin [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). List of placeholders below.
+####There is a placeholderapi expansion available to be downloaded on the expansion cloud of the plugin [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). List of placeholders below.
 
-PlaceHolders:  
+####PlaceHolders:  
 %VotingPlugin_CanVote% - Returns true/false  
 %VotingPlugin_Total%  - Returns total votes  
