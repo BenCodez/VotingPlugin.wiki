@@ -3,3 +3,4 @@
 ####PlaceHolders:  
 %VotingPlugin_CanVote% - Returns true/false  
 %VotingPlugin_Total%  - Returns total votes  
+%VotingPlugin_Total_SITENAME% - Returns total votes for site, or nothing if site does not exist
