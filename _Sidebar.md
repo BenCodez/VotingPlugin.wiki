@@ -1,6 +1,6 @@
 [Home](https://github.com/Ben12345rocks/VotingPlugin/wiki)  
 [Installing & Requirements](https://github.com/Ben12345rocks/VotingPlugin/wiki/Installing-&-Requirements)  
-[Setup](https://github.com/Ben12345rocks/VotingPlugin/wiki/Setting-Up)
+[Setup](https://github.com/Ben12345rocks/VotingPlugin/wiki/Setting-Up)  
 [Adding VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites)  
 [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)  
 [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
