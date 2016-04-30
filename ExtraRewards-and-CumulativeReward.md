@@ -1,4 +1,4 @@
-ExtraRewards are more of an advanced reward section, having the ability to do rewards based on chance and/or permissions. Can use the standard rewards. You can use commands to set these for the most part. Default example in Example.yml below:
+ExtraRewards are more of an advanced reward section, having the ability to do rewards based on chance, permissions, and more. Can use the standard rewards as well. You can use commands to set these for the most part. Default example in Example.yml below:
 
     ExtraReward:
       Reward1:
@@ -20,7 +20,7 @@ ExtraRewards are more of an advanced reward section, having the ability to do re
           Console:
           - 'say %player% was lucky'
 
-CumulativeReward is an award which will be given on certain number of votes per vote site. Can use the standard rewards. No Commands to set these. Default Example.yml below:
+CumulativeReward is an award which will be given on certain number of votes per vote site. In the example below, the player will get that reward for every 20 times he votes on that site. Can use the standard rewards. No Commands to set these. Default Example.yml below:
 
     CumulativeReward:
       Votes: 20
