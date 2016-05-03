@@ -1,5 +1,7 @@
 # Future Versions:
 ##3.3.3:
+Planned:
+- [#49](https://github.com/Ben12345rocks/VotingPlugin/issues/49)
 - Bug fixes
 
 ##3.4:
