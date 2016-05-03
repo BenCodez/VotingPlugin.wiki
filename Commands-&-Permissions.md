@@ -52,4 +52,4 @@
 - /adminvote Config SetDisableTopVoterAwards (true/false) - Set disabletopvoterawards
 - /adminvote ServerData SetPrevMonth - Set prevmonth, DO NOT USE
 
-## Premissions found [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/plugin.yml)
+## Premissions found [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/plugin.yml#L37)
