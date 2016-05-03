@@ -15,9 +15,9 @@
 - /v info [player] - See player info
 - /v today [page] - See who voted today
 - /adminvote help - See this page
-- /adminvote vote (player) (sitename) - Trigger server only vote
+- /adminvote vote (player) (sitename) - Trigger vote
 - /adminvote bungeevote (player) (sitename) - Trigger bungee only vote
-- /adminvote globalvote (player) (sitename) - Trigger server and bungee vote
+- /adminvote servervote (player) (sitename) - Trigger server only vote
 - /adminvote settotal (player) (sitename) (amount) - Set total votes of a player on votesite
 - /adminvote reload - Reload the plugin
 - /adminvote uuid (playername) - See uuid of player
