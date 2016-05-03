@@ -1,8 +1,9 @@
 # Future Versions:
 ##3.3.3:
 Change Log:
-- [#49](https://github.com/Ben12345rocks/VotingPlugin/issues/49)
-Planned:
+- [#49](https://github.com/Ben12345rocks/VotingPlugin/issues/49)  
+
+Planned:  
 - Reward per world
 - Bug fixes
 
