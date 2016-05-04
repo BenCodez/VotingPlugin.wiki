@@ -1,4 +1,4 @@
-This page is how the basic reward section works on votesites and bonus rewards.
+This page is how the basic reward section works on votesites and bonus rewards. This is recommended if you not an advanced user.
 
 #### Money:
 * Can give money directly if vault is installed (or use commands)
