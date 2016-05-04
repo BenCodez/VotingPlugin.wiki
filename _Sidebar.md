@@ -6,9 +6,9 @@
 - [Basic Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Basic-Rewards)
 - [ExtraRewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/ExtraRewards)
 - [CumulativeReward](https://github.com/Ben12345rocks/VotingPlugin/wiki/CumulativeReward)
+- [Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards) 
 
 [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
-[Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards)  
 [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
 [BungeeVoting](https://github.com/Ben12345rocks/VotingPlugin/wiki/BungeeVoting)   
 [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
