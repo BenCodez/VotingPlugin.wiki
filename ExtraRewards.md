@@ -1,4 +1,4 @@
-ExtraRewards are more of an advanced reward section, having the ability to do rewards based on chance, permissions, and more. Can use the standard rewards as well. You can use commands to set these for the most part. Default example in Example.yml below:
+ExtraRewards are more of an advanced reward section, having the ability to do rewards based on chance, permissions, and more. Can use the standard rewards as well. Most things can be set with commands ingame. Default example in Example.yml below:
 
     ExtraReward:
       Reward1:
