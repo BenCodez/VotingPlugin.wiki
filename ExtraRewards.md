@@ -5,6 +5,8 @@ ExtraRewards are more of an advanced reward section, having the ability to do re
         Chance: 40
         # for default example
         Permission: 'Reward1'
+        # World to give reward 
+        World: 'world'
         Items:
           Diamond:
             ID: 264
