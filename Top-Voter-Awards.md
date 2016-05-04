@@ -1,4 +1,4 @@
-### Give top voter awards to top voters. These are given automaticly on month change.
+### Give top voter awards to top voters. These are given automaticly on month change in current time zone.
 
 ####Basic Example:
 
