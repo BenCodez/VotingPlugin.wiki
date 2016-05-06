@@ -3,7 +3,7 @@
 Change Log:
 - Many, many bug fixes
 
-3.4:
+3.4:  
 Planned:
 - Fix problems with editing 2 files at the same time, etc
 
