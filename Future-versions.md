@@ -1,8 +1,7 @@
 ### Future Versions:
 ####3.3.5:
 Change Log:
-- Fix min/max amounts of money and items (for votesites)
-- Option to disable async reloads
+- Many, many bug fixes
 
 3.4:
 Planned:
