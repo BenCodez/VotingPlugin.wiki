@@ -7,6 +7,7 @@ Planned:
 - /vote gui?
 - bungeevote rewrite
 - vote help title in Format.yml
+- view voting rewards
 
 
 #### Message me what you want added!
