@@ -9,6 +9,7 @@ Planned:
 - vote help title in Format.yml
 - view voting rewards
 - change when top voter awards are given
+- vote reminding not working when player has not voted before
 
 
 #### Message me what you want added!
