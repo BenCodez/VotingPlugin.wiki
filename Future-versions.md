@@ -6,6 +6,7 @@ Change Log:
 Planned:
 - /vote gui?
 - bungeevote rewrite
+- vote help title in Format.yml
 
 
 #### Message me what you want added!
