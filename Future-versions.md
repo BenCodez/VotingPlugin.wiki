@@ -8,6 +8,7 @@ Planned:
 - bungeevote rewrite
 - vote help title in Format.yml
 - view voting rewards
+- change when top voter awards are given
 
 
 #### Message me what you want added!
