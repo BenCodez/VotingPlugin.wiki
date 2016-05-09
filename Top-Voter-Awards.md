@@ -1,4 +1,4 @@
-#### Give top voter awards to top voters. These are given automaticly on month change in current time zone.
+#### Give top voter awards to top voters. These are given automaticly on month change in current time zone. When they are a given a file will be created listing the top voters (in TopVoters folder in plugin folder)
 
 #####Basic Example:
 
