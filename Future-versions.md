@@ -2,11 +2,11 @@
 ####3.4:  
 Change Log:  
 - Fix problems with editing 2 files at the same time
+- vote help title in Format.yml
 
 Planned:
-- /vote gui?
+- /vote gui
 - bungeevote rewrite
-- vote help title in Format.yml
 - view voting rewards
 - change when top voter awards are given
 - vote reminding not working when player has not voted before
