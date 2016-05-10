@@ -11,6 +11,7 @@ Planned:
 - change when top voter awards are given
 - vote reminding not working when player has not voted before
 - top voters for each site
+- create tutorial on API
 
 
 #### Message me what you want added!
