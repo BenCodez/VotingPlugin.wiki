@@ -12,6 +12,7 @@ Planned:
 - change when top voter awards are given
 - create tutorial on API
 - voting sound
+- order votesites
 
 ####3.5:
 Planned:
