@@ -11,6 +11,7 @@ Planned:
 - view voting rewards
 - change when top voter awards are given
 - create tutorial on API
+- voting sound
 
 ####3.5:
 Planned:
