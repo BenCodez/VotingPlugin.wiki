@@ -6,7 +6,7 @@ Change Log:
 - vote reminding not working when player has not voted before
 
 Planned:
-- /vote gui
+- /vote gui - may delay to 3.5
 - add /v help in Format.yml
 - view voting rewards
 - change when top voter awards are given
