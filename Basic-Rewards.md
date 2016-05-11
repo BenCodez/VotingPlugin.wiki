@@ -2,7 +2,7 @@ This page is how the basic reward section works on votesites and bonus rewards. 
 
 #### Money:
 * Can give money directly if vault is installed (or use commands)
-* Set ingame with /av VoteSites (SiteName) SetMoney (Money) or /av BonusReward SetMoney (Money)
+* Set ingame with /av VoteSite (SiteName) SetMoney (Money) or /av BonusReward SetMoney (Money)
 
 ##### Money Example
 
@@ -12,7 +12,7 @@ This page is how the basic reward section works on votesites and bonus rewards. 
 
 #### Items:
 * Can have a name, lore, enchants, chance to give item
-* Can set via ingame with /av VoteSites (SiteName) AddItem (Item) - HOLD ITEM IN HAND (or /av BonusReward AddItem (item))
+* Can set via ingame with /av VoteSite (SiteName) AddItem (Item) - HOLD ITEM IN HAND (or /av BonusReward AddItem (item))
 
 ##### Item Example
 
@@ -39,7 +39,7 @@ This page is how the basic reward section works on votesites and bonus rewards. 
 
 #### Commands:
 * Issue commands from console or as player
-* Add ingame with /av VoteSites (SiteName) AddCommandPlayer/AddCommandConsole (CMD) - Command with the / (or /av BonusReward AddCommandPlayer/AddCommandConsole (CMD))
+* Add ingame with /av VoteSite (SiteName) AddCommandPlayer/AddCommandConsole (CMD) - Command with the / (or /av BonusReward AddCommandPlayer/AddCommandConsole (CMD))
 
 ##### Command Example
 
