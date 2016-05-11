@@ -23,6 +23,7 @@
 - /adminvote uuid (playername) - See uuid of player
 - /adminvote version - Version info
 - /adminvote sites [site] - List of sites and site info
+- /adminvote VoteSite (SiteName) Create - Gernerate a votesite
 - /adminvote VoteSite (SiteName) AddItem (Item) - Add item in hand to votesite
 - /adminvote VoteSite (SiteName) SetMoney (Money) - Set money for votesite
 - /adminvote VoteSite (SiteName) SetServiceSite (ServiceSite) - Set servicesite on votesite
