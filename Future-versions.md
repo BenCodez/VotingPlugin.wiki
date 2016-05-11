@@ -7,7 +7,7 @@ Change Log:
 
 Planned:
 - /vote gui
-- bungeevote rewrite
+- add /v help in Format.yml
 - view voting rewards
 - change when top voter awards are given
 - create tutorial on API
