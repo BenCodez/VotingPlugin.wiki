@@ -10,7 +10,7 @@ Change Log:
 Planned:
 - view voting rewards and more with /av sites (use guis)
 - change when top voter awards are given - different time zone support
-- create tutorial on API
+- create wiki on API
 
 
 ####3.5:
