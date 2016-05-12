@@ -6,10 +6,10 @@ Change Log:
 - vote reminding not working when player has not voted before
 - order votesites
 - voting sound
+- top voter awards given on month change in UTC
 
 Planned:
 - view voting rewards and more with /av sites (use guis)
-- change when top voter awards are given - different time zone support
 - create wiki on API
 
 
