@@ -8,9 +8,9 @@ Change Log:
 
 Planned:
 - view voting rewards and more with /av sites (use guis)
-- change when top voter awards are given
-- create tutorial on API
+- change when top voter awards are given - different time zone support
 - voting sound
+- create tutorial on API
 
 
 ####3.5:
