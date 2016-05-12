@@ -1,5 +1,5 @@
 ### Future Versions:
-####3.4:  
+####3.4: (Estimated release: May 15-23)  
 Change Log:  
 - Fix problems with editing 2 files at the same time
 - add /v help in Format.yml
