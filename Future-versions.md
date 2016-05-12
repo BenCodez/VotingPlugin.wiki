@@ -5,11 +5,11 @@ Change Log:
 - add /v help in Format.yml
 - vote reminding not working when player has not voted before
 - order votesites
+- voting sound
 
 Planned:
 - view voting rewards and more with /av sites (use guis)
 - change when top voter awards are given - different time zone support
-- voting sound
 - create tutorial on API
 
 
