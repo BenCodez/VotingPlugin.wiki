@@ -13,4 +13,5 @@
 [BungeeVoting](https://github.com/Ben12345rocks/VotingPlugin/wiki/BungeeVoting)   
 [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 [Future Versions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Future-versions)  
+[API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
 [Metrics](https://github.com/Ben12345rocks/VotingPlugin/wiki/Metrics)  
