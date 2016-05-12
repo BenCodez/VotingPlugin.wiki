@@ -17,6 +17,7 @@ Planned:
 Planned:
 - top voters for each site
 - /vote gui
+- easy multi lang support
 
 
 #### Message me what you want added!
