@@ -9,7 +9,6 @@ Change Log:
 - top voter awards given on month change in UTC
 
 Planned:
-- view voting rewards and more with /av sites (use guis)
 - create wiki on API
 
 
@@ -18,6 +17,7 @@ Planned:
 - top voters for each site
 - /vote gui
 - easy multi lang support
+- view voting rewards and more with /av sites (use guis)
 
 
 #### Message me what you want added!
