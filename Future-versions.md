@@ -1,5 +1,5 @@
 ### Future Versions:
-####3.4: (Estimated release: May 15-23)  
+####3.4: (Estimated release: May 12-15)  
 Change Log:  
 - Fix problems with editing 2 files at the same time
 - add /v help in Format.yml
@@ -7,9 +7,10 @@ Change Log:
 - order votesites
 - voting sound
 - top voter awards given on month change in UTC
+- create wiki on API
 
 Planned:
-- create wiki on API
+
 
 
 ####3.5:
