@@ -15,5 +15,7 @@ Want to hook into my plugin? Here's a basic overview on the API. Just know that 
 - BonusReward has its own class that handles bonus rewards, called BonusVoteReward
 
 ####Examples:
-To be added.
+More to be added.
+
+Get total votes: `user.getTotalVotes();`
 
