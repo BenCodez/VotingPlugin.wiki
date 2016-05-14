@@ -5,7 +5,6 @@ Planned:
 - /vote gui
 - easy multi lang support
 - view voting rewards and more with /av sites (use guis)
-- improve world rewards
 
 
 #### Message me what you want added!
