@@ -1,9 +1,18 @@
 ### Future Versions:
+####3.4.2:
+Change Log:
+- Inventory API  
+
+Planned:
+- VoteGUI Addon (WIP)
+
 ####3.5:
 Planned:
-- top voters for each site
-- /vote gui - Seperate addon
+- top voters for each site?
+- Custom vote event
+- Better command system
 - easy multi lang support
-
+- World rewards for bonus reward
+- Improve API/Wiki
 
 #### Message me what you want added!
