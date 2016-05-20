@@ -14,5 +14,6 @@ Planned:
 - easy multi lang support
 - World rewards for bonus reward
 - Improve API/Wiki
+- Advanced addon system
 
 #### Message me what you want added!
