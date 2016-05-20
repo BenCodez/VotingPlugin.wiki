@@ -15,5 +15,6 @@ Planned:
 - World rewards for bonus reward
 - Improve API/Wiki
 - Advanced addon system
+- More placeholders
 
 #### Message me what you want added!
