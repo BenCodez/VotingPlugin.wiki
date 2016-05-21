@@ -5,14 +5,15 @@ Change Log:
 - VoteGUI (Needs testing)
 
 Planned:
-- top voters for each site?
 - Custom vote event
 - Better command system
 - easy multi lang support
 - World rewards for bonus reward
 - Improve API/Wiki
-- Advanced addon system?
+
 - More placeholders
 - Error Handling System
+- Advanced addon system?
+- top voters for each site?
 
 #### Message me what you want added!
