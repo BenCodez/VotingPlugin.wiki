@@ -1,13 +1,10 @@
 ### Future Versions:
-####3.4.2:
+####3.5:
 Change Log:
 - Inventory API  
 
 Planned:
-- VoteGUI Addon (WIP)
-
-####3.5:
-Planned:
+- VoteGUI
 - top voters for each site?
 - Custom vote event
 - Better command system
