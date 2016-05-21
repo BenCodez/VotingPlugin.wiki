@@ -11,7 +11,7 @@ Planned:
 - easy multi lang support
 - World rewards for bonus reward
 - Improve API/Wiki
-- Advanced addon system
+- Advanced addon system?
 - More placeholders
 - Error Handling System
 
