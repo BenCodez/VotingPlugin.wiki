@@ -2,9 +2,9 @@
 ####3.5:
 Change Log:
 - Inventory API  
+- VoteGUI (Needs testing)
 
 Planned:
-- VoteGUI
 - top voters for each site?
 - Custom vote event
 - Better command system
