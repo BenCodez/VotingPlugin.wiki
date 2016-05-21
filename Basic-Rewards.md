@@ -11,7 +11,7 @@ This page is how the basic reward section works on votesites and bonus rewards. 
     Money: 500
 
 #### Items:
-* Can have a name, lore, enchants, chance to give item
+* Can have a name, lore, enchants
 * Can set via ingame with /av VoteSite (SiteName) AddItem (Item) - HOLD ITEM IN HAND (or /av BonusReward AddItem (item))
 
 ##### Item Example
