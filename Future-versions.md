@@ -16,5 +16,6 @@ Planned:
 - Improve API/Wiki
 - Advanced addon system
 - More placeholders
+- Error Handling System
 
 #### Message me what you want added!
