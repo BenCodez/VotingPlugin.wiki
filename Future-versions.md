@@ -3,7 +3,7 @@
 
 Up Coming Features:  
 - Inventory API  
-- VoteGUI (Needs testing)
+- VoteGUI
 - Custom vote event
 - Better command system
 - easy multi lang support
