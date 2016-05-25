@@ -1,5 +1,5 @@
 ### Future Versions:
-####[3.5 Check List](https://github.com/Ben12345rocks/VotingPlugin/issues/71)
+####[Future Version Check List](https://github.com/Ben12345rocks/VotingPlugin/issues/71)
 
 Up Coming Features/Plans:  
 - Inventory API  
