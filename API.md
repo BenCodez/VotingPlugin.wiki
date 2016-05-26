@@ -14,8 +14,22 @@ Want to hook into my plugin? Here's a basic overview on the API. Just know that 
     `plugin.getVoteSite(name);`
 - BonusReward has its own class that handles bonus rewards, called BonusVoteReward
 
+####Adding commands into /v or /av
+- With my command system, you can add your own custom commands in /vote or /adminvote, with tab complete support
+- Define what arguments to add ("player","sitename","string","number")
+- Examples (plugin is my Main plugin class, either add a CommandHandler to voteCommand or adminVoteCommand):  
+
+        plugin.voteCommand.add(new CommandHandler(new String[] { "Next",
+				"player" }, "Permission") {
+			@Override
+			public void execute(CommandSender sender, String[] args) {
+                            // code to run when command is executed, if player has perms and
+                            // args like number is met, plugin will check if it should be a number (if a arg is "number"), 
+                            // no need to add it here
+			}
+		});
+
 ####Examples:
 More to be added.
 
 Get total votes: `user.getTotalVotes();`
-
