@@ -8,5 +8,6 @@ Up Coming Features/Plans:
 - More placeholders
 - Error Handling System
 - top voters for each site?
+- Make an app to view player stats?
 
 #### Message me what you want added!
