@@ -16,7 +16,7 @@ Want to hook into my plugin? Here's a basic overview on the API. Just know that 
 
 ####Adding commands into /v or /av
 - With my command system, you can add your own custom commands in /vote or /adminvote, with tab complete support
-- Define what arguments to add ("player","sitename","string","number")
+- Define what arguments to add ("player","sitename","string","number" are ones he plugin will add tab support and for example, check if argument is a number)
 - Examples (plugin is my Main plugin class, either add a CommandHandler to voteCommand or adminVoteCommand):  
 
         plugin.voteCommand.add(new CommandHandler(new String[] { "Next",
