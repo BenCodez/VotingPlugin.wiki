@@ -3,9 +3,8 @@
 #### () = needed
 
 ## Aliases:  
-- /vote, /v
-- /adminvote, /av
-
+- /vote, /v  
+- /adminvote, /av  
 - /v - list vote urls
 - /v next [player] - See your next vote
 - /v total [player/All] - See total votes
@@ -14,6 +13,7 @@
 - /v top [page] - top voter list
 - /v info [player] - See player info
 - /v today [page] - See who voted today
+- /v gui - Open VoteGUI
 - /adminvote help - See this page
 - /adminvote vote (player) (sitename) - Trigger vote
 - /adminvote bungeevote (player) (sitename) - Trigger bungee only vote
