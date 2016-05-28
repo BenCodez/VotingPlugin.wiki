@@ -1,4 +1,4 @@
-Want to hook into my plugin? Here's a basic overview on the API. Just know that the API is built for me.
+Want to hook into my plugin? Here's a basic overview on the API. This is useful if you want to make a addon or an extend the features of my plugin. More API to come!
 
 ####User object:
 - I use a user object to handle most things with a user, there is a Data class that actually handles the file reading/editing
