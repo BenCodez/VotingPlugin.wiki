@@ -29,6 +29,10 @@ Want to hook into my plugin? Here's a basic overview on the API. Just know that 
 			}
 		});
 
+####PlayerVote Event:
+- When a player votes, it will trigger a PlayerVoteEvent
+- You can use this to cancel a vote, or whatever you want to do with it
+
 ####Examples:
 More to be added.
 
