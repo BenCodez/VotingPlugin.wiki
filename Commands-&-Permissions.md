@@ -53,4 +53,40 @@
 - /adminvote Config SetDisableTopVoterAwards (true/false) - Set disabletopvoterawards
 - /adminvote ServerData SetPrevMonth - Set prevmonth, DO NOT USE
 
-## Premissions found [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/plugin.yml#L37)
+##Premissions (Can be seen ingame with /av Perms):
+- VotingPlugin.*
+- VotingPlugin.Admin
+- VotingPlugin.Commands.*
+- VotingPlugin.Commands.AdminVote.*
+- VotingPlugin.Commands.AdminVote.BonusReward.Edit
+- VotingPlugin.Commands.AdminVote.BungeeVote
+- VotingPlugin.Commands.AdminVote.Config.Edit
+- VotingPlugin.Commands.AdminVote.Help
+- VotingPlugin.Commands.AdminVote.Perms
+- VotingPlugin.Commands.AdminVote.Reload
+- VotingPlugin.Commands.AdminVote.Report
+- VotingPlugin.Commands.AdminVote.ServerData.Edit
+- VotingPlugin.Commands.AdminVote.ServerVote
+- VotingPlugin.Commands.AdminVote.Set.Total
+- VotingPlugin.Commands.AdminVote.Sites
+- VotingPlugin.Commands.AdminVote.Sites.Site
+- VotingPlugin.Commands.AdminVote.UUID
+- VotingPlugin.Commands.AdminVote.Version
+- VotingPlugin.Commands.AdminVote.Vote
+- VotingPlugin.Commands.AdminVote.VoteSite.Edit
+- VotingPlugin.Commands.Vote.*
+- VotingPlugin.Commands.Vote.GUI
+- VotingPlugin.Commands.Vote.Help
+- VotingPlugin.Commands.Vote.Info
+- VotingPlugin.Commands.Vote.Info.Other
+- VotingPlugin.Commands.Vote.Last
+- VotingPlugin.Commands.Vote.Last.Other
+- VotingPlugin.Commands.Vote.Next
+- VotingPlugin.Commands.Vote.Next.Other
+- VotingPlugin.Commands.Vote.Today
+- VotingPlugin.Commands.Vote.Total
+- VotingPlugin.Commands.Vote.Total.All
+- VotingPlugin.Commands.Vote.Total.Other
+- VotingPlugin.Login.RemindVotes
+- VotingPlugin.Player
+- VotingPlugin.Signs.Create
