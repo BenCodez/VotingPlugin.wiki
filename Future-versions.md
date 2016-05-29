@@ -10,4 +10,4 @@ Up Coming Features/Plans:
 - top voters for each site?
 - Make an app/site to view player stats?
 
-#### Message me what you want added!
+#### Message me what you want added! Or post under the checklist above!
