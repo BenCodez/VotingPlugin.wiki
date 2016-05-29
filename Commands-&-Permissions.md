@@ -14,7 +14,10 @@
 - /v info [player] - See player info
 - /v today [page] - See who voted today
 - /v gui - Open VoteGUI
+- /v url - Open VoteURL GUI
 - /adminvote help - See this page
+- /adminvote Perms - List perms from plugin
+- /adminvote Report - Create .zip file of plugin folder
 - /adminvote vote (player) (sitename) - Trigger vote
 - /adminvote bungeevote (player) (sitename) - Trigger bungee only vote
 - /adminvote servervote (player) (sitename) - Trigger server only vote
