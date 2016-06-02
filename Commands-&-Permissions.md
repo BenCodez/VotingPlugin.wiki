@@ -15,6 +15,7 @@
 - /v today [page] - See who voted today
 - /v gui - Open VoteGUI
 - /v url - Open VoteURL GUI
+- /v reward - Open VoteReward GUI
 - /adminvote help - See this page
 - /adminvote Perms - List perms from plugin
 - /adminvote Report - Create .zip file of plugin folder
