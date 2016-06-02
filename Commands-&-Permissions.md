@@ -79,6 +79,7 @@
 - VotingPlugin.Commands.AdminVote.VoteSite.Edit
 - VotingPlugin.Commands.Vote.*
 - VotingPlugin.Commands.Vote.GUI
+- VotingPlugin.Commands.Vote.Reward
 - VotingPlugin.Commands.Vote.Help
 - VotingPlugin.Commands.Vote.Info
 - VotingPlugin.Commands.Vote.Info.Other
@@ -93,3 +94,4 @@
 - VotingPlugin.Login.RemindVotes
 - VotingPlugin.Player
 - VotingPlugin.Signs.Create
+- VotingPlugin.TopVoter.Ignore
