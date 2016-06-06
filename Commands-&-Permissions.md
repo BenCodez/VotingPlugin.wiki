@@ -26,6 +26,7 @@
 - /adminvote reload - Reload the plugin
 - /adminvote uuid (playername) - See uuid of player
 - /adminvote version - Version info
+- /adminvote TriggerPlayerVoteEvent (Player) (sitename) - trigger player vote event
 - /adminvote sites [site] - List of sites and site info
 - /adminvote VoteSite (SiteName) Create - Gernerate a votesite
 - /adminvote VoteSite (SiteName) AddItem (Item) - Add item in hand to votesite
