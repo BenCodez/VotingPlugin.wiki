@@ -75,6 +75,7 @@
 - VotingPlugin.Commands.AdminVote.Set.Total
 - VotingPlugin.Commands.AdminVote.Sites
 - VotingPlugin.Commands.AdminVote.Sites.Site
+- VotingPlugin.Commands.AdminVote.TriggerPlayerVoteEvent
 - VotingPlugin.Commands.AdminVote.UUID
 - VotingPlugin.Commands.AdminVote.Version
 - VotingPlugin.Commands.AdminVote.Vote
