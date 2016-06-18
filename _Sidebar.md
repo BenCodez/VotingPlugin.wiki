@@ -14,5 +14,5 @@
 [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 [Future Versions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Future-versions)  
 [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
-[Addons](https://github.com/Ben12345rocks/VotingPlugin/wiki/Addons)  
+[Add-ons](https://github.com/Ben12345rocks/VotingPlugin/wiki/Add-ons)  
 [Metrics](https://github.com/Ben12345rocks/VotingPlugin/wiki/Metrics)  
