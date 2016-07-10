@@ -1,5 +1,4 @@
 # Player Commands:
-Voting Player Help  
 /v - See voting URLs  
 /v GUI - Open VoteGUI  
 /v Help/? - View this page  
