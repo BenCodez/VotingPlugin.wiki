@@ -1,84 +1,75 @@
-# Commands:
-#### [] = optional
-#### () = needed
-
-## Aliases:  
-- /vote, /v  
-- /adminvote, /av  
-- /v - list vote urls
-- /v next [player] - See your next vote
-- /v total [player/All] - See total votes
-- /v last [player] - See last votes
-- /v help - See command help
-- /v top [page] - top voter list
-- /v info [player] - See player info
-- /v today [page] - See who voted today
-- /v gui - Open VoteGUI
-- /v url - Open VoteURL GUI
-- /v reward - Open VoteReward GUI
-- /adminvote help - See this page
-- /adminvote Perms - List perms from plugin
-- /adminvote Report - Create .zip file of plugin folder
-- /adminvote vote (player) (sitename) - Trigger vote
-- /adminvote settotal (player) (sitename) (amount) - Set total votes of a player on votesite
-- /adminvote reload - Reload the plugin
-- /adminvote uuid (playername) - See uuid of player
-- /adminvote version - Version info
-- /adminvote TriggerPlayerVoteEvent (Player) (sitename) - trigger player vote event
-- /adminvote sites [site] - List of sites and site info
-- /adminvote VoteSite (SiteName) Create - Gernerate a votesite
-- /adminvote VoteSite (SiteName) AddItem (Item) - Add item in hand to votesite
-- /adminvote VoteSite (SiteName) SetMoney (Money) - Set money for votesite
-- /adminvote VoteSite (SiteName) SetServiceSite (ServiceSite) - Set servicesite on votesite
-- /adminvote VoteSite (SiteName) SetDisabled (Disabled) - Set votesite disabled
-- /adminvote VoteSite (SiteName) SetVoteDelay (Delay) - Set votesite votedelay
-- /adminvote VoteSite (SiteName) AddCommandPlayer (Command) - Add player command to votesite
-- /adminvote VoteSite (SiteName) AddCommandConsole (Command) - Add console command to votesite
-- /adminvote VoteSite (SiteName) AddExtraRewardItem (Reward) (Item) - Add ExtraReward item in hand to votesite
-- /adminvote VoteSite (SiteName) SetExtraRewardMoney (Reward) (Money) - Set ExtraReward money for votesite
-- /adminvote VoteSite (SiteName) SetExtraRewardChance (Reward) (Chance) - Set ExtraReward chance
-- /adminvote VoteSite (SiteName) AddExtraRewardCommandPlayer (Reward) (Command) - Add ExtraReward player command to votesite
-- /adminvote VoteSite (SiteName) AddExtraRewardCommandConsole (Reward) (Command) - Add ExtraReward console command to votesite
-- /adminvote BonusReward AddItem (Item) - Add item in hand
-- /adminvote BonusReward SetMoney (Money) - Set money
-- /adminvote BonusReward SetGiveBonusReward (Disabled) - Set bonus reward enabled
-- /adminvote BonusReward AddCommandPlayer (Command) - Add player command
-- /adminvote BonusReward AddCommandConsole (Command) - Add console command
-- /adminvote BonusReward AddExtraRewardItem (Reward) (Item) - Add ExtraReward item in hand
-- /adminvote BonusReward SetExtraRewardMoney (Reward) (Money) - Set ExtraReward money
-- /adminvote BonusReward SetExtraRewardChance (Reward) (Chance) - Set ExtraReward chance
-- /adminvote BonusReward AddExtraRewardCommandPlayer (Reward) (Command) - Add ExtraReward player command
-- /adminvote BonusReward AddExtraRewardCommandConsole (Reward) (Command) - Add ExtraReward console command
-- /adminvote Config SetDebug (true/false) - Set debug
-- /adminvote Config SetBroadcastVote (true/false) - Set broadcastvote
-- /adminvote Config SetUpdateReminder (true/false) - Set updatereminder
-- /adminvote Config SetAllowUnjoined (true/false) - Set allowunjoined
-- /adminvote Config SetDisableTopVoterAwards (true/false) - Set disabletopvoterawards
-- /adminvote ServerData SetPrevMonth - Set prevmonth, DO NOT USE
-
+# Player Commands:
+Voting Player Help  
+/v - See voting URLs  
+/v GUI - Open VoteGUI  
+/v Help/? - View this page  
+/v Info - See player info  
+/v Info (Player) - See other players info  
+/v Last - See your last votes  
+/v Last (Player) - See other players last votes  
+/v Next - See your next votes  
+/v Next (Player) - See other players next votes  
+/v Reward - Open VoteReward GUI  
+/v Reward (SiteName) - Open VoteURL GUI for VoteSite  
+/v Today - View who list of who voted today  
+/v Today (Number) - Open page of who Voted Today  
+/v Top - Open list of Top Voters  
+/v Top (Number) - Open page of Top Voters  
+/v Total - View your total votes  
+/v Total (Player) - View other players total votes  
+/v Total All - View server total votes  
+/v URL - Open VoteURL GUI  
+  
+# Admin Commands:  
+/av Config SetDebug (True/False) - Set Debug on or off  
+/av Help/? - See this page  
+/av Help/? (Number) - See this page  
+/av Perms - List perms  
+/av Reload - Reload plugin  
+/av Report - Create a zip file to send for debuging  
+/av Reset Totals - Reset totals for all players  
+/av Reset Totals (Player) - Reset total for player  
+/av Rewards - List VoteSites  
+/av Rewards (Reward) - View Site Info  
+/av ServerData SetPrevMonth (Number) - Edit PrevMonth, ADVANCED USERS ONLY  
+/av SetTotal (Player) (SiteName) (Number) - Set Total votes of player  
+/av Sites - List VoteSites  
+/av Sites (SiteName) - View Site Info  
+/av TriggerPlayerVoteEvent (Player) (SiteName) - Trigger vote event, used for testing  
+/av UpdateCheck - Check for update  
+/av UUID (Player) - View UUID of player  
+/av Version - List version info  
+/av Vote (Player) (SiteName) - Trigger manual vote  
+/av VoteSite (SiteName) Check - Check to see if VoteSite is valid  
+/av VoteSite (SiteName) Create - Create VoteSite  
+/av VoteSite (SiteName) SetEnabled (True/False) - Set VoteSite Enabled  
+/av VoteSite (SiteName) SetPriority (Number) - Set VoteSite Priority  
+/av VoteSite (SiteName) SetServiceSite (Text) - Set VoteSite SerivceSite  
+/av VoteSite (SiteName) SetVoteDelay (Number) - Set VoteSite VoteDelay  
+/av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL  
+  
 ##Premissions (Can be seen ingame with /av Perms):
-- VotingPlugin.*
-- VotingPlugin.Admin
-- VotingPlugin.Commands.*
-- VotingPlugin.Commands.AdminVote.*
-- VotingPlugin.Commands.AdminVote.BonusReward.Edit
 - VotingPlugin.Commands.AdminVote.Config.Edit
 - VotingPlugin.Commands.AdminVote.Help
 - VotingPlugin.Commands.AdminVote.Perms
 - VotingPlugin.Commands.AdminVote.Reload
 - VotingPlugin.Commands.AdminVote.Report
-- VotingPlugin.Commands.AdminVote.ServerData.Edit
+- VotingPlugin.Commands.AdminVote.Reset.Total
+- VotingPlugin.Commands.AdminVote.Reset.Total.Player
+- VotingPlugin.Commands.AdminVote.Rewards
+- VotingPlugin.Commands.AdminVote.Rewards.Reward
+- VotingPlugin.Commands.AdminVote.ServerDta.Edit
 - VotingPlugin.Commands.AdminVote.Set.Total
 - VotingPlugin.Commands.AdminVote.Sites
 - VotingPlugin.Commands.AdminVote.Sites.Site
 - VotingPlugin.Commands.AdminVote.TriggerPlayerVoteEvent
+- VotingPlugin.Commands.AdminVote.UpdateCheck
 - VotingPlugin.Commands.AdminVote.UUID
 - VotingPlugin.Commands.AdminVote.Version
 - VotingPlugin.Commands.AdminVote.Vote
+- VotingPlugin.Commands.AdminVote.VoteSite.Check
 - VotingPlugin.Commands.AdminVote.VoteSite.Edit
-- VotingPlugin.Commands.Vote.*
 - VotingPlugin.Commands.Vote.GUI
-- VotingPlugin.Commands.Vote.Reward
 - VotingPlugin.Commands.Vote.Help
 - VotingPlugin.Commands.Vote.Info
 - VotingPlugin.Commands.Vote.Info.Other
@@ -86,10 +77,13 @@
 - VotingPlugin.Commands.Vote.Last.Other
 - VotingPlugin.Commands.Vote.Next
 - VotingPlugin.Commands.Vote.Next.Other
+- VotingPlugin.Commands.Vote.Reward
 - VotingPlugin.Commands.Vote.Today
+- VotingPlugin.Commands.Vote.Top
 - VotingPlugin.Commands.Vote.Total
 - VotingPlugin.Commands.Vote.Total.All
 - VotingPlugin.Commands.Vote.Total.Other
+- VotingPlugin.Commands.Vote.URL
 - VotingPlugin.Login.RemindVotes
 - VotingPlugin.Player
 - VotingPlugin.Signs.Create
