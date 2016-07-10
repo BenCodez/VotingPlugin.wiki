@@ -19,6 +19,8 @@ In BungeeVoting.yml, add in your votifier information of the server you want to 
         ServiceSite: ''
 
 
+#### How it works:
+#####One main server receives the votes from the voting sites and forwards them to any other server defined in the config.
 
 #### You could also get any plugin that allows bungee voting as well, as long as it triggers the same votifier event on the server it will work
 
