@@ -14,6 +14,8 @@ Possibly Rewards that can be defined:
 - particle Effect
 - Custom Message (or default message in Format.yml)
 
-There is also a ability to give a random reward file on chance, with a faillback list if chance is unlucky.
+Advanced Feature:
+- Randomly pick a reward file to give on chance
+- Also option if chance is unlucky to give fallback reward
 
-See default config for examples on the above! 
+See [ExampleReward](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/Rewards/ExampleReward.yml) for examples on the above! 
