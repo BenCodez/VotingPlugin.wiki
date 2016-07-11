@@ -4,6 +4,7 @@
 UpComing Features:
 - MySQL
 - Set durability on items
+- Allow skulls in GUI's
 - More rewards (health/hunger, EXP, teleport)
 - Other Plugin Support? (Holograms)
 - More Scoreboards
