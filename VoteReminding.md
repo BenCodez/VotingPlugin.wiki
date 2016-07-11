@@ -1,3 +1,5 @@
+![Remember to vote](http://i.imgur.com/2lAju8g.png)
+
 Vote Reminding has the ability to remind players to vote when he/she is able to vote.
 
 When to remind:
