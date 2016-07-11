@@ -3,7 +3,7 @@
 
 UpComing Features:
 - MySQL
-- Set durability
+- Set durability on items
 - More rewards (health/hunger, EXP, teleport)
 - Other Plugin Support? (Holograms)
 - More Scoreboards
