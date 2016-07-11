@@ -1,3 +1,5 @@
+![](http://i.imgur.com/m4b5bQA.png)
+
 See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/VoteSites/ExampleVoteSite.yml)
 
 **Note: This is for version 4.0+, so just copying and pasting won't work for older versions, as it is different!**
