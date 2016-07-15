@@ -10,5 +10,5 @@ UpComing Features:
 - More placeholders?
 - Achievements?
 - Delay between votes/broadcasts?
-- [ ] Add preset values in newly generated reward files?
+- Add preset values in newly generated reward files?
 #### Message me what you want added! Or post under the checklist above!
