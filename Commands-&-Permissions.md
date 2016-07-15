@@ -1,4 +1,4 @@
-# Player Commands:
+# Player Commands (/vhelp):
 /v - See voting URLs  
 /v GUI - Open VoteGUI  
 /v Help/? - View this page  
@@ -8,18 +8,22 @@
 /v Last (Player) - See other players last votes  
 /v Next - See your next votes  
 /v Next (Player) - See other players next votes  
+/v Party - View current amount of votes and how many more needed
 /v Reward - Open VoteReward GUI  
 /v Reward (SiteName) - Open VoteURL GUI for VoteSite  
 /v Today - View who list of who voted today  
 /v Today (Number) - Open page of who Voted Today  
 /v Top - Open list of Top Voters  
 /v Top (Number) - Open page of Top Voters  
+/v Top (Number) Daily - Open page of Top Voters
+/v Top (Number) Monthly - Open page of Top Voters
+/v Top (Number) Weekly - Open page of Top Voters
 /v Total - View your total votes  
 /v Total (Player) - View other players total votes  
 /v Total All - View server total votes  
 /v URL - Open VoteURL GUI  
   
-# Admin Commands:  
+# Admin Commands (/avhelp):  
 /av Config SetDebug (True/False) - Set Debug on or off  
 /av Help/? - See this page  
 /av Help/? (Number) - See this page  
@@ -48,7 +52,7 @@
 /av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL  
   
 ##Premissions (Can be seen ingame with /av Perms):
-- VotingPlugin.Commands.AdminVote.Config.Edit
+VotingPlugin.Commands.AdminVote.Config.Edit
 - VotingPlugin.Commands.AdminVote.Help
 - VotingPlugin.Commands.AdminVote.Perms
 - VotingPlugin.Commands.AdminVote.Reload
@@ -76,9 +80,13 @@
 - VotingPlugin.Commands.Vote.Last.Other
 - VotingPlugin.Commands.Vote.Next
 - VotingPlugin.Commands.Vote.Next.Other
+- VotingPlugin.Commands.Vote.Party
 - VotingPlugin.Commands.Vote.Reward
 - VotingPlugin.Commands.Vote.Today
 - VotingPlugin.Commands.Vote.Top
+- VotingPlugin.Commands.Vote.Top.Daily
+- VotingPlugin.Commands.Vote.Top.Monthly
+- VotingPlugin.Commands.Vote.Top.Weekly
 - VotingPlugin.Commands.Vote.Total
 - VotingPlugin.Commands.Vote.Total.All
 - VotingPlugin.Commands.Vote.Total.Other
