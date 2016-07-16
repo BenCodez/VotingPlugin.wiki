@@ -16,8 +16,9 @@ Possibly Rewards that can be defined:
 - particle Effect
 - Custom Message (or default message in Format.yml)
 
-Advanced Feature:
-- Randomly pick a reward file to give on chance
-- Also option if chance is unlucky to give fallback reward
+Advanced Features:
+- Randomly pick a reward file to give on chance, Also option if chance is unlucky to give fallback reward
+- Delay when to run reward file (useful for giving players perk on vote, then removing x hours later)
+- Run reward file at specific time
 
 See [ExampleReward](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/Rewards/ExampleReward.yml) for examples on the above! 
