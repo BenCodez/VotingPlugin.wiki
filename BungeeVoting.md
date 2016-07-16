@@ -3,8 +3,6 @@
 In BungeeVoting.yml, add in your votifier information of the server you want to sent votes too. This supports multiple servers. Make sure to set Enabled to true. Here is an example:
 
     # BungeeVoting.yml
-    # Please note, this is a beta feature
-    # Report any issues
     Enabled: false
 
     Servers:
