@@ -35,7 +35,7 @@ Want to hook into my plugin? Here's a basic overview on the API. This is useful 
 - Examples (plugin is my Main plugin class, either add a CommandHandler to voteCommand or adminVoteCommand):  
 
         plugin.voteCommand.add(new CommandHandler(new String[] { "Next",
-				"(player)" }, "Permission") {
+				"(player)" }, "Permission", "Help message for /v help or /av help") {
 			@Override
 			public void execute(CommandSender sender, String[] args) {
                             // code to run when command is executed, if player has perms and
