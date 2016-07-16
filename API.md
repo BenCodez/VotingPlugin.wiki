@@ -43,7 +43,7 @@ Want to hook into my plugin? Here's a basic overview on the API. This is useful 
                             // no need to add it here
 			}
 		});
-- See my CommandLoader class for more examples
+- See my [CommandLoader](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/src/com/Ben12345rocks/VotingPlugin/Commands/CommandLoader.java) class for more examples
 
 ####PlayerVote Event:
 - When a player votes, it will trigger a PlayerVoteEvent
