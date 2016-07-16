@@ -3,6 +3,7 @@
 ### - Java 8
 ### - Vault (Optional)
 ### - Spigot (Will not work properly on craftbukkit)
+### - SpigotLib (Optional) - Required to use titles
 
 ## Installing
 #### 1. Download from [spigot](https://www.spigotmc.org/resources/votingplugin.15358/)
