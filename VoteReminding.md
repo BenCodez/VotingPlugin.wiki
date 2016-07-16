@@ -7,10 +7,6 @@ When to remind:
 - Remind every x amount of minutes (configurable)
 
 What to do on remind:
-- Commands
-- Title
-- Sound
-- Effect
-- Message
+- Run a reward file
 
 Everything is configurable above, see VoteReminding.yml
