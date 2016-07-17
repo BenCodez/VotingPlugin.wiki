@@ -10,7 +10,7 @@
 /v Next (Player) - See other players next votes  
 /v Party - View current amount of votes and how many more needed  
 /v Points - View your points  
-/v Points (Player) - View pionts of other player
+/v Points (Player) - View pionts of other player  
 /v Reward - Open VoteReward GUI  
 /v Reward (SiteName) - Open VoteURL GUI for VoteSite  
 /v Today - View who list of who voted today  
