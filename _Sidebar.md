@@ -10,6 +10,7 @@
 [Other Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Other-Rewards)  
 [BungeeVoting](https://github.com/Ben12345rocks/VotingPlugin/wiki/BungeeVoting)   
 [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
+[Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards)  
 [Future Versions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Future-versions)  
 [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
 [Add-ons](https://github.com/Ben12345rocks/VotingPlugin/wiki/Add-ons)  
