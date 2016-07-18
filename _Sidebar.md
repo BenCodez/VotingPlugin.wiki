@@ -7,6 +7,7 @@
 [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
 [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
+[Other Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Other-Rewards)
 [BungeeVoting](https://github.com/Ben12345rocks/VotingPlugin/wiki/BungeeVoting)   
 [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 [Future Versions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Future-versions)  
