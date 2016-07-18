@@ -7,9 +7,10 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
 Adding a VoteSite:
 * Configure votifier if not done so (very important)
 * Cast a vote and in console (or log) you will see it will say unregistered site - if not registered in config (and received a vote from "SiteHere") - This is the ServiceSite that must be added in the config of the vote site file, else votes won't work properly. 
-* Then do /av VoteSite (Sitename) create - This will generate the file with default values. Then set the service site with /av VoteSite (SiteName) SetServiceSite (ServiceSite). Configure the reset to your liking
-* Also, if enabled, the plugin can automaticly generate the votesite on vote, and automaticly put in the service site (Recommended)
-* List what reward files you want to give as a reward
+* If enabled, the plugin can automaticly generate the votesite on vote, and automaticly put in the service site i there (Recommended)
+* If not enabled in Config.yml, do /av VoteSite (Sitename) create - This will generate the file with default values. Then set the service site with /av VoteSite (SiteName) SetServiceSite (ServiceSite). Configure the rest to your liking
+
+* List what reward files you want to give as a reward (Define rewards in the reward files)
 * Enabled the votesite and your all good to go
  
 Example vote site:
