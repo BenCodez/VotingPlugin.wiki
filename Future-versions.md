@@ -1,5 +1,5 @@
 ### Future Plans:
-####[4.1 CheckList](https://github.com/Ben12345rocks/VotingPlugin/issues/96)
+####[4.2 CheckList](https://github.com/Ben12345rocks/VotingPlugin/issues/99)
 
 UpComing Features:
 - MySQL (Probably not going to happen soon)  
