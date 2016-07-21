@@ -5,8 +5,9 @@ Reward files is how player gets reward. They can be given on voting, or via Rewa
 Requirements to give reward possiblities:
 - Permission
 - World
+- Chance
 
-Possibly Rewards that can be defined:
+Possible Rewards/Effects that can be defined:
 - Items (with random item amounts possible)
 - Money (with random money amounts possible)
 - Commands
@@ -16,8 +17,8 @@ Possibly Rewards that can be defined:
 - particle Effect
 - Custom Message (or default message in Format.yml)
 
-Advanced Features:
-- Randomly pick a reward file to give on chance, Also option if chance is unlucky to give fallback reward
+Advanced:
+- Randomly pick a reward file to give on chance, Also option if chance is unlucky give fallback reward
 - Delay when to run reward file (useful for giving players perk on vote, then removing x hours later)
 - Run reward file at specific time
 
