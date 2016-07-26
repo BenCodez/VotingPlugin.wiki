@@ -16,7 +16,7 @@ Possible Rewards/Effects that can be defined:
 - BossBar
 - ActionBar
 - Sound
-- particle Effect
+- Particle Effect
 - Custom Message (or default message in Format.yml)
 
 Advanced:
