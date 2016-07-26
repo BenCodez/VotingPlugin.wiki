@@ -9,4 +9,4 @@ When to remind:
 What to do on remind:
 - Run a reward file (can play a sound, send message, etc)
 
-Everything is configurable above, see VoteReminding.yml
+Everything is configurable above, see [VoteReminding.yml](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/VoteReminding.yml)
