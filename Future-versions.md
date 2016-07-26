@@ -1,15 +1,14 @@
 ### Future Plans:
-####[4.2 CheckList](https://github.com/Ben12345rocks/VotingPlugin/issues/99)
 
-UpComing Features:
-- MySQL (Probably not going to happen soon)  
-- More rewards (health/hunger?, teleport?)  
-- Other Plugin Support? (Holograms, etc)  
-- More commands to edit files ingame  
-- Web scripts?  
-- More placeholders?  
-- Achievements?  
-- Delay between votes/broadcasts?  
-- Add preset values in newly generated reward files?  
+- Allow multiple lines in formats where applicable
+- Support java 7? (Will make an attempt atleast)
+- Add preset values in newly generated reward files?
+- Language files
+- Set when all votes need to be done (not just per day)
+- Other Plugin Support? (Holograms, etc)
+- More commands to edit files ingame
+- More placeholders?
+- Delay between votes/broadcasts?
+- MySQL (May or may not happen) 
 
 #### Message me what you want added! Or post under the checklist above!
