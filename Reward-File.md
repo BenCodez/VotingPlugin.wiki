@@ -13,6 +13,8 @@ Possible Rewards/Effects that can be defined:
 - Commands
 - Potion Effects
 - Title
+- BossBar
+- ActionBar
 - Sound
 - particle Effect
 - Custom Message (or default message in Format.yml)
