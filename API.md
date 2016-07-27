@@ -32,7 +32,7 @@ JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 
 ####Adding commands into /v or /av
 - With my command system, you can add your own custom commands in /vote or /adminvote, with tab complete support
-- Define what arguments to add ("(player)","(sitename)","(string)","(number)","(reward)","(list)","(boolean)" are ones he plugin will add tab support and for example, check if argument is a number)
+- Define what arguments to add ("(player)","(sitename)","(string)","(number)","(reward)","(list)","(boolean)" are ones the plugin will add tab support and for example, check if argument is a number)
 - Also use & to define multiple possible args (E.g. "Help&?")
 - Examples (plugin is my Main plugin class, either add a CommandHandler to voteCommand or adminVoteCommand):  
 
