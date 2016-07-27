@@ -47,9 +47,13 @@ JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 		});
 - See my [CommandLoader](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/src/com/Ben12345rocks/VotingPlugin/Commands/CommandLoader.java) class for more examples
 
-####PlayerVote Event:
+####PlayerVoteEvent:
 - When a player votes, it will trigger a PlayerVoteEvent
 - You can use this to cancel a vote, or whatever you want to do with it
+
+####PlayerRewardEvent:
+- When a player is given a reward, it will trigger a PlayerRewardEvent
+- You can use this to cancel a reward, or whatever you want to do with it
 
 
 
