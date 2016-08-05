@@ -11,5 +11,6 @@
 - Delay between votes/broadcasts?
 - MySQL (May or may not happen) 
 - Animated Messages
+- Log file
 
 #### Message me what you want added! Or post under the checklist above!
