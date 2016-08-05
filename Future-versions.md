@@ -13,4 +13,4 @@
 - Animated Messages
 - Log file
 
-#### Message me what you want added! Or post under the checklist above!
+#### Message me what you want added!
