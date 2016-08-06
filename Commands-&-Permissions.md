@@ -27,6 +27,7 @@
   
 # Admin Commands (/avhelp):  
 /av Config SetDebug (True/False) - Set Debug on or off  
+/av Convert GAListener - Convert from GAL to VotingPlugin  
 /av Help/? - See this page  
 /av Help/? (Number) - See this page  
 /av Perms - List perms  
@@ -54,7 +55,8 @@
 /av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL  
   
 ##Premissions (Can be seen ingame with /av Perms):
-VotingPlugin.Commands.AdminVote.Config.Edit
+- VotingPlugin.Commands.AdminVote.Config.Edit
+- VotingPlugin.Commands.AdminVote.Convert
 - VotingPlugin.Commands.AdminVote.Help
 - VotingPlugin.Commands.AdminVote.Perms
 - VotingPlugin.Commands.AdminVote.Reload
