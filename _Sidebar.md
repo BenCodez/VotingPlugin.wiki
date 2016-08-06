@@ -14,4 +14,5 @@
 [Future Versions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Future-versions)  
 [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
 [Add-ons](https://github.com/Ben12345rocks/VotingPlugin/wiki/Add-ons)  
+[Convert}(https://github.com/Ben12345rocks/VotingPlugin/wiki/Converter)  
 [Metrics](https://github.com/Ben12345rocks/VotingPlugin/wiki/Metrics)  
