@@ -2,4 +2,4 @@ Easily convert from:
 - GAListener
 
 Command:
-- /av convert <PluginName>
+- /av convert <PluginName> - Requires plugin to be loaded
