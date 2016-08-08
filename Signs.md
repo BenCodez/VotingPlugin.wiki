@@ -9,6 +9,8 @@ Line 3: All/VoteSiteName
 ## Outcome:  
 ![Outcome](http://imgur.com/ljqoBSt.png)
 
+#### Note: Final outcome is configurable.
+
 ## Heads:  
 ![Heads](http://imgur.com/XF4LqES.png)
 
