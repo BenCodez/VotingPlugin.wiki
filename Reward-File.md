@@ -25,3 +25,5 @@ Advanced:
 - Run reward file at specific time
 
 See [ExampleReward](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/Rewards/ExampleReward.yml) for examples on the above! 
+
+[Examples](https://gist.github.com/Ben12345rocks/c913ba94878327c1a5bad69dd0c6de85)
