@@ -8,9 +8,9 @@ Requirements to give reward possiblities:
 - Chance
 
 Possible Rewards/Effects that can be defined:
-- [Items](https://gist.github.com/Ben12345rocks/340a07f151def3b87f95b60d198000b7) (with random item amounts possible)
-- [Money](https://gist.github.com/Ben12345rocks/15fd01020f4ac0a7982c1ce6e64789bc) (with random money amounts possible)
-- [Commands](https://gist.github.com/Ben12345rocks/af93883b90f24f04cea51b675701d551)
+- Items (with random item amounts possible)
+- Money (with random money amounts possible)
+- Commands
 - Potion Effects
 - Title
 - BossBar
