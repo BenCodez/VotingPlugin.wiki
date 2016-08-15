@@ -35,6 +35,10 @@
 /av Report - Create a zip file to send for debuging  
 /av Reset Totals - Reset totals for all players  
 /av Reset Totals (Player) - Reset total for player  
+/av Reward (Reward) SetMaxMinMoney (Number) - Set min money on reward file
+/av Reward (Reward) SetMessage (Text) - Set message on reward file
+/av Reward (Reward) SetMinMoney (Number) - Set max money on reward file
+/av Reward (Reward) SetMoney (Number) - Set money on reward file
 /av Rewards - List VoteSites  
 /av Rewards (Reward) - View Site Info  
 /av ServerData SetPrevMonth (Number) - Edit PrevMonth, ADVANCED USERS ONLY  
@@ -63,6 +67,7 @@
 - VotingPlugin.Commands.AdminVote.Report
 - VotingPlugin.Commands.AdminVote.Reset.Total
 - VotingPlugin.Commands.AdminVote.Reset.Total.Player
+- VotingPlugin.Commands.AdminVote.Reward.Edit
 - VotingPlugin.Commands.AdminVote.Rewards
 - VotingPlugin.Commands.AdminVote.Rewards.Reward
 - VotingPlugin.Commands.AdminVote.ServerDta.Edit
