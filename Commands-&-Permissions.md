@@ -12,7 +12,7 @@
 /v Points - View your points  
 /v Points (Player) - View pionts of other player  
 /v Reward - Open VoteReward GUI  
-/v Reward (SiteName) - Open VoteURL GUI for VoteSite  
+/v Reward (SiteName) - Open VoteReward GUI for VoteSite  
 /v Today - View who list of who voted today  
 /v Today (Number) - Open page of who Voted Today  
 /v Top - Open list of Top Voters  
