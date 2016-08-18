@@ -17,9 +17,9 @@
 /v Today (Number) - Open page of who Voted Today  
 /v Top - Open list of Top Voters  
 /v Top (Number) - Open page of Top Voters  
-/v Top (Number) Daily - Open page of Top Voters
-/v Top (Number) Monthly - Open page of Top Voters
-/v Top (Number) Weekly - Open page of Top Voters
+/v Top (Number) Daily - Open page of Top Voters  
+/v Top (Number) Monthly - Open page of Top Voters  
+/v Top (Number) Weekly - Open page of Top Voters  
 /v Total - View your total votes  
 /v Total (Player) - View other players total votes  
 /v Total All - View server total votes  
