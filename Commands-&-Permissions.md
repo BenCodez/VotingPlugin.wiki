@@ -26,8 +26,10 @@
 /v URL - Open VoteURL GUI  
   
 # Admin Commands (/avhelp):  
+/av AddPoints (Player) (Number) - Add to players voting points  
 /av Config SetDebug (True/False) - Set Debug on or off  
 /av Convert GAListener - Convert from GAL to VotingPlugin  
+/av ConvertData - Convert to new data files  
 /av Help/? - See this page  
 /av Help/? (Number) - See this page  
 /av Perms - List perms  
@@ -42,6 +44,7 @@
 /av Rewards - List VoteSites  
 /av Rewards (Reward) - View Site Info  
 /av ServerData SetPrevMonth (Number) - Edit PrevMonth, ADVANCED USERS ONLY  
+/av SetPoints (Player) (Number) - Set players voting points  
 /av SetTotal (Player) (SiteName) (Number) - Set Total votes of player  
 /av Sites - List VoteSites  
 /av Sites (SiteName) - View Site Info  
@@ -59,48 +62,53 @@
 /av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL  
   
 ##Premissions (Can be seen ingame with /av Perms):
-- VotingPlugin.Commands.AdminVote.Config.Edit
-- VotingPlugin.Commands.AdminVote.Convert
-- VotingPlugin.Commands.AdminVote.Help
-- VotingPlugin.Commands.AdminVote.Perms
-- VotingPlugin.Commands.AdminVote.Reload
-- VotingPlugin.Commands.AdminVote.Report
-- VotingPlugin.Commands.AdminVote.Reset.Total
-- VotingPlugin.Commands.AdminVote.Reset.Total.Player
-- VotingPlugin.Commands.AdminVote.Reward.Edit
-- VotingPlugin.Commands.AdminVote.Rewards
-- VotingPlugin.Commands.AdminVote.Rewards.Reward
-- VotingPlugin.Commands.AdminVote.ServerDta.Edit
-- VotingPlugin.Commands.AdminVote.Set.Total
-- VotingPlugin.Commands.AdminVote.Sites
-- VotingPlugin.Commands.AdminVote.Sites.Site
-- VotingPlugin.Commands.AdminVote.TriggerPlayerVoteEvent
-- VotingPlugin.Commands.AdminVote.UpdateCheck
-- VotingPlugin.Commands.AdminVote.UUID
-- VotingPlugin.Commands.AdminVote.Version
-- VotingPlugin.Commands.AdminVote.Vote
-- VotingPlugin.Commands.AdminVote.VoteSite.Check
-- VotingPlugin.Commands.AdminVote.VoteSite.Edit
-- VotingPlugin.Commands.Vote.GUI
-- VotingPlugin.Commands.Vote.Help
-- VotingPlugin.Commands.Vote.Info
-- VotingPlugin.Commands.Vote.Info.Other
-- VotingPlugin.Commands.Vote.Last
-- VotingPlugin.Commands.Vote.Last.Other
-- VotingPlugin.Commands.Vote.Next
-- VotingPlugin.Commands.Vote.Next.Other
-- VotingPlugin.Commands.Vote.Party
-- VotingPlugin.Commands.Vote.Reward
-- VotingPlugin.Commands.Vote.Today
-- VotingPlugin.Commands.Vote.Top
-- VotingPlugin.Commands.Vote.Top.Daily
-- VotingPlugin.Commands.Vote.Top.Monthly
-- VotingPlugin.Commands.Vote.Top.Weekly
-- VotingPlugin.Commands.Vote.Total
-- VotingPlugin.Commands.Vote.Total.All
-- VotingPlugin.Commands.Vote.Total.Other
-- VotingPlugin.Commands.Vote.URL
-- VotingPlugin.Login.RemindVotes
-- VotingPlugin.Player
-- VotingPlugin.Signs.Create
-- VotingPlugin.TopVoter.Ignore
+VotingPlugin.Admin.Debug
+VotingPlugin.Commands.AdminVote.AddPoints
+VotingPlugin.Commands.AdminVote.Config.Edit
+VotingPlugin.Commands.AdminVote.Convert
+VotingPlugin.Commands.AdminVote.ConvertData
+VotingPlugin.Commands.AdminVote.Help
+VotingPlugin.Commands.AdminVote.Perms
+VotingPlugin.Commands.AdminVote.Reload
+VotingPlugin.Commands.AdminVote.Report
+VotingPlugin.Commands.AdminVote.Reset.Total
+VotingPlugin.Commands.AdminVote.Reset.Total.Player
+VotingPlugin.Commands.AdminVote.Reward.Edit
+VotingPlugin.Commands.AdminVote.Rewards
+VotingPlugin.Commands.AdminVote.Rewards.Reward
+VotingPlugin.Commands.AdminVote.ServerDta.Edit
+VotingPlugin.Commands.AdminVote.Set.Total
+VotingPlugin.Commands.AdminVote.SetPoints
+VotingPlugin.Commands.AdminVote.Sites
+VotingPlugin.Commands.AdminVote.Sites.Site
+VotingPlugin.Commands.AdminVote.TriggerPlayerVoteEvent
+VotingPlugin.Commands.AdminVote.UpdateCheck
+VotingPlugin.Commands.AdminVote.UUID
+VotingPlugin.Commands.AdminVote.Version
+VotingPlugin.Commands.AdminVote.Vote
+VotingPlugin.Commands.AdminVote.VoteSite.Check
+VotingPlugin.Commands.AdminVote.VoteSite.Edit
+VotingPlugin.Commands.Vote.GUI
+VotingPlugin.Commands.Vote.Help
+VotingPlugin.Commands.Vote.Info
+VotingPlugin.Commands.Vote.Info.Other
+VotingPlugin.Commands.Vote.Last
+VotingPlugin.Commands.Vote.Last.Other
+VotingPlugin.Commands.Vote.Next
+VotingPlugin.Commands.Vote.Next.Other
+VotingPlugin.Commands.Vote.Party
+VotingPlugin.Commands.Vote.Points
+VotingPlugin.Commands.Vote.Points.Other
+VotingPlugin.Commands.Vote.Reward
+VotingPlugin.Commands.Vote.Today
+VotingPlugin.Commands.Vote.Top
+VotingPlugin.Commands.Vote.Top.Daily
+VotingPlugin.Commands.Vote.Top.Monthly
+VotingPlugin.Commands.Vote.Top.Weekly
+VotingPlugin.Commands.Vote.Total
+VotingPlugin.Commands.Vote.Total.All
+VotingPlugin.Commands.Vote.Total.Other
+VotingPlugin.Commands.Vote.URL
+VotingPlugin.Login.RemindVotes
+VotingPlugin.Player
+VotingPlugin.Signs.Create
