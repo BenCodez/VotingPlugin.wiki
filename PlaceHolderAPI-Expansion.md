@@ -7,4 +7,4 @@
 %VotingPlugin_Next_SITENAME% - Returns next you can vote for votesite (same as /vnext)
 %VotingPlugin_Last_SITENAME% - Returns date of last vote for site (same as /vlast)
 %VotingPlugin_Points% - Returns points of player  
-%VotingPlugin_VotePartyVotesNeeded% _ Returns number of votes needed for vote party
+%VotingPlugin_VotePartyVotesNeeded% - Returns number of votes needed for vote party
