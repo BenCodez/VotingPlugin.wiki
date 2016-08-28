@@ -1,8 +1,5 @@
 ### Future Plans:
 
-- Allow multiple lines in formats where applicable
-- Support java 7? (Would require some rewrites of certain features)
-- Add preset values in newly generated reward files
 - Language files?
 - Set when all votes need to be done for reward (not just per day)?
 - Other Plugin Support? (Holograms, slimefun, etc)
