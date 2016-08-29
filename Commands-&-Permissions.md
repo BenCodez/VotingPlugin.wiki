@@ -30,6 +30,7 @@
 /av Config SetDebug (True/False) - Set Debug on or off  
 /av Convert GAListener - Convert from GAL to VotingPlugin  
 /av ConvertData - Convert to new data files  
+/av GUI - Admin GUI  
 /av Help/? - See this page  
 /av Help/? (Number) - See this page  
 /av Perms - List perms  
@@ -67,13 +68,13 @@ VotingPlugin.Commands.AdminVote.AddPoints
 VotingPlugin.Commands.AdminVote.Config.Edit
 VotingPlugin.Commands.AdminVote.Convert
 VotingPlugin.Commands.AdminVote.ConvertData
+VotingPlugin.Commands.AdminVote.GUI
 VotingPlugin.Commands.AdminVote.Help
 VotingPlugin.Commands.AdminVote.Perms
 VotingPlugin.Commands.AdminVote.Reload
 VotingPlugin.Commands.AdminVote.Report
 VotingPlugin.Commands.AdminVote.Reset.Total
 VotingPlugin.Commands.AdminVote.Reset.Total.Player
-VotingPlugin.Commands.AdminVote.Reward.Edit
 VotingPlugin.Commands.AdminVote.Rewards
 VotingPlugin.Commands.AdminVote.Rewards.Reward
 VotingPlugin.Commands.AdminVote.ServerDta.Edit
