@@ -4,5 +4,5 @@ Make sure you have the latest version of AdvancedCore and VotingPlugin. If issue
 ## Can I do a test vote?
 Yes, use /av Vote (Player) (SiteName).
 
-## How do I add rewards
+## How do I add rewards for voting?
 In each voting site file, there is an option for a list of rewards. The rewards are reward files, see the default vote site file, and reward file on how to use them.
