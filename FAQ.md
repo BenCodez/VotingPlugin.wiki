@@ -6,3 +6,5 @@ Yes, use /av Vote (Player) (SiteName).
 
 ## How do I add rewards for voting?
 In each voting site file, there is an option for a list of rewards. The rewards are reward files, see the default vote site file, and reward file on how to use them.
+
+### Think a question should be added? Let me know!
