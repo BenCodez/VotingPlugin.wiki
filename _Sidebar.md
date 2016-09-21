@@ -2,7 +2,7 @@
 [Installing & Requirements](https://github.com/Ben12345rocks/VotingPlugin/wiki/Installing-&-Requirements)  
 [Setup](https://github.com/Ben12345rocks/VotingPlugin/wiki/Setting-Up)  
 [Adding VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites)  
-[Reward Files](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-file)  
+[Reward Files](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files)  
 [Cumulative Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/CumulativeReward)
 [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
