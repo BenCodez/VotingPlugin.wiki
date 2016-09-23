@@ -2,16 +2,16 @@
 
 See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/VoteSites/ExampleVoteSite.yml)
 
-**Note: This is for version 4.0+, so just copying and pasting won't work for older versions, as it is different!**
+Create VoteSite files:  
+  * Vote on website, will cause file to be autocreated and disabled by default, make sure to open the file and enable it (Located at VotingPlugin/VoteSites/SITENAMEHERE.yml - SiteName will be the service site by default)
+  * Create file manually, take a look at the VoteSiteExample.yml - File name is the site name (Without .yml)
+  * Create ingame, /av gui (Middle click votesites)
 
-Adding a VoteSite:
-* Configure votifier if not done so (very important)
-* Cast a vote and in console (or log) you will see it will say unregistered site - if not registered in config (and received a vote from "SiteHere") - This is the ServiceSite that must be added in the config of the vote site file, else votes won't work properly. 
-* If enabled, the plugin can automaticly generate the votesite on vote, and automaticly put in the service site i there (Recommended)
-* If not enabled in Config.yml, do /av VoteSite (Sitename) create - This will generate the file with default values. Then set the service site with /av VoteSite (SiteName) SetServiceSite (ServiceSite). Configure the rest to your liking
-
+Configuration:
 * List what reward files you want to give as a reward (Define rewards in the reward files)
 * Enabled the votesite and your all good to go
+* VoteDelay is how often you can vote, this won't prevent votes but is used for stuff like /vnext
+* VoteURL - URL in /vote
  
 Example vote site:
 
