@@ -1,8 +1,5 @@
-### Future Plans:
+## Future Plans:
 
-- Language files?
-- Set when all votes need to be done for reward (not just per day)?
-- Animated Messages
-- Log file
+### See the [issues](https://github.com/Ben12345rocks/VotingPlugin/issues) page for future additions/improvements
 
 #### Message me what you want added!
