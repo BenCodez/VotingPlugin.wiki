@@ -11,7 +11,7 @@ Configuration:
 * List what reward files you want to give as a reward (Define rewards in the reward files)
 * Enabled the votesite and your all good to go
 * VoteDelay is how often you can vote, this won't prevent votes but is used for stuff like /vnext
-* VoteURL - URL in /vote
+* VoteURL - URL in /vote or GUI's
  
 Example vote site:
 
