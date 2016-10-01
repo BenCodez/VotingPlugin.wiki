@@ -1,4 +1,6 @@
-### Wanna have players rewarded on multiple servers on one vote? Here's how! For Version 3.6+
+### Wanna have players rewarded on multiple servers on one vote? Here's how! 
+
+Have the plugin installed on the main spigot server that receives the votes from the voting sites. **The plugin does not get installed on bungee.**
 
 In BungeeVoting.yml, add in your votifier information of the server you want to sent votes too. This supports multiple servers. Make sure to set Enabled to true. Here is an example:
 
@@ -17,9 +19,9 @@ In BungeeVoting.yml, add in your votifier information of the server you want to 
         ServiceSite: ''
 
 
-#### How it works:
-#####One main server receives the votes from the voting sites and forwards them to any other server defined in the config.
+### How it works:
+####One main server receives the votes from the voting sites and forwards them to any other server defined in the config.
 
-#### You could also get any plugin that allows bungee voting as well, as long as it triggers the same votifier event on the server it will work
+### You could also get any plugin that allows bungee voting as well, as long as it triggers the same votifier event on the server it will work
 
 #### If you run into issues, leave them in the issues section (or on spigot page)
