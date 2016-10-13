@@ -23,7 +23,7 @@
 /v Total - View your total votes  
 /v Total (Player) - View other players total votes  
 /v Total All - View server total votes  
-/v shop  - Open VoteShop GUI
+/v shop - Open VoteShop GUI  
 /v URL - Open VoteURL GUI  
   
 # Admin Commands (/avhelp):  
