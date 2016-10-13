@@ -23,6 +23,7 @@
 /v Total - View your total votes  
 /v Total (Player) - View other players total votes  
 /v Total All - View server total votes  
+/v shop  - Open VoteShop GUI
 /v URL - Open VoteURL GUI  
   
 # Admin Commands (/avhelp):  
@@ -109,6 +110,7 @@ VotingPlugin.Commands.Vote.Top.Weekly
 VotingPlugin.Commands.Vote.Total  
 VotingPlugin.Commands.Vote.Total.All  
 VotingPlugin.Commands.Vote.Total.Other  
+VotingPlugin.Commands.Vote.Shop  
 VotingPlugin.Commands.Vote.URL  
 VotingPlugin.Login.RemindVotes  
 VotingPlugin.Player  
