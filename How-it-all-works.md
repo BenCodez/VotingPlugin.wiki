@@ -1,0 +1,10 @@
+I've been noticing many people saying this plugin is not intuitive enough, so I decided to create this page in the goal of making everything make since.
+
+### Vote Sites
+VoteSites are located in VoteSites.yml, look at the example that is created in the VotingPlugin folder (or on github)
+There is already a wiki page on this and I don't want to reiterate myself, but the general gist is that on vote of this site (based on service site) it runs the the reward files listed. You can edit/add them ingame (/av gui)
+
+### Reward Files
+Reward files is a file located in AdvancedCore/Rewards that can be executed in order to give a player a reward. They can be rather simple and small files, or rather large files with many parts. You can edit them ingame (/acore gui)
+
+### Hope this helps a few people who have trouble with understanding the plugin.
