@@ -2,9 +2,9 @@
 2. Restart Server
 3. Make sure votifier is properly setup, as in server gets votes - Good video tutorial can be found [here](https://www.youtube.com/watch?v=KlzjHYSb5nU)
 4. Now setup VoteSites/Rewards:  
-  1. [Create VoteSite files](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites):  
-    * Vote on website, will cause file to be autocreated and disabled by default, make sure to open the file and enable it (Located at VotingPlugin/VoteSites/SITENAMEHERE.yml - SiteName will be the service site by default)
-    * Create file manually, take a look at the VoteSiteExample.yml - File name is the site name (Without .yml)
+  1. [Create VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites):  
+    * Vote on website, will cause a site to be autocreated
+    * Add manually to VoteSites.yml (See the example in there)
     * Create ingame, /av gui (Middle click votesites)
   2. Setup [Reward files](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files):  
     * Create/Configure ingame, /acore gui (Middle click the reward icon)
