@@ -22,14 +22,6 @@ JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 - Using object:
   - Give vote site rewards: `voteSite.giveRewards(user); // user is user object`
 
-####Reward object
-- Similar to vote sites, there is a reward object that handles the actual reward giving
-- The class ConfigRewards handles editing/reading reward files
-- Creating object:
-    `ConfigRewards.getInstance().getReward(reward)`
-- Using object:
-  - Run reward: `reward.giveReward(user); // user is user object`  
-
 ####Adding commands into /v or /av
 - With my command system, you can add your own custom commands in /vote or /adminvote, with tab complete support
 - Define what arguments to add ("(player)","(sitename)","(string)","(number)","(reward)","(list)","(boolean)" are ones the plugin will add tab support and for example, check if argument is a number)
