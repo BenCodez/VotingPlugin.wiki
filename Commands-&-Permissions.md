@@ -28,31 +28,31 @@
 /v URL - Open VoteURL GUI  
   
 # Admin Commands (/avhelp):  
-/av AddPoints (Player) (Number) - Add to players voting points
-/av Config SetDebug (True/False) - Set Debug on or off
-/av Convert GAListener - Convert from GAL to VotingPlugin
-/av GUI - Admin GUI
-/av Help/? - See this page
-/av Help/? (Number) - See this page
-/av Perms - List perms
-/av Reload - Reload plugin
-/av Report - Create a zip file to send for debuging
-/av Reset Totals - Reset totals for all players/av SetPoints (Player) (Number) - Set players voting points
-/av SetTotal (Player) (SiteName) (Number) - Set Total votes of player
-/av Sites - List VoteSites
-/av Sites (SiteName) - View Site Info
-/av TriggerPlayerVoteEvent (Player) (SiteName) - Trigger vote event, used for testing
-/av UpdateCheck - Check for update
-/av UUID (Player) - View UUID of player
-/av Version - List version info
-/av Vote (Player) (SiteName) - Trigger manual vote
-/av VoteSite (SiteName) Check - Check to see if VoteSite is valid
-/av VoteSite (SiteName) Create - Create VoteSite
-/av VoteSite (SiteName) SetEnabled (True/False) - Set VoteSite Enabled
-/av VoteSite (SiteName) SetPriority (Number) - Set VoteSite Priority
-/av VoteSite (SiteName) SetServiceSite (Text) - Set VoteSite SerivceSite
-/av VoteSite (SiteName) SetVoteDelay (Number) - Set VoteSite VoteDelay
-/av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL
+/av AddPoints (Player) (Number) - Add to players voting points  
+/av Config SetDebug (True/False) - Set Debug on or off  
+/av Convert GAListener - Convert from GAL to VotingPlugin  
+/av GUI - Admin GUI  
+/av Help/? - See this page  
+/av Help/? (Number) - See this page  
+/av Perms - List perms  
+/av Reload - Reload plugin  
+/av Report - Create a zip file to send for debuging  
+/av Reset Totals - Reset totals for all players/av SetPoints (Player) (Number) - Set players voting points  
+/av SetTotal (Player) (SiteName) (Number) - Set Total votes of player  
+/av Sites - List VoteSites  
+/av Sites (SiteName) - View Site Info  
+/av TriggerPlayerVoteEvent (Player) (SiteName) - Trigger vote event, used for testing  
+/av UpdateCheck - Check for update  
+/av UUID (Player) - View UUID of player  
+/av Version - List version info  
+/av Vote (Player) (SiteName) - Trigger manual vote  
+/av VoteSite (SiteName) Check - Check to see if VoteSite is valid  
+/av VoteSite (SiteName) Create - Create VoteSite  
+/av VoteSite (SiteName) SetEnabled (True/False) - Set VoteSite Enabled  
+/av VoteSite (SiteName) SetPriority (Number) - Set VoteSite Priority  
+/av VoteSite (SiteName) SetServiceSite (Text) - Set VoteSite SerivceSite  
+/av VoteSite (SiteName) SetVoteDelay (Number) - Set VoteSite VoteDelay  
+/av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL  
   
 ##Premissions (Can be seen ingame with /av Perms):
 VotingPlugin.Admin.Debug
