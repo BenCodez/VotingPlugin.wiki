@@ -1,4 +1,4 @@
-# Player Commands (VotingPlugin.Player):
+# Player Commands/Perms (VotingPlugin.Player):
 /v - See voting URLs  
 /v GUI - Open VoteGUI  : VotingPlugin.Commands.Vote.GUI  
 /v Help/? - View this page  : VotingPlugin.Commands.Vote.Help  
@@ -18,9 +18,10 @@
 /v Top (Number) Weekly - Open page of Top Voters  : VotingPlugin.Commands.Vote.Top.Weekly  
 /v Total - View your total votes  : VotingPlugin.Commands.Vote.Total  
 /v shop - Open VoteShop GUI  : VotingPlugin.Commands.Vote.Shop  
-/v URL - Open VoteURL GUI  : VotingPlugin.Commands.Vote.URL  
+/v URL - Open VoteURL GUI  : VotingPlugin.Commands.Vote.URL 
+VotingPlugin.Login.RemindVotes 
 
-# Mod Commands (VotingPlugin.Mod):
+# Mod Commands/Perms (VotingPlugin.Mod):
 /v GUI (Player) - Open VoteGUI of another player  : VotingPlugin.Commands.Vote.GUI.Other  
 /v Info (Player) - See other players info  : VotingPlugin.Commands.Vote.Info.Other  
 /v Last (Player) - See other players last votes  : VotingPlugin.Commands.Vote.Last.Other  
@@ -28,8 +29,9 @@
 /v Points (Player) - View pionts of other player  : VotingPlugin.Commands.Vote.Points.Other  
 /v Total (Player) - View other players total votes  : VotingPlugin.Commands.Vote.Total.Other  
 /v Total All - View server total votes  : VotingPlugin.Commands.Vote.Total.All  
+VotingPlugin.TopVoter.Ignore
 
-# Admin Commands  (VotingPlugin.Admin):
+# Admin Commands/Perms  (VotingPlugin.Admin):
 /av AddPoints (Player) (Number) - Add to players voting points  : VotingPlugin.Commands.AdminVote.AddPoints  
 /av Config SetDebug (True/False) - Set Debug on or off  : VotingPlugin.Commands.AdminVote.Config.Edit  
 /av Convert GAListener - Convert from GAL to VotingPlugin  : VotingPlugin.Commands.AdminVote.Convert  
@@ -57,4 +59,5 @@
 /av VoteSite (SiteName) SetServiceSite (Text) - Set VoteSite SerivceSite  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
 /av VoteSite (SiteName) SetVoteDelay (Number) - Set VoteSite VoteDelay  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
 /av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
-  
+VotingPlugin.Signs.Create  
+VotingPlugin.Admin.Debug  
