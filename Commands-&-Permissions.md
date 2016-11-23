@@ -1,4 +1,4 @@
-## Player Commands/Perms (VotingPlugin.Player Default:true) :
+## Player Commands/Perms (VotingPlugin.Player Default:true):
 /v - See voting URLs  
 /v GUI - Open VoteGUI  : VotingPlugin.Commands.Vote.GUI  
 /v Help/? - View this page  : VotingPlugin.Commands.Vote.Help  
