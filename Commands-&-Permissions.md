@@ -1,4 +1,4 @@
-# Player Commands/Perms (VotingPlugin.Player):
+## Player Commands/Perms (VotingPlugin.Player Default:true) :
 /v - See voting URLs  
 /v GUI - Open VoteGUI  : VotingPlugin.Commands.Vote.GUI  
 /v Help/? - View this page  : VotingPlugin.Commands.Vote.Help  
@@ -21,7 +21,7 @@
 /v URL - Open VoteURL GUI  : VotingPlugin.Commands.Vote.URL 
 VotingPlugin.Login.RemindVotes 
 
-# Mod Commands/Perms (VotingPlugin.Mod):
+## Mod Commands/Perms (VotingPlugin.Mod):
 /v GUI (Player) - Open VoteGUI of another player  : VotingPlugin.Commands.Vote.GUI.Other  
 /v Info (Player) - See other players info  : VotingPlugin.Commands.Vote.Info.Other  
 /v Last (Player) - See other players last votes  : VotingPlugin.Commands.Vote.Last.Other  
@@ -31,7 +31,7 @@ VotingPlugin.Login.RemindVotes
 /v Total All - View server total votes  : VotingPlugin.Commands.Vote.Total.All  
 VotingPlugin.TopVoter.Ignore
 
-# Admin Commands/Perms  (VotingPlugin.Admin):
+## Admin Commands/Perms  (VotingPlugin.Admin):
 /av AddPoints (Player) (Number) - Add to players voting points  : VotingPlugin.Commands.AdminVote.AddPoints  
 /av Config SetDebug (True/False) - Set Debug on or off  : VotingPlugin.Commands.AdminVote.Config.Edit  
 /av Convert GAListener - Convert from GAL to VotingPlugin  : VotingPlugin.Commands.AdminVote.Convert  
