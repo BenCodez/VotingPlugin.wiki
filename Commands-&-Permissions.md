@@ -9,6 +9,10 @@
 /v Last - See your last votes  : VotingPlugin.Commands.Vote.Last  
 /v Reward - Open VoteReward GUI  : VotingPlugin.Commands.Vote.Reward  
 /v Reward (SiteName) - Open VoteReward GUI for VoteSite  : VotingPlugin.Commands.Vote.Reward  
+/v SelectChoiceReward - Let user select his choice reward : VotingPlugin.SelectChoiceReward  
+/v SelectChoiceReward (Reward) - Let user select his choice reward : VotingPlugin.SelectChoiceReward  
+/v SetRequestMethod - SetRequestMethod  (No perms needed)
+/v SetRequestMethod (RequestMethod) - SetRequestMethod  (No perms needed)
 /v Today - View who list of who voted today  : VotingPlugin.Commands.Vote.Today  
 /v Today (Number) - Open page of who Voted Today  : VotingPlugin.Commands.Vote.Today  
 /v Top - Open list of Top Voters  : VotingPlugin.Commands.Vote.Top  
@@ -34,7 +38,8 @@ VotingPlugin.TopVoter.Ignore
 ## Admin Commands/Perms  (VotingPlugin.Admin):
 /av AddPoints (Player) (Number) - Add to players voting points  : VotingPlugin.Commands.AdminVote.AddPoints  
 /av Config SetDebug (True/False) - Set Debug on or off  : VotingPlugin.Commands.AdminVote.Config.Edit  
-/av Convert GAListener - Convert from GAL to VotingPlugin  : VotingPlugin.Commands.AdminVote.Convert  
+/av Convert GAListener - Convert from GAL to VotingPlugin  : VotingPlugin.Commands.AdminVote.Convert 
+/av GiveReward (Reward) (Player) - Give a player a reward file :  
 /av GUI - Admin GUI  : VotingPlugin.Commands.AdminVote.GUI  
 /av Help/? - See this page  : VotingPlugin.Commands.AdminVote.Help  
 /av Help/? (Number) - See this page  : VotingPlugin.Commands.AdminVote.Help  
@@ -49,6 +54,8 @@ VotingPlugin.TopVoter.Ignore
 /av Sites (SiteName) - View Site Info  : VotingPlugin.Commands.AdminVote.Sites.Site  
 /av TriggerPlayerVoteEvent (Player) (SiteName) - Trigger vote event, used for testing  : VotingPlugin.Commands.AdminVote.TriggerPlayerVoteEvent  
 /av UpdateCheck - Check for update  : VotingPlugin.Commands.AdminVote.UpdateCheck  
+/av Users - Open UserGUI : VotingPlugin.UserEdit  
+/av Users (Player) - Open UserGUI : VotingPlugin.UserEdit  
 /av UUID (Player) - View UUID of player  : VotingPlugin.Commands.AdminVote.UUID  
 /av Version - List version info  : VotingPlugin.Commands.AdminVote.Version  
 /av Vote (Player) (SiteName) - Trigger manual vote  : VotingPlugin.Commands.AdminVote.Vote  
