@@ -1,5 +1,10 @@
-## Future Plans:
+### 5.2 Beta ([Download](https://www.dropbox.com/s/zyt6bfllm73n6wb/VotingPlugin.jar?dl=0)):
+#### Beta 1 Changes:
+- Changes to how user data is stored
+- Added support for SQLITE
+- Added more stats on certain features
+- Improvements to random number pickers
 
-### See the [issues](https://github.com/Ben12345rocks/VotingPlugin/issues) page for future additions/improvements
+### Check out the [issues](https://github.com/Ben12345rocks/VotingPlugin/issues) page for future additions/improvements
 
 #### Message me what you want added!
