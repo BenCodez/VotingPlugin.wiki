@@ -6,6 +6,8 @@
 - Improvements to random number pickers
 - Hopefully fixed some commands taking time to execute
 
+### Please Report Bugs to [5.2 Version Plans](https://github.com/Ben12345rocks/VotingPlugin/issues/151)!
+
 ### Check out the [issues](https://github.com/Ben12345rocks/VotingPlugin/issues) page for future additions/improvements
 
 #### Message me what you want added!
