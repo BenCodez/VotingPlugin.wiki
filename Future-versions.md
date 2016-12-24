@@ -1,6 +1,6 @@
-### 5.2 Beta (Download will be available soon!):
+### 5.2 Beta ([Download](https://www.dropbox.com/s/zyt6bfllm73n6wb/VotingPlugin.jar?dl=0)):
 #### Beta 1 Changes:
-- Changes to how user data is stored (This does break old data files, but I added a convert to update old data files upon update, isn't fully tested though)
+- Changes to how user data is stored (This does break old data files, use "/av updatedatafiles" to update the data files )
 - Added support for SQLITE
 - Added more stats on certain features
 - Improvements to random number pickers
