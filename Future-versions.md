@@ -1,6 +1,6 @@
 ### 5.2 Beta (Download will be available soon!):
 #### Beta 1 Changes:
-- Changes to how user data is stored (This will break all old data files, sorry! I'll add a converter for old data files soon)
+- Changes to how user data is stored (This does break old data files, but I added a convert to update old data files upon update, isn't fully tested though)
 - Added support for SQLITE
 - Added more stats on certain features
 - Improvements to random number pickers
