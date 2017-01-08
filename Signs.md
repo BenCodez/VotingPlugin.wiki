@@ -2,7 +2,7 @@
 ![Adding a sign](http://i.imgur.com/yMqtC5r.png)
 Line 1: [VotingPlugin]  
 Line 2: Position  
-Line 3: All/VoteSiteName  
+Line 3: All/Monthly/Weekly/Daily
 
 ## Example:  
 ![Example](http://imgur.com/NTCOqlQ.png)
