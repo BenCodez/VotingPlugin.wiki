@@ -66,5 +66,5 @@ VotingPlugin.TopVoter.Ignore
 /av VoteSite (SiteName) SetServiceSite (Text) - Set VoteSite SerivceSite  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
 /av VoteSite (SiteName) SetVoteDelay (Number) - Set VoteSite VoteDelay  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
 /av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
-VotingPlugin.Signs.Create  
+VotingPlugin.Sign.Create  
 VotingPlugin.Admin.Debug  
