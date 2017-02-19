@@ -23,6 +23,7 @@
 /v Total - View your total votes  : VotingPlugin.Commands.Vote.Total  
 /v shop - Open VoteShop GUI  : VotingPlugin.Commands.Vote.Shop  
 /v URL - Open VoteURL GUI  : VotingPlugin.Commands.Vote.URL 
+/v URL (SiteName) - Open VoteURL GUI  : VotingPlugin.Commands.Vote.URL.VoteSite 
 VotingPlugin.Login.RemindVotes 
 
 ## Mod Commands/Perms (VotingPlugin.Mod):
