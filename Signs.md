@@ -1,5 +1,5 @@
 ## Adding a sign  
-![Adding a sign](http://i.imgur.com/w2PRmQv.png)
+![Adding a sign](http://i.imgur.com/w2PRmQv.png)  
 Line 1: [VotingPlugin]  
 Line 2: Position  
 Line 3: All/Monthly/Weekly/Daily
@@ -13,5 +13,5 @@ Line 3: All/Monthly/Weekly/Daily
 ![3x3 Cube of heads](http://imgur.com/RNVPNJv.png)
 
 ## Setup Example
-![Vote Signs Setup](http://i.imgur.com/zfLOxZf.png)
+![Vote Signs Setup](http://i.imgur.com/zfLOxZf.png)  
 #### Note: Signs must be placed in order from 1-5 (else heads won't update properly)
