@@ -37,6 +37,9 @@ Configuration:
         # Do not include colors here
         VoteURL: 'link to vote URL here, used in /vote'
 
+        # Display name of voting site
+        Name: 'ExampleVoteSite'
+
         # Time between votes in hours (used for /vote next)
         # Most sites are 24 hours
         VoteDelay: 24
