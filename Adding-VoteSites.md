@@ -8,8 +8,8 @@ Create VoteSite:
   * Create ingame, /av gui (Middle click votesites)
 
 Configuration:
-* List what reward files you want to give as a reward (Define rewards in the reward files)
-* Enabled the votesite and your all good to go
+* Define [rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)
+* Enable the votesite and your all good to go
 * VoteDelay is how often you can vote, this won't prevent votes but is used for stuff like /vnext
 * VoteURL - URL in /vote or GUI's
 
@@ -41,19 +41,10 @@ Configuration:
         # Most sites are 24 hours
         VoteDelay: 24
 
-        # List of reward files to give to voter
+        # Rewards
+        # See: https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards
         Rewards:
         - 'ExampleReward'
-              
-        # This is not needed
-        # Rewards to give once certain number of votes reached for this vote site
-        # Rewards work similar to above
-        Cumulative:
-          # Number of votes required to give this reward
-          Votes: 20
-          # List of reward files   to give on cumulativereward
-          Rewards:
-          - 'ExampleReward'
    
 
 
