@@ -3,21 +3,19 @@ Want to hook into my plugin? Here's a basic overview on the API. This is useful 
 JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 
 ####User object:
-- I use a user object to handle most things with a user, there is a Data class that actually handles the file reading/editing
+- I use a user object to handle most things with a user
 - Creating object:  
-    `new User(playerName);`  
-    `new User(new UUID(uuid)); // uuid as string`  
-    `new User(player); // player = Player object`  
+  - `UserManager.getInstance().getVotingPlugin(playerName);`
+  - `UserManager.getInstance().getVotingPlugin(player);`
+  - `UserManager.getInstance().getVotingPlugin(new UUID(uuid));`
 - Using Examples:  
-  - Get total votes: `user.getTotalVotes();`  
   - Get user points: `user.getPoints();`  
   - Set user points: `user.setPoints(int);`  
 
 ####VoteSite object:
-- Similary, I use a votesite object to handle stuff with votesites
+- Similary, I use a votesite object to handle stuff with vote sites
 - The class ConfigVoteSites that handles the file reading/editing
 - Create object:   
-    `new VoteSite(siteName);`  
     `plugin.getVoteSite(name);`
 - Using object:
   - Give vote site rewards: `voteSite.giveRewards(user); // user is user object`
