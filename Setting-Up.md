@@ -5,7 +5,7 @@
   * Vote on website, will cause a site to be autocreated (if enabled in config, default is true)
   * Add manually to VoteSites.yml (See the example)
   * Create ingame, /av gui (Middle click votesites and enter name, then enter values)
-5. Setup [Rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards):  
+5. Setup [Rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)  
 5. Try voting and testing if all is working, use "/av vote (player) (site)" to do fake votes
 5. Setup Permissions (By default, players will get the permission VotingPlugin.Player, which gives them the main player commands)
 6. Configure to your likings
