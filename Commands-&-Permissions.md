@@ -1,71 +1,78 @@
-## Player Commands/Perms (VotingPlugin.Player Default:true):
-/v - See voting URLs  
-/v GUI - Open VoteGUI  : VotingPlugin.Commands.Vote.GUI  
-/v Help/? - View this page  : VotingPlugin.Commands.Vote.Help  
-/v Info - See player info  : VotingPlugin.Commands.Vote.Info  
-/v Party - View current amount of votes and how many more needed  : VotingPlugin.Commands.Vote.Party  
-/v Points - View your points  : VotingPlugin.Commands.Vote.Points  
-/v Next - See your next votes  : VotingPlugin.Commands.Vote.Next  
-/v Last - See your last votes  : VotingPlugin.Commands.Vote.Last  
-/v Reward - Open VoteReward GUI  : VotingPlugin.Commands.Vote.Reward  
-/v Reward (SiteName) - Open VoteReward GUI for VoteSite  : VotingPlugin.Commands.Vote.Reward  
-/v SelectChoiceReward - Let user select his choice reward : VotingPlugin.SelectChoiceReward  
-/v SelectChoiceReward (Reward) - Let user select his choice reward : VotingPlugin.SelectChoiceReward  
-/v SetRequestMethod - SetRequestMethod  (No perms needed)
-/v SetRequestMethod (RequestMethod) - SetRequestMethod  (No perms needed)
-/v Today - View who list of who voted today  : VotingPlugin.Commands.Vote.Today  
-/v Today (Number) - Open page of who Voted Today  : VotingPlugin.Commands.Vote.Today  
-/v Top - Open list of Top Voters  : VotingPlugin.Commands.Vote.Top  
-/v Top (Number) - Open page of Top Voters  : VotingPlugin.Commands.Vote.Top  
-/v Top (Number) Daily - Open page of Top Voters  : VotingPlugin.Commands.Vote.Top.Daily  
-/v Top (Number) Monthly - Open page of Top Voters  : VotingPlugin.Commands.Vote.Top.Monthly  
-/v Top (Number) Weekly - Open page of Top Voters  : VotingPlugin.Commands.Vote.Top.Weekly  
-/v Total - View your total votes  : VotingPlugin.Commands.Vote.Total  
-/v shop - Open VoteShop GUI  : VotingPlugin.Commands.Vote.Shop  
-/v URL - Open VoteURL GUI  : VotingPlugin.Commands.Vote.URL 
-/v URL (SiteName) - Open VoteURL GUI  : VotingPlugin.Commands.Vote.URL.VoteSite 
-VotingPlugin.Login.RemindVotes 
-
-## Mod Commands/Perms (VotingPlugin.Mod):
-/v GUI (Player) - Open VoteGUI of another player  : VotingPlugin.Commands.Vote.GUI.Other  
-/v Info (Player) - See other players info  : VotingPlugin.Commands.Vote.Info.Other  
-/v Last (Player) - See other players last votes  : VotingPlugin.Commands.Vote.Last.Other  
-/v Next (Player) - See other players next votes  : VotingPlugin.Commands.Vote.Next.Other  
-/v Points (Player) - View pionts of other player  : VotingPlugin.Commands.Vote.Points.Other  
-/v Total (Player) - View other players total votes  : VotingPlugin.Commands.Vote.Total.Other  
-/v Total All - View server total votes  : VotingPlugin.Commands.Vote.Total.All  
-VotingPlugin.TopVoter.Ignore
-
-## Admin Commands/Perms  (VotingPlugin.Admin):
-/av AddPoints (Player) (Number) - Add to players voting points  : VotingPlugin.Commands.AdminVote.AddPoints  
-/av Config SetDebug (True/False) - Set Debug on or off  : VotingPlugin.Commands.AdminVote.Config.Edit  
-/av Convert GAListener - Convert from GAL to VotingPlugin  : VotingPlugin.Commands.AdminVote.Convert 
-/av GiveReward (Reward) (Player) - Give a player a reward file :  
-/av GUI - Admin GUI  : VotingPlugin.Commands.AdminVote.GUI  
-/av Help/? - See this page  : VotingPlugin.Commands.AdminVote.Help  
-/av Help/? (Number) - See this page  : VotingPlugin.Commands.AdminVote.Help  
-/av Perms - List perms  : VotingPlugin.Commands.AdminVote.Perms  
-/av Reload - Reload plugin  : VotingPlugin.Commands.AdminVote.Reload  
-/av Report - Create a zip file to send for debuging  : VotingPlugin.Commands.AdminVote.Report  
-/av Reset Totals - Reset totals for all players  : VotingPlugin.Commands.AdminVote.Reset.Total  
-/av Reset Totals (Player) - Reset totals for player  :VotingPlugin.Commands.AdminVote.Reset.Total.Player  
-/av SetPoints (Player) (Number) - Set players voting points  : VotingPlugin.Commands.AdminVote.SetPoints  
-/av SetTotal (Player) (SiteName) (Number) - Set Total votes of player  : VotingPlugin.Commands.AdminVote.Set.Total  
-/av Sites - List VoteSites  : VotingPlugin.Commands.AdminVote.Sites  
-/av Sites (SiteName) - View Site Info  : VotingPlugin.Commands.AdminVote.Sites.Site  
-/av TriggerPlayerVoteEvent (Player) (SiteName) - Trigger vote event, used for testing  : VotingPlugin.Commands.AdminVote.TriggerPlayerVoteEvent  
-/av UpdateCheck - Check for update  : VotingPlugin.Commands.AdminVote.UpdateCheck  
-/av Users - Open UserGUI : VotingPlugin.UserEdit  
-/av Users (Player) - Open UserGUI : VotingPlugin.UserEdit  
-/av UUID (Player) - View UUID of player  : VotingPlugin.Commands.AdminVote.UUID  
-/av Version - List version info  : VotingPlugin.Commands.AdminVote.Version  
-/av Vote (Player) (SiteName) - Trigger manual vote  : VotingPlugin.Commands.AdminVote.Vote  
-/av VoteSite (SiteName) Check - Check to see if VoteSite is valid  : VotingPlugin.Commands.AdminVote.VoteSite.Check  
-/av VoteSite (SiteName) Create - Create VoteSite  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
-/av VoteSite (SiteName) SetEnabled (True/False) - Set VoteSite Enabled  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
-/av VoteSite (SiteName) SetPriority (Number) - Set VoteSite Priority  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
-/av VoteSite (SiteName) SetServiceSite (Text) - Set VoteSite SerivceSite  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
-/av VoteSite (SiteName) SetVoteDelay (Number) - Set VoteSite VoteDelay  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
-/av VoteSite (SiteName) SetVoteURL (Text) - Set VoteSite VoteURL  : VotingPlugin.Commands.AdminVote.VoteSite.Edit  
-VotingPlugin.Sign.Create  
-VotingPlugin.Admin.Debug  
+Commands and Permissions (From /av perms)
+    /av AddPoints (Player) (Number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
+    /av ClearTotal (Player) : VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
+    /av ClearTotal : VotingPlugin.Commands.AdminVote.ClearTotal.All|VotingPlugin.Admin
+    /av Config SetDebug (True/False) : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
+    /av ConvertFromData (userstorage) : VotingPlugin.Commands.AdminVote.ConvertFromData
+    /av GiveReward (Reward) (Player) : VotingPlugin.GiveReward|VotingPlugin.Admin
+    /av GUI : VotingPlugin.AdminGUI|VotingPlugin.Admin
+    /av GUI : VotingPlugin.Commands.AdminVote.GUI|VotingPlugin.Admin
+    /av Help/? (Number) : VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
+    /av Help/? : VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
+    /av Perms : VotingPlugin.Commands.AdminVote.Perms|VotingPlugin.Admin
+    /av Reload : VotingPlugin.Commands.AdminVote.Reload|VotingPlugin.Admin
+    /av Report : VotingPlugin.Commands.AdminVote.Report|VotingPlugin.Admin
+    /av Report : VotingPlugin.Report|VotingPlugin.Admin
+    /av Rewards (Reward) : VotingPlugin.RewardEdit|VotingPlugin.Admin
+    /av Rewards : VotingPlugin.RewardEdit|VotingPlugin.Admin
+    /av SetPoints (Player) (Number) : VotingPlugin.Commands.AdminVote.SetPoints|VotingPlugin.Admin
+    /av SetTotal AllTime (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.AllTime|VotingPlugin.Admin
+    /av SetTotal Day (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.Day|VotingPlugin.Admin
+    /av SetTotal Month (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.Month|VotingPlugin.Admin
+    /av SetTotal Week (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.Week|VotingPlugin.Admin
+    /av Sites (SiteName) : VotingPlugin.Commands.AdminVote.Sites.Site|VotingPlugin.Admin
+    /av Sites : VotingPlugin.Commands.AdminVote.Sites|VotingPlugin.Admin
+    /av TriggerPlayerVoteEvent (Player) (SiteName) : VotingPlugin.Commands.AdminVote.TriggerPlayerVoteEvent|VotingPlugin.Admin
+    /av UpdateCheck : VotingPlugin.Commands.AdminVote.UpdateCheck|VotingPlugin.Admin
+    /av Users (Player) : VotingPlugin.UserEdit|VotingPlugin.Admin
+    /av Users : VotingPlugin.UserEdit|VotingPlugin.Admin
+    /av UUID (Player) : VotingPlugin.Commands.AdminVote.UUID|VotingPlugin.Admin
+    /av Version : VotingPlugin.Commands.AdminVote.Version|VotingPlugin.Admin
+    /av Vote (Player) (SiteName) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
+    /av VoteSite (SiteName) Check : VotingPlugin.Commands.AdminVote.VoteSite.Check|VotingPlugin.Admin
+    /av VoteSite (SiteName) Create : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
+    /av VoteSite (SiteName) SetEnabled (True/False) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
+    /av VoteSite (SiteName) SetPriority (Number) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
+    /av VoteSite (SiteName) SetServiceSite (Text) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
+    /av VoteSite (SiteName) SetVoteDelay (Number) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
+    /av VoteSite (SiteName) SetVoteURL (Text) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
+    /v : 
+    /v GUI (Player) : VotingPlugin.Commands.Vote.GUI.Other|VotingPlugin.Mod
+    /v GUI : VotingPlugin.Commands.Vote.GUI|VotingPlugin.Player
+    /v Help/? : VotingPlugin.Commands.Vote.Help|VotingPlugin.Player
+    /v Info (Player) : VotingPlugin.Commands.Vote.Info.Other|VotingPlugin.Mod
+    /v Info : VotingPlugin.Commands.Vote.Info|VotingPlugin.Player
+    /v Last (Player) : VotingPlugin.Commands.Vote.Last.Other|VotingPlugin.Mod
+    /v Last : VotingPlugin.Commands.Vote.Last|VotingPlugin.Player
+    /v Next (Player) : VotingPlugin.Commands.Vote.Next.Other|VotingPlugin.Mod
+    /v Next : VotingPlugin.Commands.Vote.Next|VotingPlugin.Player
+    /v Party : VotingPlugin.Commands.Vote.Party|VotingPlugin.Player
+    /v Points (Player) : VotingPlugin.Commands.Vote.Points.Other|VotingPlugin.Mod
+    /v Points : VotingPlugin.Commands.Vote.Points|VotingPlugin.Player
+    /v Reward (SiteName) : VotingPlugin.Commands.Vote.Reward|VotingPlugin.Player
+    /v Reward : VotingPlugin.Commands.Vote.Reward|VotingPlugin.Player
+    /v SelectChoiceReward (Reward) : VotingPlugin.SelectChoiceReward|VotingPlugin.Player
+    /v SelectChoiceReward : VotingPlugin.SelectChoiceReward|VotingPlugin.Player
+    /v SetRequestMethod (RequestMethod) : VotingPlugin.SetRequestMethod|VotingPlugin.Player
+    /v SetRequestMethod : VotingPlugin.SetRequestMethod|VotingPlugin.Player
+    /v Shop : VotingPlugin.Commands.Vote.Shop|VotingPlugin.Player
+    /v Today (Number) : VotingPlugin.Commands.Vote.Today|VotingPlugin.Player
+    /v Today : VotingPlugin.Commands.Vote.Today|VotingPlugin.Player
+    /v Top (Number) : VotingPlugin.Commands.Vote.Top|VotingPlugin.Player
+    /v Top (Number) All : VotingPlugin.Commands.Vote.Top.All|VotingPlugin.Player
+    /v Top (Number) Daily : VotingPlugin.Commands.Vote.Top.Daily|VotingPlugin.Player
+    /v Top (Number) Monthly : VotingPlugin.Commands.Vote.Top.Monthly|VotingPlugin.Player
+    /v Top (Number) Weekly : VotingPlugin.Commands.Vote.Top.Weekly|VotingPlugin.Player
+    /v Top : VotingPlugin.Commands.Vote.Top|VotingPlugin.Player
+    /v Total (Player) : VotingPlugin.Commands.Vote.Total.Other|VotingPlugin.Mod
+    /v Total : VotingPlugin.Commands.Vote.Total|VotingPlugin.Player
+    /v Total All : VotingPlugin.Commands.Vote.Total.All|VotingPlugin.Player
+    /v URL (SiteName) : VotingPlugin.Commands.Vote.URL.VoteSite|VotingPlugin.Player
+    /v URL : VotingPlugin.Commands.Vote.URL|VotingPlugin.Player
+    VotingPlugin.Admin
+    VotingPlugin.Admin.Debug
+    VotingPlugin.Login.RemindVotes
+    VotingPlugin.Mod
+    VotingPlugin.Player
+    VotingPlugin.Signs.Create
+    VotingPlugin.TopVoter.Ignore
