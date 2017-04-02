@@ -6,5 +6,6 @@ In addition to the standard rewards for each site, you can also specify a reward
 - MinVotes - Run a reward file if users don't reach a certain number of votes within a day
 - Milestones - Onetime cumulative votes
 - AnySite - Give reward for any site
+- VoteStreak - Give reward for voting x number of times in a row (Day/Week/Month)
 
 You can configure the following in [Config.yml](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/Resources/Config.yml)
