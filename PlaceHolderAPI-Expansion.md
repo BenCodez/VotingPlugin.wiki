@@ -18,3 +18,16 @@
 %VotingPlugin_top_month_position%  
 %VotingPlugin_top_week_position%  
 %VotingPlugin_top_daily_position%  
+%VotingPlugin_BestDailyTotal%  
+%VotingPlugin_BestWeeklyTotal%  
+%VotingPlugin_BestMonthlyTotal%  
+%VotingPlugin_DailyVoteStreak%  
+%VotingPlugin_WeeklyVoteStreak%  
+%VotingPlugin_MonthlyVoteStreak%  
+%VotingPlugin_BestDailyVoteStreak%  
+%VotingPlugin_BestWeeklyVoteStreak%  
+%VotingPlugin_BestMonthlyVoteStreak%  
+%VotingPlugin_top_all_#_votes%  
+%VotingPlugin_top_month_#_votes%  
+%VotingPlugin_top_week_#_votes%  
+%VotingPlugin_top_daily_#_votes%  
