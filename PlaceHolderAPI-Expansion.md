@@ -31,3 +31,5 @@
     %VotingPlugin_top_month_#_votes%  
     %VotingPlugin_top_week_#_votes%  
     %VotingPlugin_top_daily_#_votes%  
+    %VotingPlugin_VotePartyVotesCurrent%  
+    %VotingPlugin_VotePartyVotesRequired%  
