@@ -1,6 +1,6 @@
 ## Commands and Permissions (From /av perms):
 
-    /av AddPoints (Player) (Number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
+        /av AddPoints (Player) (Number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
     /av BackgroundUpdate : VotingPlugin.Commands.AdminVote.BackgroundUpdate|VotingPlugin.Admin
     /av ClearCache : VotingPlugin.ClearCache|VotingPlugin.Admin
     /av ClearTotal (Player) : VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
@@ -46,8 +46,6 @@
     /v GUI (Player) : VotingPlugin.Commands.Vote.GUI.Other|VotingPlugin.Mod
     /v GUI : VotingPlugin.Commands.Vote.GUI|VotingPlugin.Player
     /v Help/? : VotingPlugin.Commands.Vote.Help|VotingPlugin.Player
-    /v Info (Player) : VotingPlugin.Commands.Vote.Info.Other|VotingPlugin.Mod
-    /v Info : VotingPlugin.Commands.Vote.Info|VotingPlugin.Player
     /v Last (Player) : VotingPlugin.Commands.Vote.Last.Other|VotingPlugin.Mod
     /v Last : VotingPlugin.Commands.Vote.Last|VotingPlugin.Player
     /v Next (Player) : VotingPlugin.Commands.Vote.Next.Other|VotingPlugin.Mod
