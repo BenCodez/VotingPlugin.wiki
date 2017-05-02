@@ -1,6 +1,6 @@
 ## Metrics Disclaimer:
 
-####This plugin utilises Hidendra's plugin metrics system, which means that the following information is collected and sent to mcstats.org:
+#### This plugin utilises Hidendra's plugin metrics system, which means that the following information is collected and sent to mcstats.org:
 
 A unique identifier  
 The server's version of Java  
