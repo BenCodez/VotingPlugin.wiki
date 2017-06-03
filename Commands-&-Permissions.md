@@ -1,6 +1,6 @@
 ## Commands and Permissions (From /av perms):
 
-        /av AddPoints (Player) (Number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
+    /av AddPoints (Player) (Number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
     /av BackgroundUpdate : VotingPlugin.Commands.AdminVote.BackgroundUpdate|VotingPlugin.Admin
     /av ClearCache : VotingPlugin.ClearCache|VotingPlugin.Admin
     /av ClearTotal (Player) : VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
@@ -8,6 +8,7 @@
     /av Config SetDebug (True/False) : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
     /av ConvertFromData (userstorage) : VotingPlugin.Commands.AdminVote.ConvertFromData
     /av Download : VotingPlugin.Download|VotingPlugin.Admin
+    /av ForceTimeChanged (TimeType) : VotingPlugin.ForceTimeChange|VotingPlugin.Admin
     /av GiveReward (Reward) (Player) : VotingPlugin.GiveReward|VotingPlugin.Admin
     /av GUI : VotingPlugin.AdminGUI|VotingPlugin.Admin
     /av GUI : VotingPlugin.Commands.AdminVote.GUI|VotingPlugin.Admin
