@@ -2,12 +2,12 @@
 
 See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/VoteSites.yml)
 
-Creating VoteSite:  
+### Creating VoteSite:  
   * Vote on website, will cause file to be autocreated and disabled by default - SiteName will be the service site by default)
   * Create site manually, take a look at the VoteSites.yml
   * Create ingame, /av gui (Middle click votesites)
 
-Configuration:
+### Configuration:
 * Define [rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)
 * Enable the votesite and your all good to go
 * VoteDelay is how often you can vote, this won't prevent votes but is used for stuff like /vnext
