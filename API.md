@@ -2,7 +2,7 @@ Want to hook into my plugin? Here's a basic overview on the API. This is useful 
 
 JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 
-####User object:
+#### User object:
 - I use a user object to handle most things with a user
 - Creating object:  
   - `UserManager.getInstance().getVotingPlugin(playerName);`
@@ -12,7 +12,7 @@ JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
   - Get user points: `user.getPoints();`  
   - Set user points: `user.setPoints(int);`  
 
-####VoteSite object:
+#### VoteSite object:
 - Similary, I use a votesite object to handle stuff with vote sites
 - The class ConfigVoteSites that handles the file reading/editing
 - Create object:   
@@ -20,7 +20,7 @@ JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 - Using object:
   - Give vote site rewards: `voteSite.giveRewards(user); // user is user object`
 
-####Adding commands into /v or /av
+#### Adding commands into /v or /av
 - With my command system, you can add your own custom commands in /vote or /adminvote, with tab complete support
 - Define what arguments to add ("(player)","(sitename)","(string)","(number)","(reward)","(list)","(boolean)" are ones the plugin will add tab support and for example, check if argument is a number)
 - Also use & to define multiple possible args (E.g. "Help&?")
@@ -37,11 +37,11 @@ JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 		});
 - See my [CommandLoader](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/src/com/Ben12345rocks/VotingPlugin/Commands/CommandLoader.java) class for more examples
 
-####PlayerVoteEvent:
+#### PlayerVoteEvent:
 - When a player votes, it will trigger a PlayerVoteEvent
 - You can use this to cancel a vote, or whatever you want to do with it
 
-####PlayerRewardEvent:
+#### PlayerRewardEvent:
 - When a player is given a reward, it will trigger a PlayerRewardEvent
 - You can use this to cancel a reward, or whatever you want to do with it
 
