@@ -2,7 +2,7 @@
 
 See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/VoteSites.yml)
 
-Create VoteSite:  
+Creating VoteSite:  
   * Vote on website, will cause file to be autocreated and disabled by default - SiteName will be the service site by default)
   * Create site manually, take a look at the VoteSites.yml
   * Create ingame, /av gui (Middle click votesites)
