@@ -1,8 +1,7 @@
-CumulativeReward is an award which will be given on certain number of votes. They can be per votesite or in total. 
+CumulativeReward is an award which will be given on certain number of votes.
 
-VoteSite Example (Placed in votesite file):
 
-    #the player will get that reward for every 20 times he votes on that site. Can use the standard rewards. No Commands to set these currently.
+
     Cumulative:
       # Number of votes required
       # Allows multiple cumulative rewards
@@ -15,4 +14,6 @@ VoteSite Example (Placed in votesite file):
         # for a daily/weekly reward instead of all of them
         VotesInSameDay: false
         VotesInSameWeek: false
-        Rewards: []
+        Rewards: 
+          Messages:
+            Player: '&aYou got %cumulative% cumulative votes!'
