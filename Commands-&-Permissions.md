@@ -1,5 +1,7 @@
 ## Commands and Permissions (From /av perms):
 
+| splits permissions up, meaning it can be either one before/after the |
+
     /av AddPoints (Player) (Number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
     /av BackgroundUpdate : VotingPlugin.Commands.AdminVote.BackgroundUpdate|VotingPlugin.Admin
     /av ClearCache : VotingPlugin.ClearCache|VotingPlugin.Admin
