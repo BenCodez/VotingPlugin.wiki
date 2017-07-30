@@ -48,6 +48,14 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
         # See: https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards
         Rewards:
         - 'ExampleReward'
+
+
+
+## Reward Examples
+    Rewards:
+      Commands:
+        Console:
+        - 'command %player%'
    
 
 
