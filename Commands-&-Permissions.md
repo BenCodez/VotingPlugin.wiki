@@ -43,41 +43,41 @@
     /av VoteSite (SiteName) SetServiceSite (Text) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av VoteSite (SiteName) SetVoteDelay (Number) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av VoteSite (SiteName) SetVoteURL (Text) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
-    /v : 
-    /v Best (Player) : VotingPlugin.Commands.Vote.Best.Other|VotingPlugin.Player
-    /v Best : VotingPlugin.Commands.Vote.Best|VotingPlugin.Player
-    /v GUI (Player) : VotingPlugin.Commands.Vote.GUI.Other|VotingPlugin.Mod
-    /v GUI : VotingPlugin.Commands.Vote.GUI|VotingPlugin.Player
-    /v Help/? : VotingPlugin.Commands.Vote.Help|VotingPlugin.Player
-    /v Last (Player) : VotingPlugin.Commands.Vote.Last.Other|VotingPlugin.Mod
-    /v Last : VotingPlugin.Commands.Vote.Last|VotingPlugin.Player
-    /v Next (Player) : VotingPlugin.Commands.Vote.Next.Other|VotingPlugin.Mod
-    /v Next : VotingPlugin.Commands.Vote.Next|VotingPlugin.Player
-    /v Party : VotingPlugin.Commands.Vote.Party|VotingPlugin.Player
-    /v Points (Player) : VotingPlugin.Commands.Vote.Points.Other|VotingPlugin.Mod
-    /v Points : VotingPlugin.Commands.Vote.Points|VotingPlugin.Player
-    /v Reward (SiteName) : VotingPlugin.Commands.Vote.Reward|VotingPlugin.Player
-    /v Reward : VotingPlugin.Commands.Vote.Reward|VotingPlugin.Player
-    /v SelectChoiceReward (Reward) : VotingPlugin.SelectChoiceReward|VotingPlugin.Player
-    /v SelectChoiceReward : VotingPlugin.SelectChoiceReward|VotingPlugin.Player
-    /v SetRequestMethod (RequestMethod) : VotingPlugin.SetRequestMethod|VotingPlugin.Player
-    /v SetRequestMethod : VotingPlugin.SetRequestMethod|VotingPlugin.Player
-    /v Shop : VotingPlugin.Commands.Vote.Shop|VotingPlugin.Player
-    /v Streak (Player) : VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Player
-    /v Streak : VotingPlugin.Commands.Vote.Streak|VotingPlugin.Player
-    /v Today (Number) : VotingPlugin.Commands.Vote.Today|VotingPlugin.Player
-    /v Today : VotingPlugin.Commands.Vote.Today|VotingPlugin.Player
-    /v Top (Number) : VotingPlugin.Commands.Vote.Top|VotingPlugin.Player
-    /v Top (Number) All : VotingPlugin.Commands.Vote.Top.All|VotingPlugin.Player
-    /v Top (Number) Daily : VotingPlugin.Commands.Vote.Top.Daily|VotingPlugin.Player
-    /v Top (Number) Monthly : VotingPlugin.Commands.Vote.Top.Monthly|VotingPlugin.Player
-    /v Top (Number) Weekly : VotingPlugin.Commands.Vote.Top.Weekly|VotingPlugin.Player
-    /v Top : VotingPlugin.Commands.Vote.Top|VotingPlugin.Player
-    /v Total (Player) : VotingPlugin.Commands.Vote.Total.Other|VotingPlugin.Mod
-    /v Total : VotingPlugin.Commands.Vote.Total|VotingPlugin.Player
-    /v Total All : VotingPlugin.Commands.Vote.Total.All|VotingPlugin.Player
-    /v URL (SiteName) : VotingPlugin.Commands.Vote.URL.VoteSite|VotingPlugin.Player
-    /v URL : VotingPlugin.Commands.Vote.URL|VotingPlugin.Player
+    /vote : 
+    /vote Best (Player) : VotingPlugin.Commands.Vote.Best.Other|VotingPlugin.Player
+    /vote Best : VotingPlugin.Commands.Vote.Best|VotingPlugin.Player
+    /vote GUI (Player) : VotingPlugin.Commands.Vote.GUI.Other|VotingPlugin.Mod
+    /vote GUI : VotingPlugin.Commands.Vote.GUI|VotingPlugin.Player
+    /vote Help/? : VotingPlugin.Commands.Vote.Help|VotingPlugin.Player
+    /vote Last (Player) : VotingPlugin.Commands.Vote.Last.Other|VotingPlugin.Mod
+    /vote Last : VotingPlugin.Commands.Vote.Last|VotingPlugin.Player
+    /vote Next (Player) : VotingPlugin.Commands.Vote.Next.Other|VotingPlugin.Mod
+    /vote Next : VotingPlugin.Commands.Vote.Next|VotingPlugin.Player
+    /vote Party : VotingPlugin.Commands.Vote.Party|VotingPlugin.Player
+    /vote Points (Player) : VotingPlugin.Commands.Vote.Points.Other|VotingPlugin.Mod
+    /vote Points : VotingPlugin.Commands.Vote.Points|VotingPlugin.Player
+    /vote Reward (SiteName) : VotingPlugin.Commands.Vote.Reward|VotingPlugin.Player
+    /vote Reward : VotingPlugin.Commands.Vote.Reward|VotingPlugin.Player
+    /vote SelectChoiceReward (Reward) : VotingPlugin.SelectChoiceReward|VotingPlugin.Player
+    /vote SelectChoiceReward : VotingPlugin.SelectChoiceReward|VotingPlugin.Player
+    /vote SetRequestMethod (RequestMethod) : VotingPlugin.SetRequestMethod|VotingPlugin.Player
+    /vote SetRequestMethod : VotingPlugin.SetRequestMethod|VotingPlugin.Player
+    /vote Shop : VotingPlugin.Commands.Vote.Shop|VotingPlugin.Player
+    /vote Streak (Player) : VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Player
+    /vote Streak : VotingPlugin.Commands.Vote.Streak|VotingPlugin.Player
+    /vote Today (Number) : VotingPlugin.Commands.Vote.Today|VotingPlugin.Player
+    /vote Today : VotingPlugin.Commands.Vote.Today|VotingPlugin.Player
+    /vote Top (Number) : VotingPlugin.Commands.Vote.Top|VotingPlugin.Player
+    /vote Top (Number) All : VotingPlugin.Commands.Vote.Top.All|VotingPlugin.Player
+    /vote Top (Number) Daily : VotingPlugin.Commands.Vote.Top.Daily|VotingPlugin.Player
+    /vote Top (Number) Monthly : VotingPlugin.Commands.Vote.Top.Monthly|VotingPlugin.Player
+    /vote Top (Number) Weekly : VotingPlugin.Commands.Vote.Top.Weekly|VotingPlugin.Player
+    /vote Top : VotingPlugin.Commands.Vote.Top|VotingPlugin.Player
+    /vote Total (Player) : VotingPlugin.Commands.Vote.Total.Other|VotingPlugin.Mod
+    /vote Total : VotingPlugin.Commands.Vote.Total|VotingPlugin.Player
+    /vote Total All : VotingPlugin.Commands.Vote.Total.All|VotingPlugin.Player
+    /vote URL (SiteName) : VotingPlugin.Commands.Vote.URL.VoteSite|VotingPlugin.Player
+    /vote URL : VotingPlugin.Commands.Vote.URL|VotingPlugin.Player
     VotingPlugin.Admin
     VotingPlugin.Admin.Debug
     VotingPlugin.Login.RemindVotes
