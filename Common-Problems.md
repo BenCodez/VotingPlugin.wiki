@@ -1,4 +1,4 @@
-# No voting site with correct service site
+# No voting site with the service site: 'SERVICE SITE HERE'
 
 ### Steps to fix:
 1. In console, you'll see the proper service site, get that. (If you don't you may have to vote, or check votifier)
