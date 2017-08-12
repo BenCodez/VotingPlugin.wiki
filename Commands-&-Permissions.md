@@ -18,6 +18,7 @@
     /av Help/? : VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
     /av Perms : VotingPlugin.Commands.AdminVote.Perms|VotingPlugin.Admin
     /av Reload : VotingPlugin.Commands.AdminVote.Reload|VotingPlugin.Admin
+    /av RemovePoints (player) (number) : VotingPlugin.Commands.AdminVote.RemovePoints|VotingPlugin.Admin
     /av Report : VotingPlugin.Commands.AdminVote.Report|VotingPlugin.Admin
     /av Report : VotingPlugin.Report|VotingPlugin.Admin
     /av Rewards (Reward) : VotingPlugin.RewardEdit|VotingPlugin.Admin
