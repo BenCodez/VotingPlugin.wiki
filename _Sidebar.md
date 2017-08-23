@@ -18,4 +18,5 @@
 [Metrics](https://github.com/Ben12345rocks/VotingPlugin/wiki/Metrics)  
 [FAQ](https://github.com/Ben12345rocks/VotingPlugin/wiki/FAQ)  
 [Converting from another plugin](https://github.com/Ben12345rocks/VotingPlugin/wiki/Converting-from-another-plugin)  
-[Common Problems](https://github.com/Ben12345rocks/VotingPlugin/wiki/Common-Problems)
+[Common Problems](https://github.com/Ben12345rocks/VotingPlugin/wiki/Common-Problems)  
+[Web Support](https://github.com/Ben12345rocks/VotingPlugin/wiki/Web-Support)  
