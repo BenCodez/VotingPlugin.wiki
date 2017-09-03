@@ -28,6 +28,7 @@
     /av SetTotal Day (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.Day|VotingPlugin.Admin
     /av SetTotal Month (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.Month|VotingPlugin.Admin
     /av SetTotal Week (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.Week|VotingPlugin.Admin
+    /av SetVotePartyCount (number) : VotingPlugin.Commands.AdminVote.SetVotePartyCount|VotingPlugin.Admin
     /av Sites (SiteName) : VotingPlugin.Commands.AdminVote.Sites.Site|VotingPlugin.Admin
     /av Sites : VotingPlugin.Commands.AdminVote.Sites|VotingPlugin.Admin
     /av TriggerPlayerVoteEvent (Player) (SiteName) : VotingPlugin.Commands.AdminVote.TriggerPlayerVoteEvent|VotingPlugin.Admin
