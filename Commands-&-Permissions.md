@@ -23,6 +23,7 @@
     /av Report : VotingPlugin.Report|VotingPlugin.Admin
     /av Rewards (Reward) : VotingPlugin.RewardEdit|VotingPlugin.Admin
     /av Rewards : VotingPlugin.RewardEdit|VotingPlugin.Admin
+    /av ServiceSites : VotingPlugin.Commands.AdminVote.ServiceSites|VotingPlugin.Admin
     /av SetPoints (Player) (Number) : VotingPlugin.Commands.AdminVote.SetPoints|VotingPlugin.Admin
     /av SetTotal AllTime (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.AllTime|VotingPlugin.Admin
     /av SetTotal Day (Player) (Number) : VotingPlugin.Commands.AdminVote.SetTotal.Day|VotingPlugin.Admin
