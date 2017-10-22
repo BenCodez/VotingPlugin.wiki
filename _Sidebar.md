@@ -4,7 +4,7 @@
 [How it works](https://github.com/Ben12345rocks/VotingPlugin/wiki/How-it-all-works)  
 [Adding VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites)  
 [Reward System](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)  
-[Cumulative Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/CumulativeReward)
+[Cumulative Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/CumulativeReward)  
 [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
 [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
