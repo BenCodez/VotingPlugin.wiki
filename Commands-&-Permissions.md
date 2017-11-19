@@ -97,3 +97,4 @@
     VotingPlugin.Admin.Debug
     VotingPlugin.Signs.Create
     VotingPlugin.TopVoter.Ignore
+    VotingPlugin.NoRemind
