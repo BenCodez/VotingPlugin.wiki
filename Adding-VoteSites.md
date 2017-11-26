@@ -10,17 +10,21 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
 ### Configuration:
 * Define [rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)
 * Enable the votesite and your all good to go
+* Name - Display name
 * VoteDelay is how often you can vote, this won't prevent votes but is used for stuff like /vnext
-* VoteURL - URL in /vote or GUI's
+* VoteDelayDaily - For those certain sites that need this
+* Item - Item to be disabled in certain GUI's (Will be a warning if this doesn't exist)
+* Priority - For sorting sites in the list (order they are shown)
+* VoteURL - URL in /vote or GUI's, highest priority is first
+* GiveOffline - Execute rewards while player is offline (Otherwise not waiting until player is online, requires ForceOffline to be true in the reward) 
 
-
-    VoteSites:
-      # VoteSite name
-      ExampleVoteSite:
         # Enable voteSite
         # If false, votesite will not be loaded by plugin
         # Default: false
         Enabled: false
+        
+        # Display name of voting site
+        Name: 'ExampleVoteSite'
               
         # Priority of this site
         # Used for sorted list
@@ -37,17 +41,29 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
         # Do not include colors here
         VoteURL: 'link to vote URL here, used in /vote'
 
-        # Display name of voting site
-        Name: 'ExampleVoteSite'
-
         # Time between votes in hours (used for /vote next)
         # Most sites are 24 hours
         VoteDelay: 24
+        
+        # Reset vote delay each day (for certain sites that do this)
+        VoteDelayDaily: false
+        
+        # If true, rewards can be executed offline (required ForceOffline to be true in the reward)
+        GiveOffline: false
+        
+        # VoteSite Material for GUI's
+        Item:
+          Material: 'DIAMOND'
+          Amount: 1
 
-        # Rewards
-        # See: https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards
+        # Rewards to give
+        # https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards
         Rewards:
-        - 'ExampleReward'
+          Commands:
+          - 'say hello'
+          Messages:
+            Player: 'You voted'
+
 
 
 
