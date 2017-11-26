@@ -65,13 +65,3 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
             Player: 'You voted'
 
 
-
-
-## Reward Examples
-    Rewards:
-      Commands:
-        Console:
-        - 'command %player%'
-   
-
-
