@@ -63,6 +63,7 @@
     /av SetTotal Week (player) (number) : VotingPlugin.Commands.AdminVote.SetTotal.Week|VotingPlugin.Admin
     /av SetTotal Day (player) (number) : VotingPlugin.Commands.AdminVote.SetTotal.Day|VotingPlugin.Admin
     /av ClearTotal (player) : VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
+    /av ClearOfflineRewards : VotingPlugin.Commands.AdminVote.ClearOfflineRewards|VotingPlugin.Admin
     /av Vote (player) (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
     /av VoteSite (sitename) Create : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av Config SetDebug (boolean) : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
