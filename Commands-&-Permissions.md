@@ -40,6 +40,7 @@
     /av ConvertFrom GAL : VotingPlugin.Commands.AdminVote.ConvertFrom.GAL|VotingPlugin.Admin
     /av ConvertFrom VoteRoulette : VotingPlugin.Commands.AdminVote.ConvertFrom.GAL|VotingPlugin.Admin
     /av SetPoints (player) (number) : VotingPlugin.Commands.AdminVote.SetPoints|VotingPlugin.Admin
+    /av ResyncMilestones : VotingPlugin.Commands.AdminVote.SetResyncMilestones|VotingPlugin.Admin
     /av AddPoints (player) (number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
     /av RemovePoints (player) (number) : VotingPlugin.Commands.AdminVote.RemovePoints|VotingPlugin.Admin
     /av Help/? : VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
@@ -57,13 +58,13 @@
     /av UUID (player) : VotingPlugin.Commands.AdminVote.UUID|VotingPlugin.Admin
     /av PlayerName (uuid) : VotingPlugin.Commands.AdminVote.PlayerName|VotingPlugin.Admin
     /av ClearTotal : VotingPlugin.Commands.AdminVote.ClearTotal.All|VotingPlugin.Admin
+    /av ClearOfflineRewards : VotingPlugin.Commands.AdminVote.ClearOfflineRewards|VotingPlugin.Admin
     /av ConvertFromData (userstorage) : VotingPlugin.Commands.AdminVote.ConvertFromData
     /av SetTotal Month (player) (number) : VotingPlugin.Commands.AdminVote.SetTotal.Month|VotingPlugin.Admin
     /av SetTotal AllTime (player) (number) : VotingPlugin.Commands.AdminVote.SetTotal.AllTime|VotingPlugin.Admin
     /av SetTotal Week (player) (number) : VotingPlugin.Commands.AdminVote.SetTotal.Week|VotingPlugin.Admin
     /av SetTotal Day (player) (number) : VotingPlugin.Commands.AdminVote.SetTotal.Day|VotingPlugin.Admin
     /av ClearTotal (player) : VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
-    /av ClearOfflineRewards : VotingPlugin.Commands.AdminVote.ClearOfflineRewards|VotingPlugin.Admin
     /av Vote (player) (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
     /av VoteSite (sitename) Create : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av Config SetDebug (boolean) : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
@@ -85,6 +86,7 @@
     /av Rewards : VotingPlugin.RewardEdit|VotingPlugin.Admin
     /av Users : VotingPlugin.UserEdit|VotingPlugin.Admin
     /av Users (Player) : VotingPlugin.UserEdit|VotingPlugin.Admin
+    /av UserRemove (uuid) : VotingPlugin.UserRemove|VotingPlugin.Admin
     /av Rewards (Reward) : VotingPlugin.RewardEdit|VotingPlugin.Admin
     /av ClearCache : VotingPlugin.ClearCache|VotingPlugin.Admin
     /av Purge : VotingPlugin.Purge|VotingPlugin.Admin
