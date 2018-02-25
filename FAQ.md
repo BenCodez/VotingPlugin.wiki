@@ -1,5 +1,5 @@
 ## I have an issue/error!
-Make sure you have the latest version of VotingPlugin. If issues persist create a report file (See [below](https://github.com/Ben12345rocks/VotingPlugin/wiki/FAQ#how-do-i-create--send-a-report-file). This will give me all the plugin information from VotingPlugin to debug issues quickly. And is much faster since you only send one file.
+Make sure you have the latest version of VotingPlugin. If issues persist create a report file (See [below](https://github.com/Ben12345rocks/VotingPlugin/wiki/FAQ#how-do-i-create--send-a-report-file). This will give me all the plugin information from VotingPlugin to debug issues quickly. And is much faster since you only send one file at a time.
 
 ## Can I do a test vote?
 Yes, use /av Vote (Player) (SiteName).
