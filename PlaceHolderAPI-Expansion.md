@@ -1,5 +1,7 @@
 #### There is a placeholderapi expansion available to be downloaded on the expansion cloud of the plugin [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). List of placeholders below. These can be used in other plugins that have placeholderapi support.
 
+#### View placeholders in game with /av placeholders and /av placeholders (player) to get the list with all values.
+
 #### PlaceHolders:  
     %VotingPlugin_CanVote% - Returns true/false  
     %VotingPlugin_Next_SITENAME% - Returns next you can vote for votesite (same as /vnext)
