@@ -33,6 +33,10 @@
     /vote Streak : VotingPlugin.Commands.Vote.Streak|VotingPlugin.Player
     /vote Streak (player) : VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Mod
     /vote : 
+    /vote Choices : VotingPlugin.Choices|VotingPlugin.Player
+    /vote Choices SetPreference (ChoiceReward) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
+    /vote Choices SetPreference (ChoiceReward) (String) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
+    /vote Choices SetPreference (ChoiceReward) (String) (Player) : VotingPlugin.ChoicesSetPreferenceOther|VotingPlugin.Player
     /vote SelectChoiceReward : VotingPlugin.SelectChoiceReward|VotingPlugin.Player
     /vote SelectChoiceReward (Reward) : VotingPlugin.SelectChoiceReward|VotingPlugin.Player
     /vote SetRequestMethod (RequestMethod) : VotingPlugin.SetRequestMethod|VotingPlugin.Player
