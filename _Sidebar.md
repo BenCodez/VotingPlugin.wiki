@@ -13,7 +13,6 @@
 [Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards)
 [Bungee Setup](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup)    
 [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
-[Add-ons](https://github.com/Ben12345rocks/VotingPlugin/wiki/Add-ons)  
 [Metrics](https://github.com/Ben12345rocks/VotingPlugin/wiki/Metrics)  
 [FAQ](https://github.com/Ben12345rocks/VotingPlugin/wiki/FAQ)  
 [Converting from another plugin](https://github.com/Ben12345rocks/VotingPlugin/wiki/Converting-from-another-plugin)  
