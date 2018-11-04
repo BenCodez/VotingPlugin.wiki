@@ -1,1 +1,0 @@
-Use a plugin like [VoteForwarder](https://www.spigotmc.org/resources/voteforwarder.30613/) or [NuVotifier](https://www.spigotmc.org/resources/nuvotifier.13449/) to send votifier votes to other servers.
