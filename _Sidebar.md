@@ -8,7 +8,6 @@
 [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
 [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
 [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
-[BungeeVoting](https://github.com/Ben12345rocks/VotingPlugin/wiki/BungeeVoting)   
 [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 [Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards)  
 [Bungee Setup](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup)    
