@@ -8,6 +8,9 @@
     %VotingPlugin_Last_SITENAME% - Returns date of last vote for site (same as /vlast)
     %VotingPlugin_Points% - Returns points of player  
     %VotingPlugin_VotePartyVotesNeeded% - Returns number of votes needed for vote party  
+    %VotingPlugin_DisableBroadcast%
+    %VotingPlugin_MilestoneCount%
+    %VotingPlugin_VoteShopLimit_(ShopIdentifier)%
     %VotingPlugin_Total_All%  
     %VotingPlugin_Total_Month%  
     %VotingPlugin_Total_Week%  
