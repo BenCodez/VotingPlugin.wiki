@@ -8,7 +8,7 @@
     %VotingPlugin_lastmonthtotal% - Last month total
     %VotingPlugin_DisableBroadcast% - Returns true/false if user has broadcast disabled
     %VotingPlugin_MilestoneCount% - User milestonecount
-    %VotingPlugin_VoteShopLimit_Diamond% - User voteshop limit for Diamond
+    %VotingPlugin_VoteShopLimit_(Indetifier)% - User voteshop limit for (Indetifier)
     %VotingPlugin_Total_AllTime% - User total for AllTime
     %VotingPlugin_Total_Monthly% - User total for Monthly
     %VotingPlugin_Total_Weekly% - User total for Weekly
