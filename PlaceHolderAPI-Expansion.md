@@ -3,38 +3,40 @@
 #### View placeholders in game with /av placeholders and /av placeholders (player) to get the list with all values.
 
 #### PlaceHolders:  
-    %VotingPlugin_CanVote% - Returns true/false  
-    %VotingPlugin_Next_SITENAME% - Returns next you can vote for votesite (same as /vnext)
-    %VotingPlugin_Last_SITENAME% - Returns date of last vote for site (same as /vlast)
-    %VotingPlugin_Points% - Returns points of player  
-    %VotingPlugin_VotePartyVotesNeeded% - Returns number of votes needed for vote party  
-    %VotingPlugin_DisableBroadcast%
-    %VotingPlugin_MilestoneCount%
-    %VotingPlugin_VoteShopLimit_(ShopIdentifier)%
-    %VotingPlugin_Total_All%  
-    %VotingPlugin_Total_Month%  
-    %VotingPlugin_Total_Week%  
-    %VotingPlugin_Total_Daily%  
-    %VotingPlugin_top_all_#%  
-    %VotingPlugin_top_month_#%  
-    %VotingPlugin_top_week_#%  
-    %VotingPlugin_top_daily_#%  
-    %VotingPlugin_top_all_position%  
-    %VotingPlugin_top_month_position%  
-    %VotingPlugin_top_week_position%  
-    %VotingPlugin_top_daily_position%  
-    %VotingPlugin_BestDailyTotal%  
-    %VotingPlugin_BestWeeklyTotal%  
-    %VotingPlugin_BestMonthlyTotal%  
-    %VotingPlugin_DailyVoteStreak%  
-    %VotingPlugin_WeeklyVoteStreak%  
-    %VotingPlugin_MonthlyVoteStreak%  
-    %VotingPlugin_BestDailyVoteStreak%  
-    %VotingPlugin_BestWeeklyVoteStreak%  
-    %VotingPlugin_BestMonthlyVoteStreak%  
-    %VotingPlugin_top_all_#_votes%  
-    %VotingPlugin_top_month_#_votes%  
-    %VotingPlugin_top_week_#_votes%  
-    %VotingPlugin_top_daily_#_votes%  
-    %VotingPlugin_VotePartyVotesCurrent%  
-    %VotingPlugin_VotePartyVotesRequired%  
+    %VotingPlugin_total% - Month total
+    %VotingPlugin_alltimetotal% - Alltime total
+    %VotingPlugin_lastmonthtotal% - Last month total
+    %VotingPlugin_DisableBroadcast% - Returns true/false if user has broadcast disabled
+    %VotingPlugin_MilestoneCount% - User milestonecount
+    %VotingPlugin_VoteShopLimit_Diamond% - User voteshop limit for Diamond
+    %VotingPlugin_Total_AllTime% - User total for AllTime
+    %VotingPlugin_Total_Monthly% - User total for Monthly
+    %VotingPlugin_Total_Weekly% - User total for Weekly
+    %VotingPlugin_Total_Daily% - User total for Daily
+    %VotingPlugin_BestDailyTotal% - Best daily total
+    %VotingPlugin_BestWeeklyTotal% - Best weekly total
+    %VotingPlugin_BestMonthlyTotal% - Best monthly total
+    %VotingPlugin_DailyVoteStreak% - Current daily votestreak
+    %VotingPlugin_WeeklyVoteStreak% - Current weekly votestreak
+    %VotingPlugin_MonthVoteStreak% - Current month votestreak
+    %VotingPlugin_BestDailyVoteStreak% - Best daily votestreak
+    %VotingPlugin_BestWeeklyVoteStreak% - Best weekly votestreak
+    %VotingPlugin_BestMonthVoteStreak% - Best month votestreak
+    %VotingPlugin_Points% - User points
+    %VotingPlugin_CanVote% - Return true/false if player can vote on all sites
+    %VotingPlugin_Next_PMC% - How long until user can vote on PMC
+    %VotingPlugin_Last_PMC% - How long ago user voted on PMC
+    %VotingPlugin_Next_No% - How long until user can vote on No
+    %VotingPlugin_Last_No% - How long ago user voted on No
+    %VotingPlugin_Next_Startup% - How long until user can vote on Startup
+    %VotingPlugin_Last_Startup% - How long ago user voted on Startup
+    %VotingPlugin_Next_Test% - How long until user can vote on Test
+    %VotingPlugin_Last_Test% - How long ago user voted on Test
+    %VotingPlugin_Top_All_Position% - Get user top voter position
+    %VotingPlugin_Top_All_#% - Get user at postion in top voter
+    %VotingPlugin_Top_Month_Position% - Get user top voter position
+    %VotingPlugin_Top_Month_#% - Get user at postion in top voter
+    %VotingPlugin_Top_Week_Position% - Get user top voter position
+    %VotingPlugin_Top_Week_#% - Get user at postion in top voter
+    %VotingPlugin_Top_Daily_Position% - Get user top voter position
+    %VotingPlugin_Top_Daily_#% - Get user at postion in top voter
