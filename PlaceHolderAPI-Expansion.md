@@ -38,16 +38,16 @@
     %VotingPlugin_CanVote_Test% - Whether or not player can vote on Test
     %VotingPlugin_Top_All_Position% - Get user top voter position
     %VotingPlugin_Top_AllVotes_#% - Get user votes at postion in top voter
-    %VotingPlugin_Top_All_#% - Get user at postion in top voter
+    %VotingPlugin_Top_All_#% - Get user at position in top voter
     %VotingPlugin_Top_Month_Position% - Get user top voter position
-    %VotingPlugin_Top_Month_#% - Get user at postion in top voter
-    %VotingPlugin_Top_MonthVotes_#% - Get user votes at postion in top voter
+    %VotingPlugin_Top_Month_#% - Get user at position in top voter
+    %VotingPlugin_Top_MonthVotes_#% - Get user votes at position in top voter
     %VotingPlugin_Top_Week_Position% - Get user top voter position
-    %VotingPlugin_Top_Week_#% - Get user at postion in top voter
-    %VotingPlugin_Top_WeekVotes_#% - Get user votes at postion in top voter
+    %VotingPlugin_Top_Week_#% - Get user at position in top voter
+    %VotingPlugin_Top_WeekVotes_#% - Get user votes at position in top voter
     %VotingPlugin_Top_Daily_Position% - Get user top voter position
-    %VotingPlugin_Top_Daily_#% - Get user at postion in top voter
-    %VotingPlugin_Top_DailyVotes_#% - Get user votes at postion in top voter
+    %VotingPlugin_Top_Daily_#% - Get user at position in top voter
+    %VotingPlugin_Top_DailyVotes_#% - Get user votes at position in top voter
     %VotingPlugin_VotePartyVotesCurrent% - Current amount of voteparty votes
     %VotingPlugin_VotePartyVotesNeeded% - Voteparty votes needed
     %VotingPlugin_VotePartyVotesRequired% - Amount of votes needed for voteparty
