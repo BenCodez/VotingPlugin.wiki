@@ -33,15 +33,14 @@
     /vote Best (player) : VotingPlugin.Commands.Vote.Best.Other|VotingPlugin.Mod
     /vote Streak : VotingPlugin.Commands.Vote.Streak|VotingPlugin.Player
     /vote Streak (player) : VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Mod
-    /vote : 
+    /vote : VotingPlugin.Commands.Vote|VotingPlugin.Player
     /vote Choices : VotingPlugin.Choices|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) (String) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) (String) (Player) : VotingPlugin.ChoicesSetPreferenceOther|VotingPlugin.Player
-    /vote SetRequestMethod (RequestMethod) : VotingPlugin.SetRequestMethod|VotingPlugin.Player
-    /vote SetRequestMethod : VotingPlugin.SetRequestMethod|VotingPlugin.Player
     /av ConvertFrom GAL : VotingPlugin.Commands.AdminVote.ConvertFrom.GAL|VotingPlugin.Admin
     /av ConvertFrom VoteRoulette : VotingPlugin.Commands.AdminVote.ConvertFrom.GAL|VotingPlugin.Admin
+    /av ConvertFrom SuperbVote : VotingPlugin.Commands.AdminVote.ConvertFrom.SuperbVote|VotingPlugin.Admin
     /av SetPoints (player) (number) : VotingPlugin.Commands.AdminVote.SetPoints|VotingPlugin.Admin
     /av ResyncMilestones : VotingPlugin.Commands.AdminVote.SetResyncMilestones|VotingPlugin.Admin
     /av AddPoints (player) (number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
@@ -89,7 +88,13 @@
     /av Test (Player) (sitename) (number) : VotingPlugin.Commands.AdminVote.Test|VotingPlugin.Admin
     /av Placeholders : VotingPlugin.Commands.AdminVote.Placeholders|VotingPlugin.Admin
     /av ForceVoteParty : VotingPlugin.Commands.AdminVote.ForceVoteParty|VotingPlugin.Admin
+    /av ForceMilestone (Number) (Player) : VotingPlugin.Commands.AdminVote.ForceMilestone|VotingPlugin.Admin
+    /av ForceCummulative (Number) (Player) : VotingPlugin.Commands.AdminVote.ForceCummulative|VotingPlugin.Admin
+    /av ForceAllSites (Player) : VotingPlugin.Commands.AdminVote.ForceAllSites|VotingPlugin.Admin
+    /av ForceFirstVote (Player) : VotingPlugin.Commands.AdminVote.ForceFirstVote|VotingPlugin.Admin
+    /av ForceVoteStreak (Text) (Number) (Player) : VotingPlugin.Commands.AdminVote.ForceVoteStreak|VotingPlugin.Admin
     /av Placeholders (player) : VotingPlugin.Commands.AdminVote.Placeholders.Players|VotingPlugin.Admin
+    /av  : VotingPlugin.Commands.AdminVote|VotingPlugin.Admin
     /av GiveAll (reward) : VotingPlugin.GiveAll|VotingPlugin.Admin
     /av GiveAllOnline (reward) : VotingPlugin.GiveAllOnline|VotingPlugin.Admin
     /av GiveReward (Reward) (Player) : VotingPlugin.GiveReward|VotingPlugin.Admin
@@ -107,6 +112,8 @@
     /av DownloadJenkins : VotingPlugin.Download|VotingPlugin.Admin
     /av ForceTimeChanged (TimeType) : VotingPlugin.ForceTimeChange|VotingPlugin.Admin
     /av Javascript (List) : VotingPlugin.Javascript|VotingPlugin.Admin
+    /av SetRequestMethod (RequestMethod) : VotingPlugin.SetRequestMethod|VotingPlugin.Admin
+    /av SetRequestMethod : VotingPlugin.SetRequestMethod|VotingPlugin.Admin
     VotingPlugin.Player
     VotingPlugin.Mod
     VotingPlugin.Admin
