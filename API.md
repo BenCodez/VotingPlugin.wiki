@@ -2,6 +2,12 @@ Want to hook into my plugin? Here's a basic overview on the API. This is useful 
 
 JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 
+### VotingPluginHooks - Class to make getting into the api a bit easier
+- VotingPluginHooks.getInstance()
+- Method to get main class
+- Method to get user manager
+- Method to inject into reward api
+
 #### User object:
 - I use a user object to handle most things with a user
 - Creating object:  
