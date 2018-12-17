@@ -6,3 +6,6 @@
 3. (If site already exists) Set the service site to the correct one (from step 1)
 
 You can also use '/av servicesites' to check your service sites.
+
+# No plugin.yml / failed to load
+### Redownload the jar file.
