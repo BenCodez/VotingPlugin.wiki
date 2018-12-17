@@ -8,16 +8,18 @@ Basic Setups:
 how stuff works:
 - [How it works](https://github.com/Ben12345rocks/VotingPlugin/wiki/How-it-all-works)  
 - [Reward System](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)  
+- [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
+[Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 
 More setups:
-- [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
+
 - [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
 - [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 - [Converting from another plugin](https://github.com/Ben12345rocks/VotingPlugin/wiki/Converting-from-another-plugin)  
 
 
 [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
-[Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
+
 [Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards)  
 [Bungee Setup](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup)    
 [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
