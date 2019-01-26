@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/m4b5bQA.png)
 
-See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/VoteSites.yml)
+See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/Resources/VoteSites.yml)
 
 ### Creating VoteSite:  
   * Vote on website, will cause file to be autocreated and disabled by default - SiteName will be the service site by default)
