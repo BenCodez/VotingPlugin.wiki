@@ -33,6 +33,7 @@
     /vote Best (player) : VotingPlugin.Commands.Vote.Best.Other|VotingPlugin.Mod
     /vote Streak : VotingPlugin.Commands.Vote.Streak|VotingPlugin.Player
     /vote Streak (player) : VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Mod
+    /vote GivePoints (player) (number) : VotingPlugin.Commands.Vote.GivePoints|VotingPlugin.Player
     /vote : VotingPlugin.Commands.Vote|VotingPlugin.Player
     /vote Choices : VotingPlugin.Choices|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
