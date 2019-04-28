@@ -36,18 +36,31 @@
     %VotingPlugin_Next_Test% - How long until user can vote on Test
     %VotingPlugin_Last_Test% - How long ago user voted on Test
     %VotingPlugin_CanVote_Test% - Whether or not player can vote on Test
+    %VotingPlugin_Next_DelayedTest% - How long until user can vote on DelayedTest
+    %VotingPlugin_Last_DelayedTest% - How long ago user voted on DelayedTest
+    %VotingPlugin_CanVote_DelayedTest% - Whether or not player can vote on DelayedTest
+    %VotingPlugin_Next_WorldTest% - How long until user can vote on WorldTest
+    %VotingPlugin_Last_WorldTest% - How long ago user voted on WorldTest
+    %VotingPlugin_CanVote_WorldTest% - Whether or not player can vote on WorldTest
+    %VotingPlugin_Next_PointTest% - How long until user can vote on PointTest
+    %VotingPlugin_Last_PointTest% - How long ago user voted on PointTest
+    %VotingPlugin_CanVote_PointTest% - Whether or not player can vote on PointTest
     %VotingPlugin_Top_All_Position% - Get user top voter position
-    %VotingPlugin_Top_AllVotes_#% - Get user votes at postion in top voter
-    %VotingPlugin_Top_All_#% - Get user at position in top voter
+    %VotingPlugin_Top_AllVotes_#% - Get user votes at position in top voter
+    %VotingPlugin_Top_All_#% - Get user at postion in top voter
     %VotingPlugin_Top_Month_Position% - Get user top voter position
     %VotingPlugin_Top_Month_#% - Get user at position in top voter
     %VotingPlugin_Top_MonthVotes_#% - Get user votes at position in top voter
     %VotingPlugin_Top_Week_Position% - Get user top voter position
-    %VotingPlugin_Top_Week_#% - Get user at position in top voter
+    %VotingPlugin_Top_Week_#% - Get user at postion in top voter
     %VotingPlugin_Top_WeekVotes_#% - Get user votes at position in top voter
     %VotingPlugin_Top_Daily_Position% - Get user top voter position
-    %VotingPlugin_Top_Daily_#% - Get user at position in top voter
+    %VotingPlugin_Top_Daily_#% - Get user at postion in top voter
     %VotingPlugin_Top_DailyVotes_#% - Get user votes at position in top voter
     %VotingPlugin_VotePartyVotesCurrent% - Current amount of voteparty votes
     %VotingPlugin_VotePartyVotesNeeded% - Voteparty votes needed
     %VotingPlugin_VotePartyVotesRequired% - Amount of votes needed for voteparty
+    %VotingPlugin_GlobalMonthTotal% - Global month total
+    %VotingPlugin_GlobalAllTimeTotal% - Global alltime total
+    %VotingPlugin_GlobalWeeklyTotal% - Global weekly total
+    %VotingPlugin_GlobalDailyTotal% - Global daily total
