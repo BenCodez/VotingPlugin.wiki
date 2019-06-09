@@ -2,6 +2,7 @@
 
 | splits permissions up, meaning it can be either one before/after the |
 
+    Command : Permissions (seperated by |)
     /vote Help/? : VotingPlugin.Commands.Vote.Help|VotingPlugin.Player
     /vote Shop : VotingPlugin.Commands.Vote.Shop|VotingPlugin.Player
     /vote URL : VotingPlugin.Commands.Vote.URL|VotingPlugin.Player
@@ -33,7 +34,7 @@
     /vote Best (player) : VotingPlugin.Commands.Vote.Best.Other|VotingPlugin.Mod
     /vote Streak : VotingPlugin.Commands.Vote.Streak|VotingPlugin.Player
     /vote Streak (player) : VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Mod
-    /vote GivePoints (player) (number) : VotingPlugin.Commands.Vote.GivePoints|VotingPlugin.Player
+    /vote GivePoints (player) (number) : VotingPlugin.Commands.Vote.GivePoints
     /vote : VotingPlugin.Commands.Vote|VotingPlugin.Player
     /vote Choices : VotingPlugin.Choices|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
@@ -73,7 +74,7 @@
     /av User (player) ClearTotal : VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
     /av User (player) AddMilestoneCount (number) : VotingPlugin.Commands.AdminVote.AddMilestoneCount|VotingPlugin.Admin
     /av User (player) SetMilestoneCount (number) : VotingPlugin.Commands.AdminVote.SetMilestoneCount|VotingPlugin.Admin
-    /av User (player) SetData (DataKeys) (text) : VotingPlugin.Commands.AdminVote.SetData|VotingPlugin.Admin
+    /av User (player) SetData (text) (text) : VotingPlugin.Commands.AdminVote.SetData|VotingPlugin.Admin
     /av Vote (player) (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
     /av User (Player) ViewData : VotingPlugin.Commands.AdminVote.ViewData|VotingPlugin.Admin
     /av User (Player) ForceVote (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
@@ -90,6 +91,7 @@
     /av SetVotePartyCount (number) : VotingPlugin.Commands.AdminVote.SetVotePartyCount|VotingPlugin.Admin
     /av ClearOfflineVotes : VotingPlugin.Commands.AdminVote.ClearOfflineVotes|VotingPlugin.Admin
     /av Test (Player) (sitename) (number) : VotingPlugin.Commands.AdminVote.Test|VotingPlugin.Admin
+    /av TestReward (Player) (reward) (number) : VotingPlugin.Commands.AdminVote.TestReward|VotingPlugin.Admin
     /av Placeholders : VotingPlugin.Commands.AdminVote.Placeholders|VotingPlugin.Admin
     /av ForceVoteParty : VotingPlugin.Commands.AdminVote.ForceVoteParty|VotingPlugin.Admin
     /av User (player) ForceMilestone (Number) : VotingPlugin.Commands.AdminVote.ForceMilestone|VotingPlugin.Admin
@@ -102,6 +104,7 @@
     /av GiveAll (reward) : VotingPlugin.GiveAll|VotingPlugin.Admin
     /av GiveAllOnline (reward) : VotingPlugin.GiveAllOnline|VotingPlugin.Admin
     /av GiveReward (Reward) (Player) : VotingPlugin.GiveReward|VotingPlugin.Admin
+    /av GiveReward (Reward) (Player) (Text) (Text) : VotingPlugin.GiveReward|VotingPlugin.Admin
     /av Report : VotingPlugin.Report|VotingPlugin.Admin
     /av GUI : VotingPlugin.AdminGUI|VotingPlugin.Admin
     /av Rewards : VotingPlugin.RewardEdit|VotingPlugin.Admin
