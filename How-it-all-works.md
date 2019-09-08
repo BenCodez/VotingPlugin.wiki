@@ -1,4 +1,4 @@
-I've been noticing many people saying this plugin is not intuitive enough, so I decided to create this page in the goal of making everything make since.
+I've been noticing many people saying this plugin is not intuitive enough, so I decided to create this page in the goal of making everything make sense.
 
 ### Vote Sites
 VoteSites are located in VoteSites.yml, look at the example that is created in the VotingPlugin folder (or on github)
