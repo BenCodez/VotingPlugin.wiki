@@ -8,7 +8,7 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
   * Create ingame, /av gui (Middle click votesites)
 
 ### Configuration:
-* Define [rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)
+* Define [rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards): Anything in the example reward files can be put under Rewards
 * Enable the votesite and your all good to go
 * Name - Display name
 * VoteDelay is how often you can vote, this won't prevent votes but is used for stuff like /vnext
@@ -16,7 +16,8 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
 * Item - Item to be disabled in certain GUI's (Will be a warning if this doesn't exist)
 * Priority - For sorting sites in the list (order they are shown)
 * VoteURL - URL in /vote or GUI's, highest priority is first
-* GiveOffline - Execute rewards while player is offline (Otherwise not waiting until player is online, requires ForceOffline to be true in the reward) 
+* ServiceSite - This is how the plugin determines which voting site matches the one in the config, won't work if incorrect
+* GiveOffline - Execute rewards while player is offline (Otherwise not waiting until player is online)
 
         # Enable voteSite
         # If false, votesite will not be loaded by plugin
@@ -64,4 +65,7 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
           Messages:
             Player: 'You voted'
 
-
+### Extra Notes:
+- Reward files are created if you directly define the reward (as in put rewards under Rewards) only if needed (examples: delaying a reward, offline reward, etc)
+- Service sites must be correct in order to work
+- Follow yml rules
