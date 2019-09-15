@@ -36,6 +36,7 @@
     /vote Streak (player) : VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Mod
     /vote GivePoints (player) (number) : VotingPlugin.Commands.Vote.GivePoints
     /vote : VotingPlugin.Commands.Vote|VotingPlugin.Player
+    /vote List/All : VotingPlugin.Commands.Vote.List|VotingPlugin.Player
     /vote Choices : VotingPlugin.Choices|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) (String) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
@@ -74,9 +75,7 @@
     /av User (player) ClearTotal : VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
     /av User (player) AddMilestoneCount (number) : VotingPlugin.Commands.AdminVote.AddMilestoneCount|VotingPlugin.Admin
     /av User (player) SetMilestoneCount (number) : VotingPlugin.Commands.AdminVote.SetMilestoneCount|VotingPlugin.Admin
-    /av User (player) SetData (text) (text) : VotingPlugin.Commands.AdminVote.SetData|VotingPlugin.Admin
     /av Vote (player) (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
-    /av User (Player) ViewData : VotingPlugin.Commands.AdminVote.ViewData|VotingPlugin.Admin
     /av User (Player) ForceVote (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
     /av VoteSite (sitename) Create : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av Config SetDebug (boolean) : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
@@ -121,6 +120,8 @@
     /av Javascript (List) : VotingPlugin.Javascript|VotingPlugin.Admin
     /av SetRequestMethod (RequestMethod) : VotingPlugin.SetRequestMethod|VotingPlugin.Admin
     /av SetRequestMethod : VotingPlugin.SetRequestMethod|VotingPlugin.Admin
+    /av User (player) SetData (text) (text) : VotingPlugin.SetData|VotingPlugin.Admin
+    /av User (Player) ViewData : VotingPlugin.ViewData|VotingPlugin.Admin
     VotingPlugin.Player
     VotingPlugin.Mod
     VotingPlugin.Admin
