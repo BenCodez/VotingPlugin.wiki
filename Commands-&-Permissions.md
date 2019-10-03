@@ -78,7 +78,8 @@
     /av Vote (player) (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
     /av User (Player) ForceVote (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
     /av VoteSite (sitename) Create : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
-    /av Config SetDebug (boolean) : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
+    /av Config TempDebug : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
+    /av Config TempExtraDebug : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
     /av VoteSite (sitename) SetServiceSite (string) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av VoteSite (sitename) SetVoteURL (string) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av VoteSite (sitename) SetPriority (number) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
