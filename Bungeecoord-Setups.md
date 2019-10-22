@@ -8,6 +8,6 @@
 - Votifier forwarding to each server with VotingPlugin (Independent storage)
 
 ### VotingPlugin on each server with mysql:
-- Votifier to one server with VotingPlugin (with process rewards set to false, like a hub server)
+- Votifier to one server with VotingPlugin (with ProcessRewards set to false, like a hub server)
 - Rewards/votesites on each server setup
 - Clear cache settings set to true
