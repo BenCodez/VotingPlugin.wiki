@@ -1,4 +1,4 @@
-### VotingPlugin on each server + Bungee:
+### VotingPlugin on each server + Bungee - IN BETA, NOT RECOMMENDED CURRENTLY:
 - Have VotingPlugin on each server
 - Votifer with VotingPlugin on Bungee server with mysql setup
 - Setup votesites
