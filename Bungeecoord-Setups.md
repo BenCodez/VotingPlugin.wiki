@@ -1,10 +1,11 @@
 ### VotingPlugin on each server + Bungee - IN BETA, NOT RECOMMENDED CURRENTLY:
 - Have VotingPlugin on each server
-- Votifer with VotingPlugin on Bungee server with mysql setup
+- NuVotifer with VotingPlugin on Bungee server with mysql setup
 - Setup votesites
-- Rewards on each server or just one
-- Bungeecoord set to true
+- Rewards on each server or just one (Option in bungee config)
+- Bungeecoord set to true on each server
 - socket servers setup (in configs) and server names
+- BungeeBroadcast to do a global broadcast
 
 ### Votifier forwarded to each server:
 - Votifier forwarding to each server with VotingPlugin (Independent storage)
