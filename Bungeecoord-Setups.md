@@ -4,7 +4,7 @@
 - Setup votesites
 - Rewards on each server or just one (Option in bungee config)
 - Bungeecoord set to true on each server
-- socket servers setup (in configs) and server names
+- Socket servers setup (in configs) and server names
 - BungeeBroadcast to do a global broadcast
 
 ### Votifier forwarded to each server:
