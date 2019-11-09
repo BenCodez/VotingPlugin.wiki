@@ -1,4 +1,4 @@
-### VotingPlugin on each server + Bungee - IN BETA, NOT RECOMMENDED CURRENTLY:
+### VotingPlugin on each server + Bungee - IN BETA:
 - Have VotingPlugin on each spigot server (with usebungeecord:true and server name setup, config.yml)
 - NuVotifer with VotingPlugin on Bungee server with mysql setup
 - Setup votesites on each server
