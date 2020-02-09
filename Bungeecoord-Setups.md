@@ -1,10 +1,10 @@
 ### VotingPlugin on each server + Bungee - IN BETA:
 - Have VotingPlugin on each spigot server (with usebungeecord:true and server name setup, config.yml)
 - NuVotifer with VotingPlugin on Bungee server with mysql setup
-- Setup votesites on each server
+- Setup votesites on each server (Need to be the same, except for the rewards)
 - Rewards on each server or just one (Option in bungee config)
-- Socket servers setup (in configs), bungee and spigot servers
-- Global broadcasts: enable in bungee and spigot servers
+- Socket servers setup (in configs), bungee and spigot servers with the other server information on each server
+- Global broadcasts: enable in bungee and spigot servers configs
 
 ### Votifier forwarded to each server:
 - Votifier forwarding to each server with VotingPlugin (Independent storage)
