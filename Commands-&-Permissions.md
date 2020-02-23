@@ -132,3 +132,4 @@
     VotingPlugin.TopVoter.Ignore
     VotingPlugin.NoRemind
     VotingPlugin.Sign.Create
+    VotingPlugin.Admin.GenerateServiceSite
