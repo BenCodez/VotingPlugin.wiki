@@ -5,7 +5,7 @@
 - Rewards on each server or just one (Option in bungee config)
 - Socket servers setup (in configs), bungee and spigot servers with the other server information on each server
 - Global broadcasts: enable in bungee and spigot servers configs
-- Same encryption file on all servers
+- Same encryption file on all servers (secretkey.key)
 
 ### Votifier forwarded to each server:
 - Votifier forwarding to each server with VotingPlugin (Independent storage)
