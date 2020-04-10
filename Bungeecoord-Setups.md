@@ -1,14 +1,14 @@
-### VotingPlugin on each server + Bungee:
-- Have VotingPlugin on each spigot server (with usebungeecord:true and server name setup, config.yml)
-- NuVotifer with VotingPlugin on Bungee server with mysql setup (All on the same database)
+### VotingPlugin on each server + Bungee (No votifier forwarding of any kind):
+- Have VotingPlugin on each spigot server (with usebungeecord:true and server name setup, in config.yml) 
+- NuVotifer with VotingPlugin on Bungee server with mysql setup (All on the same database across servers)
 - Setup votesites on each server (Need to be the same, except for the rewards)
 - Rewards on each server or just one (Option in bungee config)
-- Socket servers setup (in configs), bungee and spigot servers with the other server information on each server
+- Socket servers setup (in configs), bungee and spigot servers with the other server information on each server (Similar to votifier forwarding)
 - Global broadcasts: enable in bungee and spigot servers configs
 - Same encryption file on all servers (secretkey.key)
 
 ### Votifier forwarded to each server:
-- Votifier forwarding to each server with VotingPlugin (Independent storage)
+- Votifier forwarding to each server with VotingPlugin (Independent storage required)
 
 ### VotingPlugin on each server with mysql, no vote forwarding, global reward (1 reward on neetwork):
 - Votifier to one server with VotingPlugin which receives the vote (with ProcessRewards set to false, like a hub server)
