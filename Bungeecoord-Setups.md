@@ -6,6 +6,7 @@
 - Socket servers setup (in configs), bungee and spigot servers with the other server information on each server (Similar to votifier forwarding)
 - Global broadcasts: enable in bungee and spigot servers configs
 - Same encryption file on all servers (secretkey.key)
+- Test with /votingpluginbungee vote (player) (site)
 
 ### Votifier forwarded to each server (Easiest):
 - Votifier forwarding to each server with VotingPlugin (Independent storage required)
