@@ -1,5 +1,5 @@
 ### VotingPlugin on each server + Bungee (No votifier forwarding of any kind, most complicated, but most advanced):
-- Have VotingPlugin on each spigot server (with usebungeecord:true and server name setup, in config.yml) 
+- Have VotingPlugin on each spigot server (with usebungeecord:true and server name setup, in config.yml) (Votifier not required)
 - NuVotifer with VotingPlugin on Bungee server with mysql setup (All on the same database across servers)
 - Setup votesites on each server (Need to be the same, except for the rewards)
 - Rewards on each server or just one (Option in bungee config)
