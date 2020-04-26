@@ -1,15 +1,21 @@
-## VotingPlugin on each server + Bungee (No votifier forwarding of any kind, most complicated, but most advanced):
+## VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, but most advanced):
+###  Requirements:
+  - Ports available for sockets and ability for servers to communicate with each other
+***
+
+
 ###  On Bungee:
   - NuVotifier
-  - VotingPlugin
+  - VotingPlugin:
     - MySQL same as other servers
     - Socket servers setup (Bungee server and relevant spigot servers)
     - Option to give reward on each server or all of them
     
   
-###  On each spigot:
+###  On each spigot server:
   - No votifier
-  - VotingPlugin
+  - VotingPlugin:
+    - MySQL same as other servers
     - usebungeecord: true
     - Socket server setup (Add info to bungee and vise versa)
     - Setup votesites on each server (Needs to be the same names)
