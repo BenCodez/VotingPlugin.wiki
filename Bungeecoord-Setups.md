@@ -1,8 +1,6 @@
 ## VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, but most advanced):
 ###  Requirements:
   - Ports available for sockets and ability for servers to communicate with each other
-***
-
 
 ###  On Bungee:
   - NuVotifier
