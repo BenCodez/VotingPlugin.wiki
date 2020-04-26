@@ -1,6 +1,10 @@
 ## VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, but most advanced):
-###  Requirements:
+###  Important information:
   - Ports available for sockets and ability for servers to communicate with each other
+  - Same encryption file on all servers (VotingPlugin/secretkey.key) 
+  - Socket servers setup (in configs), bungee and spigot servers with the other server information on each server (Similar to votifier forwarding)
+  - Test with /votingpluginbungee vote (player) (site) - If this doesn't work then it is not setup correctly
+  - Global broadcasts: enable in bungee and/or spigot servers configs
 
 ###  On Bungee:
   - NuVotifier
@@ -17,12 +21,6 @@
     - usebungeecord: true
     - Socket server setup (Add info to bungee and vise versa)
     - Setup votesites on each server (Needs to be the same names)
-
-- Global broadcasts: enable in bungee and/or spigot servers configs
-- Socket servers setup (in configs), bungee and spigot servers with the other server information on each server (Similar to votifier forwarding)
-- Test with /votingpluginbungee vote (player) (site) - If this doesn't work then it is not setup correctly
-- Same encryption file on all servers (secretkey.key)
-
 
 ## Votifier forwarded to each server (Easiest):
 - Votifier forwarding to each server with VotingPlugin (Independent storage required)
