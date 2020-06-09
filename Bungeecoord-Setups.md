@@ -1,4 +1,4 @@
-## VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, but most advanced):
+# VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, but most advanced):
 ###  Important information:
   - Ports available for sockets and ability for servers to communicate with each other
   - Same encryption file on all servers (VotingPlugin/secretkey.key) 
@@ -22,11 +22,11 @@
     - Socket server setup (Add info to bungee and vise versa)
     - Setup votesites on each server (Needs to be the same names)
 
-## Votifier forwarded to each server (Easiest):
+# Votifier forwarded to each server (Easiest):
 - Votifier forwarding to each server with VotingPlugin (Independent storage required)
 
 
-## VotingPlugin on each server with mysql, no vote forwarding, global reward (1 reward on neetwork, semi easy):
+# VotingPlugin on each server with mysql, no vote forwarding, global reward (1 reward on neetwork, semi easy):
 - Votifier to one server with VotingPlugin which receives the vote (with ProcessRewards set to false, like a hub server)
 - Rewards/votesites on each server setup
 - Clear cache settings set to true
