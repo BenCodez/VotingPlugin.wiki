@@ -133,3 +133,9 @@
     VotingPlugin.NoRemind
     VotingPlugin.Sign.Create
     VotingPlugin.Admin.GenerateServiceSite
+
+Bungee:
+
+    /votingpluginbungee vote (player) (site)
+    /votingpluginbungee status
+    /votingpluginbungee help
