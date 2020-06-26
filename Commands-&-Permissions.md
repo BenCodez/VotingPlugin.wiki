@@ -5,8 +5,9 @@
     Command : Permissions (seperated by |)
     /vote Help/? : VotingPlugin.Commands.Vote.Help|VotingPlugin.Player
     /vote Shop : VotingPlugin.Commands.Vote.Shop|VotingPlugin.Player
+    /vote Shop (Text) : VotingPlugin.Commands.Vote.Shop|VotingPlugin.Player
     /vote URL : VotingPlugin.Commands.Vote.URL|VotingPlugin.Player
-    /vote URL (SiteName) : VotingPlugin.Commands.Vote.URL.VoteSite|VotingPlugin.Player
+    /vote URL (SiteName) : VotingPlugin.Commands.Vote.URL.VoteSite
     /vote Reward : VotingPlugin.Commands.Vote.Reward|VotingPlugin.Player
     /vote Reward (SiteName) : VotingPlugin.Commands.Vote.Reward|VotingPlugin.Player
     /vote Last (player) : VotingPlugin.Commands.Vote.Last.Other|VotingPlugin.Mod
@@ -34,7 +35,6 @@
     /vote Best (player) : VotingPlugin.Commands.Vote.Best.Other|VotingPlugin.Mod
     /vote Streak : VotingPlugin.Commands.Vote.Streak|VotingPlugin.Player
     /vote Streak (player) : VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Mod
-    /vote GivePoints (player) (number) : VotingPlugin.Commands.Vote.GivePoints
     /vote : VotingPlugin.Commands.Vote|VotingPlugin.Player
     /vote List/All : VotingPlugin.Commands.Vote.List|VotingPlugin.Player
     /vote Choices : VotingPlugin.Choices|VotingPlugin.Player
@@ -46,6 +46,8 @@
     /av ConvertFrom SuperbVote : VotingPlugin.Commands.AdminVote.ConvertFrom.SuperbVote|VotingPlugin.Admin
     /av User (player) SetPoints (number) : VotingPlugin.Commands.AdminVote.SetPoints|VotingPlugin.Admin
     /av ResyncMilestones : VotingPlugin.Commands.AdminVote.SetResyncMilestones|VotingPlugin.Admin
+    /av ResetPoints : VotingPlugin.Commands.AdminVote.ResetPoints|VotingPlugin.Admin
+    /av ResyncMilestones (player) : VotingPlugin.Commands.AdminVote.SetResyncMilestones|VotingPlugin.Admin
     /av User (player) AddPoints (number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
     /av User (player) RemovePoints (number) : VotingPlugin.Commands.AdminVote.RemovePoints|VotingPlugin.Admin
     /av Help/? : VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
@@ -79,6 +81,7 @@
     /av User (Player) ForceVote (Sitename) : VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
     /av VoteSite (sitename) Create : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av Config TempDebug : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
+    /av Config Update : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
     /av Config TempExtraDebug : VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
     /av VoteSite (sitename) SetServiceSite (string) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
     /av VoteSite (sitename) SetVoteURL (string) : VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
@@ -94,6 +97,7 @@
     /av TestReward (Player) (reward) (number) : VotingPlugin.Commands.AdminVote.TestReward|VotingPlugin.Admin
     /av Placeholders : VotingPlugin.Commands.AdminVote.Placeholders|VotingPlugin.Admin
     /av ForceVoteParty : VotingPlugin.Commands.AdminVote.ForceVoteParty|VotingPlugin.Admin
+    /av VotePartyExtraRequired (Number) : VotingPlugin.Commands.AdminVote.VoteParty.SetExtraRequired|VotingPlugin.Admin
     /av User (player) ForceMilestone (Number) : VotingPlugin.Commands.AdminVote.ForceMilestone|VotingPlugin.Admin
     /av User (player) ForceCummulative (Number) : VotingPlugin.Commands.AdminVote.ForceCummulative|VotingPlugin.Admin
     /av User (player) ForceAllSites : VotingPlugin.Commands.AdminVote.ForceAllSites|VotingPlugin.Admin
@@ -101,6 +105,7 @@
     /av User (player) ForceVoteStreak (Text) (Number) : VotingPlugin.Commands.AdminVote.ForceVoteStreak|VotingPlugin.Admin
     /av Placeholders (player) : VotingPlugin.Commands.AdminVote.Placeholders.Players|VotingPlugin.Admin
     /av : VotingPlugin.Commands.AdminVote|VotingPlugin.Admin
+    /av RunCMD All (List) : VotingPlugin.RunCMD.All|VotingPlugin.Admin
     /av GiveAll (reward) : VotingPlugin.GiveAll|VotingPlugin.Admin
     /av GiveAllOnline (reward) : VotingPlugin.GiveAllOnline|VotingPlugin.Admin
     /av GiveReward (Reward) (Player) : VotingPlugin.GiveReward|VotingPlugin.Admin
@@ -110,7 +115,6 @@
     /av Rewards : VotingPlugin.RewardEdit|VotingPlugin.Admin
     /av Users : VotingPlugin.UserEdit|VotingPlugin.Admin
     /av Users (Player) : VotingPlugin.UserEdit|VotingPlugin.Admin
-    /av UserEditValue (player) (string) (string) : VotingPlugin.UserEditValue|VotingPlugin.Admin
     /av Report : VotingPlugin.Report|VotingPlugin.Admin
     /av UserRemove (uuid) : VotingPlugin.UserRemove|VotingPlugin.Admin
     /av ClearCache : VotingPlugin.ClearCache|VotingPlugin.Admin
@@ -121,6 +125,7 @@
     /av Javascript (List) : VotingPlugin.Javascript|VotingPlugin.Admin
     /av SetRequestMethod (RequestMethod) : VotingPlugin.SetRequestMethod|VotingPlugin.Admin
     /av SetRequestMethod : VotingPlugin.SetRequestMethod|VotingPlugin.Admin
+    /av User All SetData (text) (text) : VotingPlugin.SetAllData|VotingPlugin.Admin
     /av User (player) SetData (text) (text) : VotingPlugin.SetData|VotingPlugin.Admin
     /av User (Player) ViewData : VotingPlugin.ViewData|VotingPlugin.Admin
     VotingPlugin.Player
@@ -134,7 +139,7 @@
     VotingPlugin.Sign.Create
     VotingPlugin.Admin.GenerateServiceSite
 
-Bungee:
+## Bungee:
 
     /votingpluginbungee vote (player) (site)
     /votingpluginbungee status
