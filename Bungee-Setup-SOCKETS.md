@@ -5,7 +5,7 @@
   - Socket servers setup (in configs), bungee and spigot servers with the other server information on each server (Similar to votifier forwarding)
   - Test with /votingpluginbungee vote (player) (site) - If this doesn't work then it is not setup correctly
   - Global broadcasts: enable in bungee and/or spigot servers configs
-  - BungeeMethod: SOCKETS set on each server (is by default)
+  - BungeeMethod: SOCKETS set on each server (is by default) (Only needed on latest dev build)
 
 ###  On Bungee:
   - NuVotifier
