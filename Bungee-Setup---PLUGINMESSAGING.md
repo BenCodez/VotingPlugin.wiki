@@ -5,14 +5,14 @@ Bungeecord also handles all totals/points addition rather than spigot servers
 Requirements for setup below:  
 
 ### Bungee:
-BungeeMethod: PLUGINMESSAGING
-SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)
+BungeeMethod: PLUGINMESSAGING  
+SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)  
 
 ### Spigot Servers:
-BungeeMethod: PLUGINMESSAGING
-UseBungeecoord: true
-BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)
-VoteSites setup on each server
+BungeeMethod: PLUGINMESSAGING  
+UseBungeecoord: true  
+BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
+VoteSites setup on each server  
 
 
 
