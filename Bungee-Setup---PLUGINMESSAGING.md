@@ -1,7 +1,19 @@
-# Setup bungeecoord method PLUGINMESSAGING
+## Setup bungeecoord method PLUGINMESSAGING
+This setup is similar to SOCKETS, but requires less work  
+Only caveat is it requires players to send the votes to the servers, so if no players are online it will cache the votes to be processed later   
+Bungeecord also handles all totals/points addition rather than spigot servers  
+Requirements for setup below:  
 
-## Bungee:
+### Bungee:
 BungeeMethod: PLUGINMESSAGING
+SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)
 
-## Spigot Servers:
+### Spigot Servers:
 BungeeMethod: PLUGINMESSAGING
+UseBungeecoord: true
+BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)
+VoteSites setup on each server
+
+
+
+
