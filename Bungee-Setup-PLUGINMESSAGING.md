@@ -1,4 +1,4 @@
-## Setup bungeecoord method PLUGINMESSAGING
+## Bungee Setup PLUGINMESSAGING
 This setup is similar to SOCKETS, but requires less work  
 Only caveat is it requires players to send the votes to the servers  
 So if no players are online it will cache the votes to be processed later   
