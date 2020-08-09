@@ -10,6 +10,7 @@ Requirements for setup below:
 ### Bungee:
 BungeeMethod: PLUGINMESSAGING  
 SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)  
+Votifier setup on here only (no forwarding)
 
 ### Spigot Servers:
 BungeeMethod: PLUGINMESSAGING  
