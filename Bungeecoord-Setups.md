@@ -1,8 +1,9 @@
-# VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, but most advanced):
-
-## Running on bungeecord setups:
+## Running on bungeecord:
 [BungeeMethod SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
+- Currently the recommended method  
+
 [BungeeMethod PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
+- Requires latest dev build, not fully tested
 
 ## Without running on bungee:
 ### Forwarding to each server (independent storage)
