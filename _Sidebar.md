@@ -13,7 +13,11 @@
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 - [Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards) 
 - [VotingPlugin Specific Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/VotingPlugin-Specific-Rewards)
-- [Bungee Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecoord-Setups)
+
+**Bungee Setups:**
+- [Bungee Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecoord-Setups)  
+- [Sockets](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
+- [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
 
 **More setups:**
 - [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
