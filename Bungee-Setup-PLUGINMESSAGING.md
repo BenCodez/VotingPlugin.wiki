@@ -1,9 +1,11 @@
 ## Bungee Setup PLUGINMESSAGING
+### Note: This requires the latest dev build, use with caution, not fully tested yet
 This setup is similar to SOCKETS, but requires less work  
 Only caveat is it requires players to send the votes to the servers  
 So if no players are online it will cache the votes to be processed later   
 Bungeecord also handles all totals/points addition rather than spigot servers  
 Requirements for setup below:  
+
 
 ### Bungee:
 BungeeMethod: PLUGINMESSAGING  
