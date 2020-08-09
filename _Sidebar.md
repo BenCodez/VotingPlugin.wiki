@@ -16,7 +16,7 @@
 
 **Bungee Setups:**
 - [Bungee Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecoord-Setups)  
-- [Sockets](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
+- [SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
 - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
 
 **More setups:**
