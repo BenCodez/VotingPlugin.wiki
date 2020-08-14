@@ -14,3 +14,4 @@
 - Rewards/votesites on each server setup (Votesite names must match)
 - Clear cache settings set to true (Recommend all of them)
 - AlwaysUpdate set to ture
+- Set BungeeMethod: MYSQL (using latest dev build) for more instant updates and global broadcasts
