@@ -10,6 +10,8 @@
 ### [BungeeMethod MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)
 - Running on bungeecoord not required, but recommended
 - Uses MYSQL to transfer votes between servers (With votingpluginbungee telling other servers to check for votes)
+- Can also broadcast cross server
+- Only 1 reward per network
 - Easiest setup
 
 ## Without running on bungee:
