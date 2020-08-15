@@ -16,3 +16,4 @@
 - AlwaysUpdate set to true (May not be needed if running on bungeecoord
 - BungeeMethod set to MYSQL
 - MySQL setup
+- BungeeBroadcast: true (Send a broadcast to all servers)
