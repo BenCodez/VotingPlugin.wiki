@@ -3,7 +3,6 @@
 - Hardest method (Would try another method first)
 
 ### [BungeeMethod PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
-- Requires latest dev build, not fully tested
 - Bungee server has votifier
 - Pretty easy to setup
 
