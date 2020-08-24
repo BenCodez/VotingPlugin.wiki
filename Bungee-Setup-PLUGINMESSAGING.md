@@ -16,7 +16,7 @@
 - UseBungeecoord: true  
 - BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
 - VoteSites setup on each server  
-
+- Some clear cache settings may need to be set to true (This may vary per server)
 
 
 
