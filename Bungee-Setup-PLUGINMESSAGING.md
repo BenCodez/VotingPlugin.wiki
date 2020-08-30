@@ -13,10 +13,10 @@
 
 ### Spigot Servers:
 - BungeeMethod: PLUGINMESSAGING  
-- UseBungeecoord: true  
+- UseBungeecord: true  
 - BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
 - VoteSites setup on each server  
-- Some clear cache settings may need to be set to true (This may vary per server)
+- Some clear cache settings may need to be set to true (Most will be enabled with UseBungeecord enabled)
 
 
 
