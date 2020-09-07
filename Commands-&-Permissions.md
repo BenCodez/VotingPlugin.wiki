@@ -41,6 +41,7 @@
     /vote Choices SetPreference (ChoiceReward) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) (String) : VotingPlugin.ChoicesPreference|VotingPlugin.Player
     /vote Choices SetPreference (ChoiceReward) (String) (Player) : VotingPlugin.ChoicesSetPreferenceOther|VotingPlugin.Player
+    /av CurrentPluginTime : VotingPlugin.Commands.AdminVote.CurrentPluginTime|VotingPlugin.Admin
     /av ConvertFrom GAL : VotingPlugin.Commands.AdminVote.ConvertFrom.GAL|VotingPlugin.Admin
     /av ConvertFrom VoteRoulette : VotingPlugin.Commands.AdminVote.ConvertFrom.GAL|VotingPlugin.Admin
     /av ConvertFrom SuperbVote : VotingPlugin.Commands.AdminVote.ConvertFrom.SuperbVote|VotingPlugin.Admin
@@ -98,6 +99,7 @@
     /av Placeholders : VotingPlugin.Commands.AdminVote.Placeholders|VotingPlugin.Admin
     /av ForceVoteParty : VotingPlugin.Commands.AdminVote.ForceVoteParty|VotingPlugin.Admin
     /av VotePartyExtraRequired (Number) : VotingPlugin.Commands.AdminVote.VoteParty.SetExtraRequired|VotingPlugin.Admin
+    /av User (player) ForceVoteShop (VoteShop) : VotingPlugin.Commands.AdminVote.ForceVoteShop|VotingPlugin.Admin
     /av User (player) ForceMilestone (Number) : VotingPlugin.Commands.AdminVote.ForceMilestone|VotingPlugin.Admin
     /av User (player) ForceCummulative (Number) : VotingPlugin.Commands.AdminVote.ForceCummulative|VotingPlugin.Admin
     /av User (player) ForceAllSites : VotingPlugin.Commands.AdminVote.ForceAllSites|VotingPlugin.Admin
