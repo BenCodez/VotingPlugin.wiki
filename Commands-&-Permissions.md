@@ -46,7 +46,8 @@
     /av ConvertFrom VoteRoulette : VotingPlugin.Commands.AdminVote.ConvertFrom.GAL|VotingPlugin.Admin
     /av ConvertFrom SuperbVote : VotingPlugin.Commands.AdminVote.ConvertFrom.SuperbVote|VotingPlugin.Admin
     /av User (player) SetPoints (number) : VotingPlugin.Commands.AdminVote.SetPoints|VotingPlugin.Admin
-    /av ResyncMilestones : VotingPlugin.Commands.AdminVote.SetResyncMilestones|VotingPlugin.Admin
+    /av ResyncMilestones : VotingPlugin.Commands.AdminVote.ResyncMilestones|VotingPlugin.Admin
+    /av ResyncMilestonesAlreadyGiven : VotingPlugin.Commands.AdminVote.ResyncMilestonesGiven|VotingPlugin.Admin
     /av ResetPoints : VotingPlugin.Commands.AdminVote.ResetPoints|VotingPlugin.Admin
     /av ResyncMilestones (player) : VotingPlugin.Commands.AdminVote.SetResyncMilestones|VotingPlugin.Admin
     /av User (player) AddPoints (number) : VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
@@ -101,10 +102,15 @@
     /av VotePartyExtraRequired (Number) : VotingPlugin.Commands.AdminVote.VoteParty.SetExtraRequired|VotingPlugin.Admin
     /av User (player) ForceVoteShop (VoteShop) : VotingPlugin.Commands.AdminVote.ForceVoteShop|VotingPlugin.Admin
     /av User (player) ForceMilestone (Number) : VotingPlugin.Commands.AdminVote.ForceMilestone|VotingPlugin.Admin
+    /av User (player) ForceTopVoter Daily (Number) : VotingPlugin.Commands.AdminVote.ForceTopVoter.Daily|VotingPlugin.Admin
+    /av User (player) ForceVoteStreak Day (Number) : VotingPlugin.Commands.AdminVote.ForceVoteStreak|VotingPlugin.Admin
+    /av User (player) ForceTopVoter Weekly (Number) : VotingPlugin.Commands.AdminVote.ForceTopVoter.Weekly|VotingPlugin.Admin
+    /av User (player) ForceVoteStreak Week (Number) : VotingPlugin.Commands.AdminVote.ForceVoteStreak|VotingPlugin.Admin
+    /av User (player) ForceTopVoter Monthly (Number) : VotingPlugin.Commands.AdminVote.ForceTopVoter.Monthly|VotingPlugin.Admin
+    /av User (player) ForceVoteStreak Month (Number) : VotingPlugin.Commands.AdminVote.ForceVoteStreak|VotingPlugin.Admin
     /av User (player) ForceCummulative (Number) : VotingPlugin.Commands.AdminVote.ForceCummulative|VotingPlugin.Admin
     /av User (player) ForceAllSites : VotingPlugin.Commands.AdminVote.ForceAllSites|VotingPlugin.Admin
     /av User (player) ForceFirstVote : VotingPlugin.Commands.AdminVote.ForceFirstVote|VotingPlugin.Admin
-    /av User (player) ForceVoteStreak (Text) (Number) : VotingPlugin.Commands.AdminVote.ForceVoteStreak|VotingPlugin.Admin
     /av Placeholders (player) : VotingPlugin.Commands.AdminVote.Placeholders.Players|VotingPlugin.Admin
     /av : VotingPlugin.Commands.AdminVote|VotingPlugin.Admin
     /av RunCMD All (List) : VotingPlugin.RunCMD.All|VotingPlugin.Admin
@@ -115,8 +121,8 @@
     /av Report : VotingPlugin.Report|VotingPlugin.Admin
     /av GUI : VotingPlugin.AdminGUI|VotingPlugin.Admin
     /av Rewards : VotingPlugin.RewardEdit|VotingPlugin.Admin
-    /av Users : VotingPlugin.UserEdit|VotingPlugin.Admin
-    /av Users (Player) : VotingPlugin.UserEdit|VotingPlugin.Admin
+    /av User : VotingPlugin.UserEdit|VotingPlugin.Admin
+    /av User (Player) : VotingPlugin.UserEdit|VotingPlugin.Admin
     /av Report : VotingPlugin.Report|VotingPlugin.Admin
     /av UserRemove (uuid) : VotingPlugin.UserRemove|VotingPlugin.Admin
     /av ClearCache : VotingPlugin.ClearCache|VotingPlugin.Admin
