@@ -1,4 +1,4 @@
-## VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, but most advanced):
+## VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, try PLUGINMESSAING first):
 ###  Important information:
   - Ports available for sockets and ability for servers to communicate with each other
   - Same encryption file on all servers (VotingPlugin/secretkey.key) 
