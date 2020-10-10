@@ -7,7 +7,6 @@
 - [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
 
 **Knowledge base:**
-- [How it works](https://github.com/Ben12345rocks/VotingPlugin/wiki/How-it-all-works)  
 - [Reward System](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)  
 - [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
