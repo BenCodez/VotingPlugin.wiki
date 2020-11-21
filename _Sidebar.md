@@ -31,6 +31,5 @@
 
 **Other:**
 - [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
-- [Metrics](https://github.com/Ben12345rocks/VotingPlugin/wiki/Metrics)  
 - [FAQ](https://github.com/Ben12345rocks/VotingPlugin/wiki/FAQ)  
 - [Common Problems](https://github.com/Ben12345rocks/VotingPlugin/wiki/Common-Problems)  
