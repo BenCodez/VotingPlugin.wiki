@@ -7,7 +7,6 @@
 - [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
 
 **Knowledge base:**
-- [Reward System](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)  
 - [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 - [Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards) 
@@ -19,8 +18,9 @@
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
 
-**Configurations:**
+**Configuration Guide:**
 - [Items](https://github.com/BenCodez/VotingPlugin/wiki/Item-Configuration)
+- [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)  
 
 **More setups:**
 - [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
