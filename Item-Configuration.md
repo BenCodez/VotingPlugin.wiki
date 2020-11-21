@@ -1,0 +1,74 @@
+The following item format works throughout the plugin anywhere an item is specified. 
+
+        Items:
+          # Item
+          # This is not item display name
+          # No duplicate names
+          Diamond:
+            # Item Material
+            # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+            Material: 'DIAMOND'
+            # Item data value (Eg 1:4, data is 4)
+            Data: 0
+            # Will only give Amount if min and max amounts are 0
+            Amount: 1
+            # Set item durability
+            # Set to 0 or remove line for no durability
+            #Durability: 100
+            
+            # Random amount of items between Min and Max will be given
+            # if min and max are not both 0
+            
+            # Min amount of items
+            #MinAmount: 1
+            
+            # Max amount of items
+            #MaxAmount: 4
+            
+            # Chance for this specific item
+            #Chance: 30
+            
+            # Item name
+            # Remove this value to have no name
+            Name: '&aSpecial Diamond'
+            
+            # Lore
+            # Remove this value to have no lore
+            Lore: 
+            - 'Line 1'
+            
+            # Enchants
+            # use vanilla names
+            Enchants:
+              unbreaking: 1
+              
+            # Skull options
+            #Skull: 'PLAYERNAME'
+            #SkullTexture: 'SKULLTEXTURE'
+             
+            # Hide enchants     
+            #ItemFlags:
+            #- HIDE_ENCHANTS
+            
+            # CustomModelData nbt tag
+            #CustomModelData: 100
+              
+            # Set power of firework
+            #Power: 1
+            
+            # Whether or not to break lore into more than 1 line
+            # Disable for certain custom items if needed
+            #CheckLoreLenth: true
+            #LoreLength: -1
+            
+            # Color of potion bottle
+            # 0-255
+            #PotionColor:
+              #Red: 0
+              #Green: 0
+              #Blue: 0
+              
+            #Potions:
+              #SPEED:
+                #Duration: 20
+                #Amplifier: 1
