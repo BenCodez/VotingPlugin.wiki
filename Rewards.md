@@ -16,6 +16,7 @@ You can only do any of the following for any rewards defined within the plugin, 
       # This auto converts into a reward file automatically
       # Items, etc
       # See ExampleBasic or ExamapleAdvanced in VotingPlugin/Rewards for all possible configurations
+      # Be sure to follow proper spacing
 
 ### Or just list commands, like so (Recommend using above method):
 #### / is required for it to execute commands in this case only
@@ -42,18 +43,20 @@ You can only do any of the following for any rewards defined within the plugin, 
     %money% = Money player got (With random number support)
     %exp% = Exp player got (With random number support)
 
-### Two different examples doing the same thing (Directly defined):
+## Two different examples of doing the same reward
+
+### Directly defined:    
 
     Rewards:
       Commands:
       - 'command here'
 
-### Same as this (Reward listed, with reward file below):
+### Using reward files
 
     Rewards:
     - command
 
-VotingPlugin/Rewards/command.yml:
+#### VotingPlugin/Rewards/command.yml:
 
       Commands:
       - 'command here'
