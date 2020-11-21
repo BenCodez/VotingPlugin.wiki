@@ -12,10 +12,10 @@
 - No votifier forwarding required
 
 ### [BungeeMethod MYSQL](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-MYSQL)
-- Running on bungeecoord not required, but recommended
+- Running on bungeecoord not required, but recommended to avoid reward delay
 - Uses MYSQL to transfer votes between servers (With votingplugin on bungee telling other servers to check for votes)
 - Can also broadcast cross server
-- Only 1 reward per network only, no easy way around this
+- Only 1 reward per network only
 - Easiest setup
 - Votifier going to one spigot server only
 
