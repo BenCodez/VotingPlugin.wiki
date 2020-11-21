@@ -3,10 +3,10 @@
 **Basic setups:**
 - [Installing & Requirements](https://github.com/Ben12345rocks/VotingPlugin/wiki/Installing-&-Requirements)  
 - [Setup](https://github.com/Ben12345rocks/VotingPlugin/wiki/Setting-Up)  
-- [Adding VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites)  
-- [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
+
 
 **Knowledge base:**
+- [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
 - [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 - [Top Voter Awards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Top-Voter-Awards) 
@@ -18,9 +18,11 @@
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
 
-**Configuration Guide:**
+**Configurations:**
+- [Adding VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites)  
 - [Items](https://github.com/BenCodez/VotingPlugin/wiki/Item-Configuration)
 - [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)  
+
 
 **More setups:**
 - [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
