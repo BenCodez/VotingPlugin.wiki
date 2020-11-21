@@ -25,7 +25,6 @@
 **More setups:**
 - [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
 - [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
-- [Converting from another plugin](https://github.com/Ben12345rocks/VotingPlugin/wiki/Converting-from-another-plugin) 
 - [Web Support](https://github.com/Ben12345rocks/VotingPlugin/wiki/Web-Support)  
 - [JSON Messaging](https://github.com/Ben12345rocks/AdvancedCore/wiki/Json-Messaging)
 
