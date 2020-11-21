@@ -5,5 +5,6 @@ In addition to the standard rewards for each site, you can also specify a reward
 - Milestones - Give player a 1 time reward for voting x amount of times (Can be reset monthly)
 - VoteStreak - Give player for voting x number of times in a row
 - VoteParty - Everyone on server (or who voted) get reward after x amount of global votes
+- TopVoter Rewards - Give rewards on top voter
 
 You can configure the following in [SpecialRewards.yml](https://github.com/BenCodez/VotingPlugin/blob/master/VotingPlugin/Resources/SpecialRewards.yml)
