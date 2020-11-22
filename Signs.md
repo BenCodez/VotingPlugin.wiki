@@ -11,9 +11,12 @@ Line 3: All/Monthly/Weekly/Daily
 ## Heads:  
 ![Heads](http://imgur.com/XF4LqES.png)
 
-## 3x3 Cube of heads (Center of cube is sign, max size, as shown by first head)
+## 3x3 Cube of heads (Center of cube is sign, max size, as shown by first head, unless skull is set)
 ![3x3 Cube of heads](http://imgur.com/RNVPNJv.png)
 
+## Setting skull
+![SkullSet](https://imgur.com/TBfMTEa.png)
+
 ## Setup Example
-![Vote Signs Setup](http://i.imgur.com/zfLOxZf.png)  
+![Vote Signs Setup](https://imgur.com/nvomwro.png)  
 #### Note: Signs must be placed in order from 1-5 (else heads won't update properly)
