@@ -5,6 +5,7 @@
 - No votifier forwarding required
 
 ### [BungeeMethod PLUGINMESSAGING](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
+- This is best method apart from MYSQL currently
 - Bungee server has votifier
 - Global/per server reward
 - Pretty easy to setup
