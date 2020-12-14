@@ -1,6 +1,6 @@
 ## VotingPlugin on each server with mysql, no vote forwarding, global reward (1 reward on network, semi easy):
 
-### Bungeecoord (Optional, but recommended for faster vote rewards):
+### Bungeecoord (Optional to run on bungee, but recommended for faster vote rewards, otherwise it will be a big delay):
 - Set BungeeMethod: MYSQL
 - MySQL setup
 
