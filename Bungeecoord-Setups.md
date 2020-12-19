@@ -17,7 +17,7 @@
 - Uses MYSQL to transfer votes between servers (With votingplugin on bungee telling other servers to check for votes)
 - Can also broadcast cross server
 - Only 1 reward per network only
-- Easiest setup
+- Pretty easy to setup
 - Votifier going to one spigot server only
 
 ## Without running on bungee:
