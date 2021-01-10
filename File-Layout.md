@@ -1,0 +1,29 @@
+### Spigot Server Files:  
+/plugins/VotingPlugin/
+
+![](https://i.imgur.com/0vQsNYa.png)
+
+Rewards folder - Contains reward files (see screenshot below)  
+TopVoter - Contains TopVoter info when it resets (Stores all previous information) Must be enabled for it to work. Monthly top voter is enabled by default  
+BungeeSettings.yml - Contains most important bungee settings  
+Config.yml - User storage info, formats, vote reminding  
+GUI.yml - Options to disable GUI's, configs for CHEST GUI's and BOOK GUI's  
+ServerData.yml - Plugin related information such as vote party and month/week/day info for top voter (Shouldn't need to edit this file)  
+SpecialRewards.yml - Rewards for AllSites, FirstVote, Top voter rewards, voteparty, milestones, cumulative  
+Users.db - Users info when using SQLITE  
+VoteSites.yml - Contains all votesites information such as service site, vote delay, rewards for votesites, also as EverySiteReward  
+
+/plugins/VotingPlugin/Rewards/  
+![](https://i.imgur.com/BjKXu4W.png)  
+
+DirectlyDefined - This contains rewards that are set in SpecialRewards or VoteSites that aren't using reward files (DO NOT EDIT FILES IN THIS FOLDER, THEY WILL BE OVERRIDDEN)  
+ExampleAdvanced.yml - Contains examples of advanced rewards, works anywhere under rewards
+ExampleBasic.yml - Contains examples of basic rewards, works anywhere under rewards
+
+### Bungee Server Files:
+
+![](https://i.imgur.com/exWp0k0.png)
+
+bungeeconfig.yml - Contains all bungee related configs  
+secretkey.key - Encryption key for SOCKET bungee method  
+votecache.yml - Contains a vote cache for PLUGINMESSAGNG bungee method  
