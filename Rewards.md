@@ -2,7 +2,7 @@
 
 You can only do any of the following for any rewards defined within the plugin, reward files are not mandatory:
 
-### Rewards are defined usually under the Rewards Section (Some areas it is different, i.e. FirstVote, EverySiteReward, etc):
+### Rewards are defined usually under the Rewards Section (Some other text can replace the Rewards test in some places, i.e. FirstVote, EverySiteReward, etc):
 
     Rewards:
 
@@ -18,11 +18,9 @@ You can only do any of the following for any rewards defined within the plugin, 
       # See ExampleBasic or ExamapleAdvanced in VotingPlugin/Rewards for all possible configurations
       # Be sure to follow proper spacing
 
-### Or just list commands, like so (Recommend using above method):
-#### / is required for it to execute commands in this case only
 
-    Rewards:
-    - /say %player%
+
+## Directly listing reward files, avoid doing this unless you really need/want it, only a few cases where it's needed
 
 ### Or you can either list rewards files (Files located in plugins/VotingPlugin/Rewards), like so:
 
@@ -36,12 +34,13 @@ You can only do any of the following for any rewards defined within the plugin, 
 
 ## 
 
-### Placeholders (Use within reward file):
+### Placeholders (Use within rewards):
     
     %player% = Player name
     %date% = Date of execution
     %money% = Money player got (With random number support)
     %exp% = Exp player got (With random number support)
+    Also javascript support for text/messages (wiki page on teh side)
 
 ## Two different examples of doing the same reward
 
