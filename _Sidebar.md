@@ -9,6 +9,7 @@
 - [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 - [File Layout](https://github.com/BenCodez/VotingPlugin/wiki/File-Layout)  
+- [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
 
 **Bungee Setups:**
 - [Bungee Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecoord-Setups)  
