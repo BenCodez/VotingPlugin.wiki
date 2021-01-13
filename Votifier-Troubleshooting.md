@@ -5,7 +5,7 @@ Use a testing service such as https://mctools.org/votifier-tester (or the actual
 
 SERVICESITEHERE text is what you set the service site in the votesites.yml for that specific site, so the plugin knows which votesite to link to what. Doing this wrong will create problems.
 
-If you get this message, then your good to go.
+If you get this message, then your good to go. If you don't set the service site on a votesite the plugin will autogenerate the votesite for you.
 
 If you don't, here are some things to try:
 - Verify votifier is running on an open ip/port (port is not in use, common on shared hosts), may need to contact your host for this
