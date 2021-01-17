@@ -17,6 +17,7 @@
 - BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
 - VoteSites setup on each server  
 - Some clear cache settings may need to be set to true (Most will be enabled with UseBungeecord enabled)
+- No votifier installed
 
 
 
