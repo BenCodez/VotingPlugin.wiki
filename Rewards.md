@@ -42,7 +42,7 @@ You can only do any of the following for any rewards defined within the plugin, 
     %exp% = Exp player got (With random number support)
     Also javascript support for text/messages (wiki page on teh side)
 
-## Two different examples of doing the same reward
+## Two different examples of doing the same reward (Directly defined vs reward files)
 
 ### Directly defined:    
 
