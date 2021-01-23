@@ -2,14 +2,14 @@
 - This setup is similar to SOCKETS, but requires less work  
 - Only caveat is it requires players to be online to send the votes to the servers  
 - So if no players are online it will cache the votes to be processed later (Will store the time, so that won't be effected)  
-- Bungeecord also handles all totals/points addition rather than spigot servers  
+- Bungeecord also handles all totals/points addition rather than spigot servers, except for ingame commands  
 - Requirements for setup below:  
 
 
-### Bungee:
+### Bungee (VotingPlugin settings):
 - BungeeMethod: PLUGINMESSAGING  
 - SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)  
-- Votifier setup on here only (no forwarding)
+- Votifier setup on here only (no forwarding, nuvotifier forwarding method set to none)
 
 ### Spigot Servers:
 - BungeeMethod: PLUGINMESSAGING  
@@ -18,6 +18,8 @@
 - VoteSites setup on each server  
 - Some clear cache settings may need to be set to true (Most will be enabled with UseBungeecord enabled)
 - No votifier installed
+- Set AllowUnJoined to true (Bungee has option and control over this)
+
 
 
 
