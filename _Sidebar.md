@@ -1,15 +1,9 @@
 [Home](https://github.com/Ben12345rocks/VotingPlugin/wiki)  
 
-**Setup/Install:**
-- [Installing & Requirements](https://github.com/Ben12345rocks/VotingPlugin/wiki/Installing-&-Requirements)  
+**Setup/Configuration:**
 - [Setup](https://github.com/Ben12345rocks/VotingPlugin/wiki/Setting-Up)  
-
-**Knowledge base:**
-- [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
-- [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
-- [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
-- [File Layout](https://github.com/BenCodez/VotingPlugin/wiki/File-Layout)  
-- [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
+- [Adding VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites)  
+- [Items](https://github.com/BenCodez/VotingPlugin/wiki/Item-Configuration)
 
 **Bungee Setups:**
 - [Bungee Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecoord-Setups)  
@@ -17,9 +11,12 @@
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
 
-**Configurations:**
-- [Adding VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites)  
-- [Items](https://github.com/BenCodez/VotingPlugin/wiki/Item-Configuration)
+**Knowledge base:**
+- [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
+- [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
+- [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
+- [File Layout](https://github.com/BenCodez/VotingPlugin/wiki/File-Layout)  
+- [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
 
 **Rewards**
 - [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)  
