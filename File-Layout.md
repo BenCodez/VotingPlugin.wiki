@@ -25,5 +25,5 @@ ExampleBasic.yml - Contains examples of basic rewards, works anywhere under rewa
 ![](https://i.imgur.com/exWp0k0.png)
 
 bungeeconfig.yml - Contains all bungee related configs  
-secretkey.key - Encryption key for SOCKET bungee method  
+secretkey.key - Encryption key for SOCKET bungee method  (Must be copied to spigot servers if using the SOCKET method)
 votecache.yml - Contains a vote cache for PLUGINMESSAGNG bungee method  
