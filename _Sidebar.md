@@ -23,7 +23,7 @@
 - [VotingPlugin Specific Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/VotingPlugin-Specific-Rewards)
   - [Javascript](https://github.com/BenCodez/AdvancedCore/wiki/Javascript-API)
   - [AdvancedPriority Chances/Permissions](https://github.com/BenCodez/AdvancedCore/wiki/AdvancedPriority-Examples)
-  - More coming....
+  - [Delayed Command](https://github.com/BenCodez/VotingPlugin/wiki/Delayed-reward-command)
 
 **More setups:**
 - [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
