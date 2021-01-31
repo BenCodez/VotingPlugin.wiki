@@ -10,6 +10,7 @@
 - BungeeMethod: PLUGINMESSAGING  
 - SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)  
 - Votifier setup on here only (no forwarding, nuvotifier forwarding method set to none)
+- Set MySQL settings
 
 ### Spigot Servers:
 - BungeeMethod: PLUGINMESSAGING  
@@ -19,6 +20,7 @@
 - Some clear cache settings may need to be set to true (Most will be enabled with UseBungeecord enabled)
 - No votifier installed
 - Set AllowUnJoined to true (Bungee has option and control over this)
+- Set MySQL settings
 - Restart may be required for it to work
 
 
