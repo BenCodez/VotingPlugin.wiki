@@ -23,6 +23,7 @@
 - Set MySQL settings
 - Restart may be required for it to work
 
+Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/PLUGINMESSAGE-Example.zip?dl=0)
 
 
 
