@@ -19,6 +19,7 @@
 - Some clear cache settings may need to be set to true (Most will be enabled with UseBungeecord enabled)
 - No votifier installed
 - Set AllowUnJoined to true (Bungee has option and control over this)
+- Restart may be required for it to work
 
 
 
