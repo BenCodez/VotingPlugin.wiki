@@ -3,6 +3,7 @@
 - Only caveat is it requires players to be online to send the votes to the servers  
 - So if no players are online it will cache the votes to be processed later (Will store the time, so that won't be effected)  
 - Bungeecord also handles all totals/points addition rather than spigot servers, except for ingame commands  
+- All servers point to the same MySQL table
 - Requirements for setup below:  
 
 
