@@ -8,7 +8,7 @@
 **Bungee Setups:**
 - [Bungee Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecoord-Setups)  
   - [SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
-  - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
+  - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING) (Best method)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
 
 **Knowledge base:**
