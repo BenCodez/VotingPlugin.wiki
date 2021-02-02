@@ -21,6 +21,6 @@
 - Votifier going to one spigot server only
 
 ## Without running on bungee:
-### Forwarding to each server (independent storage)
+### Votifier forwarding to each server (independent storage)
 - Each server runs independently from each other, as a standalone server
 
