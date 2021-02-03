@@ -39,6 +39,8 @@ You can only do any of the following for any rewards defined within the plugin, 
     %player% = Player name
     %money% = Money player got (With random number support)
     %exp% = Exp player got (With random number support)
+    %date% = Date of execution
+    %currentdate% = Current date
     Also javascript support for text/messages (wiki page on the side)
 
 ## Two different examples of doing the same reward (Directly defined vs reward files)
