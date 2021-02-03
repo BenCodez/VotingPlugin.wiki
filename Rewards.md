@@ -37,7 +37,6 @@ You can only do any of the following for any rewards defined within the plugin, 
 ### Placeholders (Use within rewards):
     
     %player% = Player name
-    %date% = Date of execution
     %money% = Money player got (With random number support)
     %exp% = Exp player got (With random number support)
     Also javascript support for text/messages (wiki page on teh side)
