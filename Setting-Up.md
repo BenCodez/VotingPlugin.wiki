@@ -1,14 +1,14 @@
 1. [Verify votifier install](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
 2. If running bungee, use one of [these bungee setups](https://github.com/BenCodez/VotingPlugin/wiki/Bungeecoord-Setups), you'll still need to configure each server  
-3. [Create/Setup VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites) (Multiple methods):  
+3. [Create/Setup VoteSites](https://github.com/BenCodez/VotingPlugin/wiki/Adding-VoteSites) (Multiple methods):  
     * (Easiest) Vote on website, will cause a site to be auto-generated (enabled by default) with the correct service site  
        * votifier must be setup properly for this to work
     * Create ingame, /av gui (Middle click votesites and enter name, then enter values)
     * Add manually to VoteSites.yml, just  (See the examples in the file)
 
    Note: The service site must be correct, otherwise there will be no rewards given. Service site will be said in console on every vote  
-4. Setup [Rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards)  
-Anything in the example rewards files can be put under Rewards anywhere in the plugin where applicable, works the same everywhere  
+4. Setup [Rewards](https://github.com/BenCodez/AdvancedCore/wiki/Rewards)  
+Anything in the example rewards files can be put under Rewards anywhere in the plugin where applicable, works the same everywhere. Some Specific examples on the side bar  
 5. Setup Permissions (By default, players will get the permission VotingPlugin.Player (You may need to give it manually on some permissions plugins), which gives them the main player commands)  
-Note: Some permissions may have 2 permissions (Shown on wiki for commands/permissions on the side), use /av perms ingame, use /av permsplayer (player) for checking what a player can access  
+Note: Some permissions on commands may have 2 permissions (Shown on wiki for commands/permissions on the side), use /av perms ingame, use /av permsplayer (player) for checking what a player can access  
 6. You should be all good to go! Contact me (BenCodez) if you run into issues  
