@@ -2,27 +2,27 @@
 - This setup is similar to SOCKETS, but requires a lot less work  
 - Only caveat is it requires players to be online to send the votes to the servers  
 - So if no players are online it will cache the votes to be processed later (Will store the time, so that won't be effected, shouldn't even notice anything happened)  
-- Bungeecord also handles all totals/points addition rather than spigot servers, except for ingame commands  
+- Bungeecord also handles all totals/points addition rather than spigot servers, except for ingame commands (Option for this)  
 - All servers point to the same MySQL table
-- Requirements for setup below:  
+- Steps for Proxy/Spigot below:
 
 
-### Bungee (VotingPlugin settings):
+### Bungee/Proxy (VotingPlugin settings, bungeeconfig.yml):
 - BungeeMethod: PLUGINMESSAGING  
 - SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)  
 - Votifier setup on here only (no forwarding, nuvotifier forwarding method set to none)
 - Set MySQL settings
 
 ### Spigot Servers:
-- BungeeMethod: PLUGINMESSAGING  
-- UseBungeecord: true  
-- BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
-- VoteSites setup on each server  
+- BungeeSettings.yml: BungeeMethod: PLUGINMESSAGING  
+- BungeeSettings.yml: UseBungeecord: true  
+- BungeeSettings.yml: BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
+- VoteSites: VoteSites setup on each server (only servicesites need to match)  
 - Some clear cache settings may need to be set to true (Most will be enabled with UseBungeecord enabled)
-- No votifier installed
-- Set AllowUnJoined to true (Bungee has option and control over this)
-- Set MySQL settings
-- Restart may be required for it to work
+- No votifier installed (Votifier on bungee only)
+- Config.yml: Set AllowUnJoined to true (Bungee has option and control over this)
+- Config.yml: Set MySQL settings
+- Restart may be required for it to work after setting everything
 
 Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/PLUGINMESSAGE-Example.zip?dl=0)
 
