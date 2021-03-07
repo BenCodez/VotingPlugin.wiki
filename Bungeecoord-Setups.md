@@ -1,20 +1,21 @@
 ## Running on bungeecord:
 ### [BungeeMethod SOCKETS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
-- Hardest method (Would try another method first)
+- Hardest method (Would try another PLUGINMESSAGING first)
 - Global/per server reward
 - No votifier forwarding required
+- Last resort method generally
 
 ### [BungeeMethod PLUGINMESSAGING](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
 - This is best method apart from MYSQL currently
 - Bungee server has votifier
 - Global/per server reward
 - Pretty easy to setup
-- Almost drop and go, minor setup
+- Almost drop and go, minor setup (Click above for details)
 - No votifier forwarding required
 
 ### [BungeeMethod MYSQL](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-MYSQL)
-- Running on bungeecoord not required, but recommended to avoid reward delay
-- Uses MYSQL to transfer votes between servers (With votingplugin on bungee telling other servers to check for votes)
+- Running on bungeecoord not required, but recommended to avoid reward delays (2-3 minutes at most)
+- Uses MYSQL database to transfer votes between servers (With votingplugin on bungee telling other servers to check for votes, rather than waiting for background task)
 - Can also broadcast cross server
 - Only 1 reward per network only
 - Pretty easy to setup
@@ -23,4 +24,5 @@
 ## Without running on bungee:
 ### Votifier forwarding to each server (independent storage)
 - Each server runs independently from each other, as a standalone server
+- Uses votifier forwarding method
 
