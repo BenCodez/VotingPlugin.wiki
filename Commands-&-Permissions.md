@@ -141,6 +141,9 @@
     /av ResyncMilestones
       VotingPlugin.Commands.AdminVote.ResyncMilestones|VotingPlugin.Admin
       Resync Milestones
+    /av ResetMilestoneCount
+      VotingPlugin.Commands.AdminVote.ResetMilestoneCount|VotingPlugin.Admin
+      Resets milestone count to alltimetotal
     /av ResyncMilestonesAlreadyGiven
       VotingPlugin.Commands.AdminVote.ResyncMilestonesGiven|VotingPlugin.Admin
       Resync Milestones already given
@@ -149,7 +152,7 @@
       Clears all points of all players
     /av ResyncMilestones (player)
       VotingPlugin.Commands.AdminVote.SetResyncMilestones|VotingPlugin.Admin
-      Resync Milestones
+      Resync Milestones to alltimetotal for player
     /av User (player) AddPoints (number)
       VotingPlugin.Commands.AdminVote.AddPoints|VotingPlugin.Admin
       Add to players voting points
@@ -165,6 +168,9 @@
     /av Help/? (number)
       VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
       See this page
+    /av EditVoteShop
+      VotingPlugin.Commands.AdminVote.EditVoteShop
+      Edit VoteShop
     /av Perms
       VotingPlugin.Commands.AdminVote.Perms|VotingPlugin.Admin
       List permissions
@@ -390,7 +396,10 @@
     /av Report
       VotingPlugin.Report|VotingPlugin.Admin
       Create a zip file to send for debuging
-    /av UserRemove (uuid)
+    /av UserRemove (player)
+      VotingPlugin.UserRemove|VotingPlugin.Admin
+      Remove User
+    /av UserUUIDRemove (uuid)
       VotingPlugin.UserRemove|VotingPlugin.Admin
       Remove User
     /av ClearCache
@@ -432,13 +441,13 @@
     VotingPlugin.Player : Allows basic access player commands
     VotingPlugin.Mod : Allows mod commands
     VotingPlugin.Admin : Allows admincommands
-    VotingPlugin.Login.RemindVotes : Allows players to get remined on login if they can vote
     VotingPlugin.Admin.Debug : Permission to view debug info ingame
     VotingPlugin.Signs.Create : Allows access to create signs
     VotingPlugin.TopVoter.Ignore : Allows you to be exempt from top voter
     VotingPlugin.NoRemind : Ignore vote reminding
     VotingPlugin.Sign.Create : Permission to create sign
     VotingPlugin.Admin.GenerateServiceSite : Permission for generating votesite message
+    VotingPlugin.Login.RemindVotes : Permission to allow timed reminders
     VotingPlugin.Login.RemindVotes.Any : Remind if player can vote on any website, rather than all
 
 
