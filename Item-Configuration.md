@@ -72,3 +72,19 @@ The following item format works throughout the plugin anywhere an item is specif
               #SPEED:
                 #Duration: 20
                 #Amplifier: 1
+
+
+Conditional Items (Recently added):
+
+    Items:
+      Item1:
+        # Javacript for conditional
+        # Uses return value to get item info (can be anything, like numbers)
+        ConditionalJavascript: 'User.canVoteAll()'
+        Conditional:
+          false:
+            Material: 'REDSTONE_BLOCK'
+            Amount: 1
+          true:
+            Material: 'EMERALD_BLOCK'
+            Amount: 1
