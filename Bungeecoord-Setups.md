@@ -6,7 +6,7 @@
 - Last resort method generally
 
 ### [BungeeMethod PLUGINMESSAGING](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
-- This is best method apart from MYSQL currently
+- This is best method currently
 - Bungee server has votifier
 - Global/per server reward
 - Pretty easy to setup
