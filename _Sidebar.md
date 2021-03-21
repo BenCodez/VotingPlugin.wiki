@@ -17,7 +17,8 @@
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 - [File Layout](https://github.com/BenCodez/VotingPlugin/wiki/File-Layout)  
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
-- [Frequent Issues/Questions](https://github.com/BenCodez/VotingPlugin/wiki/Frequent-Issues-Questions)
+- [Frequent Issues/Questions](https://github.com/BenCodez/VotingPlugin/wiki/Frequent-Issues-Questions)  
+- [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
 
 **Rewards**
 - [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)  
@@ -31,7 +32,3 @@
 - [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 - [Web Support](https://github.com/Ben12345rocks/VotingPlugin/wiki/Web-Support)  
 - [JSON Messaging](https://github.com/Ben12345rocks/AdvancedCore/wiki/Json-Messaging)  
-
-**Other:**
-- [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
-- [Common Problems](https://github.com/Ben12345rocks/VotingPlugin/wiki/Common-Problems)  
