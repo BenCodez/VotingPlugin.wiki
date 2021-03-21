@@ -1,8 +1,14 @@
-1. /vote says "vote here: www.votelinkhere.com"  
+### 1. /vote says "vote here: www.votelinkhere.com"  
 This is venturechat overtaking the command
 
-2. How do I add rewards for crate keys?:
+### 2. How do I add rewards for crate keys?:
 
     Rewards:
       Commands:
       - 'command here %player%'
+
+### 3. How to test a vote?  
+/av vote (player) (site)
+
+### 4. YML Error  
+This means the file is formatted incorrectly, use a website such as https://yaml-online-parser.appspot.com/ to clearly see the error, contact BenCodez if you can't fix it
