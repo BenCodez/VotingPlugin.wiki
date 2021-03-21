@@ -12,3 +12,9 @@ This is venturechat overtaking the command
 
 ### 4. YML Error  
 This means the file is formatted incorrectly, use a website such as https://yaml-online-parser.appspot.com/ to clearly see the error, contact BenCodez if you can't fix it
+
+### 5. No voting site with the service site: 'SERVICE SITE HERE'
+This means either votifier isn't working or service site is incorrect
+
+### 6. No plugin.yml / failed to load
+Redownload the jar
