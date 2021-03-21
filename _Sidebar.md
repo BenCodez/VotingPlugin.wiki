@@ -20,7 +20,7 @@
 - [Frequent Issues/Questions](https://github.com/BenCodez/VotingPlugin/wiki/Frequent-Issues-Questions)  
 - [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
 
-**Rewards**
+**Rewards:**
 - [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)  
 - [VotingPlugin Specific Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/VotingPlugin-Specific-Rewards)
   - [Javascript](https://github.com/BenCodez/AdvancedCore/wiki/Javascript-API)
