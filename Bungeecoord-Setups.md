@@ -1,6 +1,6 @@
 ## Running on bungeecord:
 ### [BungeeMethod SOCKETS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
-- Hardest method (Would try another PLUGINMESSAGING first)
+- Hardest method (Would try PLUGINMESSAGING first)
 - Global/per server reward
 - No votifier forwarding required
 - Last resort method generally
