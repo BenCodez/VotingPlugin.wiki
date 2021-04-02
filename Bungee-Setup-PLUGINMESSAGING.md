@@ -26,5 +26,10 @@
 
 Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/PLUGINMESSAGE-Example.zip?dl=0)
 
+### Troubleshooting:
+- Check status & working condition with /votingpluginbungee status
+- Run bungee test vote with /votingplguinbungee vote (player) (site)
+- If still not working restart all servers and verify everything is set correctly
+
 
 
