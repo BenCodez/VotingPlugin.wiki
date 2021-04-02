@@ -26,3 +26,6 @@
 - Each server runs independently from each other, as a standalone server
 - Uses votifier forwarding method
 
+## Running on velocity:
+VotingPlugin can run on velocity with https://github.com/Phoenix616/Snap, future plans for a velocity version of VotingPlugin have yet to determined and will be based on demand.
+
