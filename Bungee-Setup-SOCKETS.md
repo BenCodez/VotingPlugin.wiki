@@ -1,5 +1,5 @@
 ## VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, try PLUGINMESSAING first):
-###  Important information:
+### Important information:
   - Ports available for sockets and ability for servers to communicate with each other
   - Same encryption file on all servers (VotingPlugin/secretkey.key) 
   - Socket servers setup (in configs), bungee and spigot servers with the other server information on each server (Similar to votifier forwarding)
@@ -7,7 +7,7 @@
   - Global broadcasts: enable in bungee and/or spigot servers configs
   - BungeeMethod: SOCKETS set on each server (is by default)
 
-###  On Bungee:
+### On Bungee:
   - NuVotifier
   - VotingPlugin:
     - MySQL same as other servers
@@ -15,10 +15,15 @@
     - Option to give reward on each server or all of them
     
   
-###  On each spigot server:
+### On each spigot server:
   - No votifier
   - VotingPlugin:
     - MySQL same as other servers
     - usebungeecord: true
     - Socket server setup (Add info to bungee and vise versa)
     - Setup votesites on each server (Needs to be the same names)
+
+### Troubleshooting:
+- Check status & working condition with /votingpluginbungee status
+- Run bungee test vote with /votingplguinbungee vote (player) (site)
+- If still not working restart all servers and verify everything is set correctly
