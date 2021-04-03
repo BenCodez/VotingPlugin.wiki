@@ -23,3 +23,7 @@ Redownload the jar. Most likely a corrupt download/jar file
 ### 7. Extreme Troubleshooting/debugging:
 Set DebugLevel to EXTRA in Config.yml  
 For bungee related issues enable BungeeDebug in BungeeSettings.yml & debug on bungee.  
+
+### 8. Hex support?
+Yes, format is as follows:  
+Hex format: &#FF0000#  
