@@ -168,9 +168,18 @@
     /av Help/? (number)
       VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
       See this page
-    /av EditVoteShop
-      VotingPlugin.Commands.AdminVote.EditVoteShop
+    /av Edit VoteShop
+      VotingPlugin.Commands.AdminVote.Edit.VoteShop
       Edit VoteShop
+    /av Edit MileStones
+      VotingPlugin.Commands.AdminVote.Edit.MileStones
+      Edit milestones rewards
+    /av Edit Cumulative
+      VotingPlugin.Commands.AdminVote.Edit.Cumulative
+      Edit cumulative rewards
+    /av Edit VoteParty
+      VotingPlugin.Commands.AdminVote.Edit.VoteParty
+      Edit voteparty
     /av Perms
       VotingPlugin.Commands.AdminVote.Perms|VotingPlugin.Admin
       List permissions
