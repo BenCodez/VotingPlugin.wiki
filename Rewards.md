@@ -8,7 +8,7 @@ You can do any of the following for any rewards defined within the plugin (even 
     Rewards:
       # rewards
     
-    AllSites: #Specific example in SpecialRewards.yml)
+    AllSites: #Specific example in SpecialRewards.yml
       # rewards
 
 ### Directly define rewards (Recommended, no reward files required):
