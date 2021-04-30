@@ -27,3 +27,6 @@ For bungee related issues enable BungeeDebug in BungeeSettings.yml & debug on bu
 ### 8. Hex support?
 Yes, format is as follows:  
 Hex format: &#FF0000#  
+
+### 9. No reload command?  
+There is, /av reload
