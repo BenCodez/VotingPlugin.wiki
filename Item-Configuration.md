@@ -43,6 +43,7 @@ The following item format works throughout the plugin anywhere an item is specif
               unbreaking: 1
               
             # Skull options
+            # Use material PLAYER_HEAD and %player% for player skulls
             #Skull: 'PLAYERNAME'
             #SkullTexture: 'SKULLTEXTURE'
              
