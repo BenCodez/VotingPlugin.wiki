@@ -6,9 +6,9 @@
     * Create ingame, /av gui (Middle click votesites and enter name, then enter values)
     * Add manually to VoteSites.yml, just  (See the examples in the file)
 
-   Note: The service site must be correct, otherwise there will be no rewards given. Service site will be said in console on every vote  
-4. Setup [Rewards](https://github.com/BenCodez/AdvancedCore/wiki/Rewards)  
-Anything in the example rewards files can be put under Rewards anywhere in the plugin where applicable, works the same everywhere. Some Specific examples on the side bar  
+   Note: The service site must be correct, otherwise there will be no rewards given. Service site will be said in console on every vote, /av servicesites will list all known service sites received from votifier   
+4. Setup [Rewards](https://github.com/BenCodez/AdvancedCore/wiki/Rewards)    
+Anything in the example rewards files can be put under Rewards anywhere in the plugin where applicable, works the same everywhere. Some Specific examples on the side bar. This can also now be fully done ingame with /av gui  
 5. Setup Permissions (By default, players will get the permission VotingPlugin.Player (You may need to give it manually on some permissions plugins), which gives them the main player commands)  
 Note: Some permissions on commands may have 2 permissions (Shown on wiki for commands/permissions on the side), use /av perms ingame, use /av permsplayer (player) for checking what a player can access  
 6. You should be all good to go! Contact me (BenCodez) if you run into issues  
