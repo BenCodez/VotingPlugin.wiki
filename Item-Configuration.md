@@ -59,7 +59,7 @@ The following item format works throughout the plugin anywhere an item is specif
             
             # Whether or not to break lore into more than 1 line
             # Disable for certain custom items if needed
-            #CheckLoreLenth: true
+            #CheckLoreLength: true
             #LoreLength: -1
             
             # Color of potion bottle
