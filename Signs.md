@@ -6,6 +6,8 @@ Line 3: All/Monthly/Weekly/Daily
 
 #### Note: Final outcome is configurable.
 
+[Youtube video for setup](https://www.youtube.com/watch?v=kKz31qEvD1k)
+
 #### Signs will update in a 3x3 unless you set a skull by clicking the sign then the skull
 
 ## Heads:  
