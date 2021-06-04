@@ -16,9 +16,12 @@
 - [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 - [File Layout](https://github.com/BenCodez/VotingPlugin/wiki/File-Layout)  
-- [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
-- [Frequent Issues/Questions](https://github.com/BenCodez/VotingPlugin/wiki/Frequent-Issues-Questions)  
 - [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
+
+**Troubleshooting**
+- [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
+- [Service sites](https://github.com/BenCodez/VotingPlugin/wiki/Service-sites)  
+- [Frequent Issues/Questions](https://github.com/BenCodez/VotingPlugin/wiki/Frequent-Issues-Questions)  
 
 **Rewards:**
 - [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)  
