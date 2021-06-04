@@ -1,6 +1,8 @@
 ### For everything that reward files can do can be seen [here](https://github.com/BenCodez/AdvancedCore/wiki/Reward-files).
 
-You can do any of the following for any rewards defined within the plugin (even for some GUI's), reward files don't need to be used, it's just part of the system to allow more complex rewards. You can even configure ingame with /av gui as shown in this video here: https://www.youtube.com/watch?v=EUX43nQtisU
+You can do any of the following for any rewards defined within the plugin (even for some GUI's), reward files don't need to be used, it's just part of the system to allow more complex rewards. 
+
+You can even configure ingame with /av gui as shown in this video here: https://www.youtube.com/watch?v=EUX43nQtisU
 
 ### Rewards are defined usually under the Rewards Section 
 (Some other text can replace the Rewards test in some places, i.e. FirstVote, EverySiteReward, AllSites, etc):
