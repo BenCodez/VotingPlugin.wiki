@@ -3,7 +3,7 @@ Use a testing service such as https://mctools.org/votifier-tester (or the actual
 `[19:01:21] [Votifier I/O/INFO]: [VotifierPlus] Debug: Received vote record -> Vote (from:SERVICESITEHERE username:BenCodez address:Address timeStamp:TestVote)`  
 `[19:01:21] [Server thread/INFO]: [VotingPlugin] Received a vote from service site 'SERVICESITEHERE' by player 'BenCodez'!`
 
-SERVICESITEHERE text is what you set the service site in the votesites.yml for that specific site, so the plugin knows which votesite to link to what. Doing this wrong will create problems.
+SERVICESITEHERE text is what you set the service site in the votesites.yml for that specific site, so the plugin knows which votesite to link to what. Make sure this is done correctly or rewards may not work as expected
 
 If you get this message, then your good to go. If you don't set the service site on a votesite the plugin will autogenerate the votesite for you.
 
