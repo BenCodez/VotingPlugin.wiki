@@ -168,6 +168,9 @@
     /av Help/? (number)
       VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
       See this page
+    /av Edit BungeeSettings
+      VotingPlugin.Commands.AdminVote.Edit.BungeeSettings
+      Edit BungeeSettings.yml
     /av Edit VoteShop
       VotingPlugin.Commands.AdminVote.Edit.VoteShop
       Edit VoteShop
@@ -264,7 +267,16 @@
     /av User (player) SetMilestoneCount (number)
       VotingPlugin.Commands.AdminVote.SetMilestoneCount|VotingPlugin.Admin
       Set milestonecount
+    /av Vote (player) All
+      VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
+      Trigger manual vote
     /av Vote (player) (Sitename)
+      VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
+      Trigger manual vote
+    /av Vote
+      VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
+      Manual vote syntax
+    /av User (Player) ForceVote All
       VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
       Trigger manual vote
     /av User (Player) ForceVote (Sitename)
@@ -360,6 +372,9 @@
     /av User (player) ForceFirstVote
       VotingPlugin.Commands.AdminVote.ForceFirstVote|VotingPlugin.Admin
       Force a firstvote reward
+    /av User (player) ForceFirstVoteToday
+      VotingPlugin.Commands.AdminVote.ForceFirstVoteToday|VotingPlugin.Admin
+      Force a firstvotetoday reward
     /av Placeholders (player)
       VotingPlugin.Commands.AdminVote.Placeholders.Players|VotingPlugin.Admin
       See possible placeholderapi placeholders with player values
@@ -460,8 +475,10 @@
     VotingPlugin.Login.RemindVotes.Any : Remind if player can vote on any website, rather than all
 
 
-## Bungee:
+## BungeeCord/Velocity:
 
     /votingpluginbungee vote (player) (site)
     /votingpluginbungee status
     /votingpluginbungee help
+    /votingpluginbungee reload
+    /votingpluginbungee reloadmysql
