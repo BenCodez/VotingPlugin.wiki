@@ -6,7 +6,7 @@
 - [Items](https://github.com/BenCodez/VotingPlugin/wiki/Item-Configuration)
 
 **BungeeCord/Velocity Setups:**
-- [BungeeCord/Velocity Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecord-Setups)  
+- [Proxy Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecord-Setups)  
   - [SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING) (Best method)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
