@@ -5,7 +5,7 @@
 - [Adding VoteSites](https://github.com/Ben12345rocks/VotingPlugin/wiki/Adding-VoteSites)  
 - [Items](https://github.com/BenCodez/VotingPlugin/wiki/Item-Configuration)
 
-**Bungee Setups:**
+**BungeeCord/Velocity Setups:**
 - [BungeeCord/Velocity Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecord-Setups)  
   - [SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING) (Best method)  
