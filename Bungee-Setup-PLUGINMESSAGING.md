@@ -29,7 +29,7 @@ Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/P
 ### Troubleshooting:
 - Check status & working condition with /votingpluginbungee status
 - Run bungee test vote with /votingplguinbungee vote (player) (site)
-- NuVotifier forwarding method set to none
+- NuVotifier forwarding method set to none (And no votifier plugins on spigot servers)
 - If still not working restart all servers and verify everything is set correctly
 
 
