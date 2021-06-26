@@ -11,3 +11,4 @@ If you don't get the above message check [here](https://github.com/BenCodez/Voti
 Example list of service sites for websites:
 - planetminecraft.com = PlanetMinecraft.com
 - minecraft-mp.com = Minecraft-MP.com
+- mc-lists.org = MC-Lists
