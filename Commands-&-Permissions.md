@@ -3,7 +3,7 @@
 | splits permissions up, meaning it can be either one before/after the |
 
     Command
-      Permissions (seperated by |
+      Permissions (seperated by |)
       Help messasge
       
     /vote SetPrimaryAccount (player)
@@ -234,6 +234,15 @@
     /av ConvertFromData (userstorage)
       VotingPlugin.Commands.AdminVote.ConvertFromData
       Convert from selected user storage to current user storage
+    /av User (player) SetVoteStreak DAY (number)
+      VotingPlugin.Commands.AdminVote.SetVoteStreak.Day|VotingPlugin.Admin
+      Set votestreak for player
+    /av User (player) SetVoteStreak WEEK (number)
+      VotingPlugin.Commands.AdminVote.SetVoteStreak.Week|VotingPlugin.Admin
+      Set votestreak for player
+    /av User (player) SetVoteStreak MONTH (number)
+      VotingPlugin.Commands.AdminVote.SetVoteStreak.Month|VotingPlugin.Admin
+      Set votestreak for player
     /av User (player) SetTotal AllTime (number)
       VotingPlugin.Commands.AdminVote.SetTotal.AllTime|VotingPlugin.Admin
       Set AllTime totals for player
@@ -273,6 +282,9 @@
     /av Vote (player) (Sitename)
       VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
       Trigger manual vote
+    /av Vote (player)
+      VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
+      Trigger manual vote via GUI
     /av Vote
       VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
       Manual vote syntax
@@ -288,9 +300,6 @@
     /av Config TempDebug
       VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
       Enable debug, effective until reload/restart
-    /av Config Update
-      VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
-      Updates config with missing values
     /av Config TempExtraDebug
       VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
       Enable extra debug, effective until reload/restart
@@ -338,7 +347,7 @@
       Force a voteparty reward, resets vote count
     /av VotePartyExtraRequired (Number)
       VotingPlugin.Commands.AdminVote.VoteParty.SetExtraRequired|VotingPlugin.Admin
-      Force a voteparty reward, resets vote count
+      Set VotePartyExtraRequired value
     /av User (player) ForceVoteShop (VoteShop)
       VotingPlugin.Commands.AdminVote.ForceVoteShop|VotingPlugin.Admin
       Force a voteshop reward
@@ -432,9 +441,6 @@
     /av Purge
       VotingPlugin.Purge|VotingPlugin.Admin
       Purge Data
-    /av Download
-      VotingPlugin.Download|VotingPlugin.Admin
-      Download from spigot
     /av DownloadJenkins
       VotingPlugin.Download|VotingPlugin.Admin
       Download from jenkins. Please use at your own risk
