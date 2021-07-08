@@ -32,5 +32,6 @@ Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/P
 - Config.yml: Set MySQL settings
 - Restart may be required for it to work after setting everything
 
-
+## Running on velocity:
+As of this writing using the latest release (6.4 or above) and a mysql driver installed, one available [here](http://bencodez.com/job/MySQLDriver/) will allow VotingPlugin to run on velocity with no compatibility layer. Works the exact same as bungeecord.
 
