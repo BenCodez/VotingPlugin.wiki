@@ -1,3 +1,11 @@
+Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/PLUGINMESSAGE-Example.zip?dl=0)
+
+## Troubleshooting:
+- Check status & working condition with /votingpluginbungee status (Requires players to be online to test)
+- Run bungee test vote with /votingplguinbungee vote (player) (site)
+- NuVotifier forwarding method set to none (And no votifier plugins on spigot servers)
+- If still not working restart all servers and verify everything is set correctly
+
 ## Bungee Setup PLUGINMESSAGING
 - This setup is similar to SOCKETS, but requires a lot less work  
 - Only caveat is it requires players to be online to send the votes to the servers  
@@ -11,26 +19,18 @@
 - BungeeMethod: PLUGINMESSAGING  
 - SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)  
 - Votifier setup on here only (no forwarding, nuvotifier forwarding method set to none)
-- Set MySQL settings
+- Set MySQL settings, must match same table as the other servers (MySQL is required)
 
 ### Spigot Servers:
+- No votifier installed (Votifier on bungee only) - votes will be ignored anyway (to prevent double votes)
 - BungeeSettings.yml: BungeeMethod: PLUGINMESSAGING  
 - BungeeSettings.yml: UseBungeecord: true  
 - BungeeSettings.yml: BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
 - VoteSites: VoteSites setup on each server (only servicesites need to match)  
 - Some clear cache settings may need to be set to true (Most will be enabled with UseBungeecord enabled)
-- No votifier installed (Votifier on bungee only)
 - Config.yml: Set AllowUnJoined to true (Bungee has option and control over this)
 - Config.yml: Set MySQL settings
 - Restart may be required for it to work after setting everything
-
-Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/PLUGINMESSAGE-Example.zip?dl=0)
-
-### Troubleshooting:
-- Check status & working condition with /votingpluginbungee status
-- Run bungee test vote with /votingplguinbungee vote (player) (site)
-- NuVotifier forwarding method set to none (And no votifier plugins on spigot servers)
-- If still not working restart all servers and verify everything is set correctly
 
 
 
