@@ -17,6 +17,7 @@
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 - [File Layout](https://github.com/BenCodez/VotingPlugin/wiki/File-Layout)  
 - [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
+- [Converting data storage](https://github.com/BenCodez/VotingPlugin/wiki/Transferring-data-storage-within-plugin)  
 
 **Troubleshooting**
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
