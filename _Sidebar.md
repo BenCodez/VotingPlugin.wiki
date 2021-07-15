@@ -18,6 +18,7 @@
 - [File Layout](https://github.com/BenCodez/VotingPlugin/wiki/File-Layout)  
 - [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
 - [Converting data storage](https://github.com/BenCodez/VotingPlugin/wiki/Transferring-data-storage-within-plugin)  
+- [Vote Reminding](https://github.com/BenCodez/VotingPlugin/wiki/Vote-Reminding)  
 
 **Troubleshooting**
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
