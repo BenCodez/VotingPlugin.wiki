@@ -3,7 +3,7 @@
 | splits permissions up, meaning it can be either one before/after the |
 
     Command
-      Permissions (seperated by |)
+      Permissions (seperated by |
       Help messasge
       
     /vote SetPrimaryAccount (player)
@@ -231,9 +231,6 @@
     /av ClearOfflineRewards
       VotingPlugin.Commands.AdminVote.ClearOfflineRewards|VotingPlugin.Admin
       Reset offline votes/rewards
-    /av ConvertFromData (userstorage)
-      VotingPlugin.Commands.AdminVote.ConvertFromData
-      Convert from selected user storage to current user storage
     /av User (player) SetVoteStreak DAY (number)
       VotingPlugin.Commands.AdminVote.SetVoteStreak.Day|VotingPlugin.Admin
       Set votestreak for player
@@ -468,6 +465,12 @@
     /av Choices SetPreference (ChoiceReward) (String) (Player)
       VotingPlugin.ChoicesSetPreferenceOther|VotingPlugin.Admin
       Let user pick his choice preferences
+    /av ConvertToData (UserStorage)
+      VotingPlugin.Commands.AdminVote.ConvertToData|VotingPlugin.Admin
+      Convert user storage from current storage type the one specificed
+    /av ConvertFromData (UserStorage)
+      VotingPlugin.Commands.AdminVote.ConvertFromData|VotingPlugin.Admin
+      Convert user storage from current storage type from the one specificed
     VotingPlugin.Player : Allows basic access player commands
     VotingPlugin.Mod : Allows mod commands
     VotingPlugin.Admin : Allows admincommands
@@ -478,7 +481,7 @@
     VotingPlugin.Sign.Create : Permission to create sign
     VotingPlugin.Admin.GenerateServiceSite : Permission for generating votesite message
     VotingPlugin.Login.RemindVotes : Permission to allow timed reminders
-    VotingPlugin.Login.RemindVotes.Any : Remind if player can vote on any website, rather than all
+    VotingPlugin.Login.RemindVotes.All : Remind if player can vote on all votesites, rather than any
 
 
 ## BungeeCord/Velocity:
