@@ -1,5 +1,3 @@
-# Note: This writing applies to latest dev build only
-
 Vote reminding applies to players with permission "VotingPlugin.Player" (Given by default) or "VotingPlugin.Login.RemindVotes"  
 
 The vote reminding won't apply if player has permission "VotingPlugin.NoRemind"  
