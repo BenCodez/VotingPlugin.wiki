@@ -2,7 +2,7 @@ Vote reminding applies to players with permission "VotingPlugin.Player" (Given b
 
 The vote reminding won't apply if player has permission "VotingPlugin.NoRemind"  
 
-By default players will be reminded if they can vote on any website (This changed from requiring allsites)  
+By default players will be reminded if they can vote on any website (This changed from requiring allsites in 6.5+)  
 
 If player has the permissison "VotingPlugin.Login.RemindVotes.All" then the reminding only runs if they can vote on all vote sites  
 
