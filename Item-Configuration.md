@@ -74,6 +74,11 @@ The following item format works throughout the plugin anywhere an item is specif
                 #Duration: 20
                 #Amplifier: 1
 
+            #Methods to set slots, applies to GUI's only
+            #Slot: 0
+            #FillSlots:
+            #- 0
+
 
 Conditional Items (Recently added):
 
