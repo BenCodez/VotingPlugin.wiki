@@ -27,6 +27,7 @@
 
 **Rewards:**
 - [Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Rewards)  
+- [Where to set rewards](https://github.com/BenCodez/VotingPlugin/wiki/Where-to-set-rewards)  
 - [All Possible Rewards](https://github.com/BenCodez/VotingPlugin/wiki/All-Reward-Possibilities)  
 - [VotingPlugin Specific Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/VotingPlugin-Specific-Rewards)
   - [Javascript](https://github.com/BenCodez/AdvancedCore/wiki/Javascript-API)
