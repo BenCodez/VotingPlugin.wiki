@@ -41,6 +41,9 @@ The following item format works throughout the plugin anywhere an item is specif
             # use vanilla names
             Enchants:
               unbreaking: 1
+
+            # Set glowing effect on item (enchanted item effect)
+            Glow: false
               
             # Skull options
             # Use material PLAYER_HEAD and %player% for player skulls
