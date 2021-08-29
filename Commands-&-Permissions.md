@@ -63,12 +63,6 @@
     /vote Top All (number)
       VotingPlugin.Commands.Vote.Top.All|VotingPlugin.Player
       Open page of Top Voters
-    /vote Top Daily
-      VotingPlugin.Commands.Vote.Top.Daily|VotingPlugin.Player
-      Open page of Top Voters
-    /vote Top Daily (number)
-      VotingPlugin.Commands.Vote.Top.Daily|VotingPlugin.Player
-      Open page of Top Voters
     /vote Top Monthly
       VotingPlugin.Commands.Vote.Top.Monthly|VotingPlugin.Player
       Open page of Top Voters
@@ -80,6 +74,12 @@
       Open page of Top Voters
     /vote Top Weekly (number)
       VotingPlugin.Commands.Vote.Top.Weekly|VotingPlugin.Player
+      Open page of Top Voters
+    /vote Top Daily
+      VotingPlugin.Commands.Vote.Top.Daily|VotingPlugin.Player
+      Open page of Top Voters
+    /vote Top Daily (number)
+      VotingPlugin.Commands.Vote.Top.Daily|VotingPlugin.Player
       Open page of Top Voters
     /vote Top (number)
       VotingPlugin.Commands.Vote.Top|VotingPlugin.Player
@@ -228,8 +228,8 @@
     /av ClearTotal
       VotingPlugin.Commands.AdminVote.ClearTotal.All|VotingPlugin.Admin
       Reset totals for all players
-    /av ClearOfflineRewards
-      VotingPlugin.Commands.AdminVote.ClearOfflineRewards|VotingPlugin.Admin
+    /av ClearOfflineVoteRewards
+      VotingPlugin.Commands.AdminVote.ClearOfflineVoteRewards|VotingPlugin.Admin
       Reset offline votes/rewards
     /av User (player) SetVoteStreak DAY (number)
       VotingPlugin.Commands.AdminVote.SetVoteStreak.Day|VotingPlugin.Admin
@@ -246,12 +246,6 @@
     /av User (player) AddTotal AllTime (number)
       VotingPlugin.Commands.AdminVote.AddTotal.AllTime|VotingPlugin.Admin
       Add AllTime totals for player
-    /av User (player) SetTotal Daily (number)
-      VotingPlugin.Commands.AdminVote.SetTotal.Daily|VotingPlugin.Admin
-      Set Daily totals for player
-    /av User (player) AddTotal Daily (number)
-      VotingPlugin.Commands.AdminVote.AddTotal.Daily|VotingPlugin.Admin
-      Add Daily totals for player
     /av User (player) SetTotal Monthly (number)
       VotingPlugin.Commands.AdminVote.SetTotal.Monthly|VotingPlugin.Admin
       Set Monthly totals for player
@@ -264,6 +258,12 @@
     /av User (player) AddTotal Weekly (number)
       VotingPlugin.Commands.AdminVote.AddTotal.Weekly|VotingPlugin.Admin
       Add Weekly totals for player
+    /av User (player) SetTotal Daily (number)
+      VotingPlugin.Commands.AdminVote.SetTotal.Daily|VotingPlugin.Admin
+      Set Daily totals for player
+    /av User (player) AddTotal Daily (number)
+      VotingPlugin.Commands.AdminVote.AddTotal.Daily|VotingPlugin.Admin
+      Add Daily totals for player
     /av User (player) ClearTotal
       VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
       Clear Totals for player
@@ -273,6 +273,9 @@
     /av User (player) SetMilestoneCount (number)
       VotingPlugin.Commands.AdminVote.SetMilestoneCount|VotingPlugin.Admin
       Set milestonecount
+    /av User (player) ClearGottenMilestones
+      VotingPlugin.Commands.AdminVote.ClearGottenMilestones|VotingPlugin.Admin
+      Clears received milestones
     /av Vote (player) All
       VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
       Trigger manual vote
@@ -389,7 +392,7 @@
       Base command
     /av RunCMD All (List)
       VotingPlugin.RunCMD.All|VotingPlugin.Admin
-      Run command for every user, use (player) for player
+      Run command for every user, use %player% for player
     /av GiveAll (reward)
       VotingPlugin.GiveAll|VotingPlugin.Admin
       Give all users a reward
@@ -423,6 +426,15 @@
     /av User (Player)
       VotingPlugin.UserEdit|VotingPlugin.Admin
       Open UserGUI
+    /av User (Player) RemoveTempPermissions
+      VotingPlugin.RemoveTempPermission|VotingPlugin.Admin
+      Remove temp permissions
+    /av User (Player) AddTempPermissions (Text) (Number)
+      VotingPlugin.AddTempPermission|VotingPlugin.Admin
+      Add temp permission for number of seconds
+    /av User (Player) AddTempPermissions (Text)
+      VotingPlugin.AddTempPermission|VotingPlugin.Admin
+      Add temp permission
     /av Report
       VotingPlugin.Report|VotingPlugin.Admin
       Create a zip file to send for debuging
