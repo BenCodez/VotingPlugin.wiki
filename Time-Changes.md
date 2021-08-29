@@ -6,5 +6,10 @@ You can view current plugin time with `/av CurrentPluginTime`.
 
 To force time changes use `/av forcetimechanged (TimeType)`. Must also be done from console.
 
+TimeTypes:
+- DAY
+- WEEK
+- MONTH
+
 If you want the plugin to bypass time changes on startup you can set `IgnoreTime: true` in ServerData.yml. You might need to add this. You could also edit the day/week/month in ServerData.yml as well.
 
