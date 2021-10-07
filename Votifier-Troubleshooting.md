@@ -11,7 +11,7 @@ If you don't, here are some things to try:
 - Verify votifier is running on an open ip/port (port is not in use, common on shared hosts), may need to contact your host for this
 - No firewall or something blocking connections outside of the network  
 - Some cases deleting the RSA folder and generating new keys fixes the issues
-- Using the correct ip for votifier, this heavily depends on your setup (Most cases it's the server ip)
+- Use the correct ip for votifier, this heavily depends on your setup (Most cases it's the server ip)
 
 The above methods are from experience and are the most common solutions. There could be other solutions as well, really varies on your specific setup. 
 
