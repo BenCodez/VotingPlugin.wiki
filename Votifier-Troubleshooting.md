@@ -15,4 +15,4 @@ If you don't, here are some things to try:
 
 The above methods are from experience and are the most common solutions. There could be other solutions as well, really varies on your specific setup. 
 
-Please note, unless you get the specific message above VotingPlugin will not function, don't blame this on VotingPlugin
+Please note, unless you get the specific message above in console VotingPlugin will not function, don't blame this on VotingPlugin
