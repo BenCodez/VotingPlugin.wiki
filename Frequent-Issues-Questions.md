@@ -30,3 +30,7 @@ Hex format: &#FF0000#
 
 ### 9. No reload command?  
 There is, /av reload
+
+### 10. Out of memory/resource limit reached
+If your not out of memory you probably hit the resource limit. You can try this following solution for pterodactyl:
+Upgrade the "container_pid_limit":  to 1024 into /etc/pterodactyl/config.yml default is 512
