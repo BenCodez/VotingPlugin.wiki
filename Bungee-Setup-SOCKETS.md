@@ -42,6 +42,19 @@
     - usebungeecord: true
     - Socket server setup (Add info to bungee and vise versa)
     - Setup votesites on each server (Needs to be the same names)
+  - BungeeSettings.yml settings:
+
+        # Bungee communication, add bungee host/port here
+        # For socket method
+        BungeeServer:
+          Host: '127.0.0.1'
+          Port: 1297
+          
+        # Bungee communication, add this to bungee server
+        # For socket method
+        SpigotServer:
+          Host: '127.0.0.1'
+          Port: 1298
 
 ### Troubleshooting:
 - Check status & working condition with /votingpluginbungee status
