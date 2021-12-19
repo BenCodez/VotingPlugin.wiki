@@ -13,6 +13,26 @@
     - MySQL same as other servers
     - Socket servers setup (Bungee server and relevant spigot servers)
     - Option to give reward on each server or all of them
+  - bungeeconfig.yml settings:
+
+        # Server to send vote to if player is offline
+        FallBackServer: factions
+
+        # Bungee communication, Add this to each spigot server
+        # For socket method
+        BungeeServer:
+          Host: '127.0.0.1'
+          Port: 1297
+          
+        # Bungee communication, add each spigot server here
+        # For socket method
+        SpigotServers:
+          lobby:
+            Host: '127.0.0.1'
+            Port: 1298
+          factions:
+            Host: '127.0.0.1'
+            Port: 1999
     
   
 ### On each spigot server:
