@@ -9,6 +9,7 @@ The following item format works throughout the plugin anywhere an item is specif
             # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
             Material: 'DIAMOND'
             # Item data value (Eg 1:4, data is 4)
+            # No longer used in newer minecraft versions
             Data: 0
             # Will only give Amount if min and max amounts are 0
             Amount: 1
