@@ -13,7 +13,6 @@
 
 **Knowledge base:**
 - [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
-- [VoteReminding](https://github.com/Ben12345rocks/VotingPlugin/wiki/VoteReminding)  
 - [Special Rewards](https://github.com/Ben12345rocks/VotingPlugin/wiki/Special-Rewards)  
 - [File Layout](https://github.com/BenCodez/VotingPlugin/wiki/File-Layout)  
 - [API](https://github.com/Ben12345rocks/VotingPlugin/wiki/API)  
