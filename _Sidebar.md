@@ -19,6 +19,7 @@
 - [Converting data storage](https://github.com/BenCodez/VotingPlugin/wiki/Transferring-data-storage-within-plugin)  
 - [Vote Reminding](https://github.com/BenCodez/VotingPlugin/wiki/Vote-Reminding)  
 - [Time Changes](https://github.com/BenCodez/VotingPlugin/wiki/Time-Changes)  
+- [Minecraft Server Lists](https://github.com/BenCodez/VotingPlugin/wiki/Minecraft-Server-Lists)  
 
 **Troubleshooting**
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
