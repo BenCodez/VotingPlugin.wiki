@@ -1,0 +1,15 @@
+This list is a work in progress, but end goal is to contain all websites with their service sites
+
+Want me to add one? Please message me (BenCodez) and I will add it, you also need to specify the service site if you do this.
+
+Domain - Service site
+
+* minecraft-server-list.com - MCSL
+* minecraftservers.org - MinecraftServers.org
+* best-minecraft-servers.co - best-minecraft-servers.co
+* Minecraft-MP.com - Minecraft-MP.com
+* Minecraft-Server.net - Minecraft-Server.net
+* PlanetMinecraft.com - PlanetMinecraft.com
+* topminecraftservers.org - TopMinecraftServers
+* minecraft.buzz - Minecraft.Buzz
+* servers-minecraft.net - Servers-Minecraft
