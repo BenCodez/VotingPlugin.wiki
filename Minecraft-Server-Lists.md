@@ -13,3 +13,4 @@ Domain - Service site
 * topminecraftservers.org - TopMinecraftServers
 * minecraft.buzz - Minecraft.Buzz
 * servers-minecraft.net - Servers-Minecraft
+* mc-lists.org - MC-Lists
