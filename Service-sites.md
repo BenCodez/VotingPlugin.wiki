@@ -8,7 +8,4 @@ Best way to find a service site is to look in console on a vote for a message li
 
 If you don't get the above message check [here](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)
 
-Example list of service sites for websites:
-- planetminecraft.com = PlanetMinecraft.com
-- minecraft-mp.com = Minecraft-MP.com
-- mc-lists.org = MC-Lists
+Servers lists with known service site can be found [here](https://github.com/BenCodez/VotingPlugin/wiki/Minecraft-Server-Lists)
