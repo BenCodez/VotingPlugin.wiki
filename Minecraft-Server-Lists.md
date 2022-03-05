@@ -14,4 +14,4 @@ Domain - Service site
 * minecraft.buzz - Minecraft.Buzz
 * servers-minecraft.net - Servers-Minecraft
 * mc-lists.org - MC-Lists
-* crafty.gg - craft.gg
+* crafty.gg - crafty.gg
