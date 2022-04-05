@@ -6,8 +6,8 @@ All available data storage options:
 The plugin has the capabilities to transfer player data between data storage options.
 
 Commands:  
-/av convertfromdata (data storage) - Convert to current data storage from one specified  
-/av converttodata (data storage) - Convert from current data storage to one specified  
+/av convertfromdata (data storage) - Convert to current data storage from one specified - imports data  
+/av converttodata (data storage) - Convert from current data storage to one specified - exports data  
 
 Simply run the command, use console to run commands.
 
