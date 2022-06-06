@@ -10,10 +10,10 @@ JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
 
 #### User object:
 - I use a user object to handle most things with a user
-- Creating object:  
-  - `UserManager.getInstance().getVotingPlugin(playerName);`
-  - `UserManager.getInstance().getVotingPlugin(player);`
-  - `UserManager.getInstance().getVotingPlugin(new UUID(uuid));`
+- Creating object (plugin is main class):  
+  - `plugin.getVotingPluginUserManager().getVotingPlugin(playerName);`
+  - `plugin.getVotingPluginUserManager().getVotingPlugin(player);`
+  - `plugin.getVotingPluginUserManager().getVotingPlugin(new UUID(uuid));`
 - Using Examples:  
   - Get user points: `user.getPoints();`  
   - Set user points: `user.setPoints(int);`  
