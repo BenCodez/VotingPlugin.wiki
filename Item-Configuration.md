@@ -50,6 +50,7 @@ The following item format works throughout the plugin anywhere an item is specif
             # Use material PLAYER_HEAD and %player% for player skulls
             #Skull: 'PLAYERNAME'
             #SkullTexture: 'SKULLTEXTURE'
+            #SkullURL: 'URL'
              
             # Hide enchants     
             #ItemFlags:
