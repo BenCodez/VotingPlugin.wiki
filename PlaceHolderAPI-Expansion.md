@@ -8,6 +8,7 @@
     VotingPlugin_lastmonthtotal - Last month total
     VotingPlugin_DisableBroadcast - Returns true/false if user has broadcast disabled
     VotingPlugin_MilestoneCount - User milestonecount
+    VotingPlugin_VoteShopLimit_Diamond - User voteshop limit for diamond
     VotingPlugin_Total_AllTime - User total for AllTime
     VotingPlugin_Total_Monthly - User total for Monthly
     VotingPlugin_Total_Weekly - User total for Weekly
@@ -26,15 +27,9 @@
     VotingPlugin_CanVote - Return true/false if player can vote on all sites
     VotingPlugin_CanVoteSites - Return number of votesites available
     VotingPlugin_Next_AnySite - How long until user can vote on anysite
-    VotingPlugin_Next_testskull - How long until user can vote on testskull
-    VotingPlugin_Last_testskull - How long ago user voted on testskull
-    VotingPlugin_CanVote_testskull - Whether or not player can vote on testskull
-    VotingPlugin_Next_PMC - How long until user can vote on PMC
-    VotingPlugin_Last_PMC - How long ago user voted on PMC
-    VotingPlugin_CanVote_PMC - Whether or not player can vote on PMC
-    VotingPlugin_Next_newtest - How long until user can vote on newtest
-    VotingPlugin_Last_newtest - How long ago user voted on newtest
-    VotingPlugin_CanVote_newtest - Whether or not player can vote on newtest
+    VotingPlugin_Next_VOTESITE - How long until user can vote on VOTESITE
+    VotingPlugin_Last_VOTESITE - How long ago user voted on VOTESITE
+    VotingPlugin_CanVote_VOTESITE - Whether or not player can vote on VOTESITE
     VotingPlugin_Top_All_Position - Get user top voter position
     VotingPlugin_Top_Month_Position - Get user top voter position
     VotingPlugin_Top_Week_Position - Get user top voter position
