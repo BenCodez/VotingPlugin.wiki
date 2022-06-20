@@ -27,5 +27,5 @@
 - Uses votifier forwarding method
 
 ## Running on velocity:
-As of this writing using the latest release (6.4 or above) and a mysql driver installed, one available [here](http://bencodez.com/job/MySQLDriver/) will allow VotingPlugin to run on velocity with no compatibility layer. Works the exact same as bungeecord.
+As of this writing using the latest release (6.4 or above) and a mysql driver installed, one available [here](http://bencodez.com/job/MySQLDriver/) (install in plugin folder) will allow VotingPlugin to run on velocity with no compatibility layer. Works the exact same as bungeecord.
 
