@@ -1,6 +1,6 @@
 Want to hook into my plugin? Here's a basic overview on the API. This is useful if you want to make a addon or an extend the features of my plugin. More API to come! Feel free to request API if needed.
 
-JavaDoc available [here](http://ben12345rocks.github.io/VotingPlugin/)
+JavaDoc available [here](http://bencodez.github.io/VotingPlugin/)
 
 ### VotingPluginHooks - Class to make getting into the api a bit easier
 - VotingPluginHooks.getInstance()
