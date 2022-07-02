@@ -41,7 +41,7 @@ JavaDoc available [here](http://bencodez.github.io/VotingPlugin/)
                             // no need to add it here
 			}
 		});
-- See my [CommandLoader](https://github.com/BenCodez/VotingPlugin/blob/master/VotingPlugin/src/com/Ben12345rocks/VotingPlugin/Commands/CommandLoader.java) class for more examples
+- See my [CommandLoader](https://github.com/BenCodez/VotingPlugin/blob/master/VotingPlugin/src/com/BenCodez/VotingPlugin/Commands/CommandLoader.java) class for more examples
 
 #### PlayerVoteEvent:
 - When a player votes, it will trigger a PlayerVoteEvent
