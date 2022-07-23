@@ -21,6 +21,10 @@
 - Pretty easy to setup
 - Votifier going to one spigot server only
 
+### [Redis](https://github.com/BenCodez/VotingPlugin/wiki/Redis-Setup)
+- Use PLUGINMESSAGING with redis servers
+- Experimental
+
 ## Without running on bungee:
 ### Votifier forwarding to each server (independent storage)
 - Each server runs independently from each other, as a standalone server
@@ -28,7 +32,4 @@
 
 ## Running on velocity:
 As of this writing using the latest release (6.4 or above) and a mysql driver installed, one available [here](http://bencodez.com/job/MySQLDriver/) (install in plugin folder) will allow VotingPlugin to run on velocity with no compatibility layer. Works the exact same as bungeecord.
-
-## Redis Support
-There is experimental redis support, please contact me if you would like to test it.
 
