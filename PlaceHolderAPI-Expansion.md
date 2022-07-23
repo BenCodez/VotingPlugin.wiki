@@ -1,5 +1,47 @@
 #### There is a placeholderapi expansion available to be downloaded on the expansion cloud of the plugin [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). List of placeholders below. These can be used in other plugins that have placeholderapi support.
 
+#### Placeholder return codes:  
+"No player" - Using a player placeholder without a player to reference  
+".." - Using a placeholder on the main thread that isn't cached and AlwaysWaitForCache set to false  
+"...." - Using a placeholder that isn't just cached yet and with AlwaysProcessPlaceholders set to false  
+
+#### Default cache options:
+Note: These are most performance efficient settings (without using cache), however placeholders can sometimes return values like the ones above instead of the intended value. If you get the other values as shown above set AlwaysWaitForCache and AlwaysProcessPlaceholders to true, that will always return a value. Just note it can crash the server if using with scoreboards.
+
+        # ---------------------------------------
+        # Placeholderapi placeholders settings
+        # ---------------------------------------
+
+        # When enabled the command /vote setprimaryaccount (playername)
+        # will be shown (after restart)
+        # Primary account will be used instead of the players account to get
+        # placeholder and other data such as vote reminding
+        # Mainly to be used for alts and such
+        UsePrimaryAccountForPlaceholders: false
+
+        # Always force placeholders to return value if the value isn't cached
+        # This should prevent server from crashing when pulling placeholders on main thread
+        # Only affects placeholderapi placeholders
+        AlwaysWaitForCachePlaceholders: false
+
+        # Always force placeholders to be processed and return a proper value
+        # This has small chance of crashing the server (mainly with mysql and using placeholders on main thread)
+        AlwaysProcessPlaceholders: false
+
+        # Enable auto caching placeholders
+        # Generally this works well, but if you need to cache placeholders manually set them below
+        AutoCachePlaceholders: false
+
+        # Set which placeholders to cache at all times
+        # Use for placeholders to are pulled constantly or on the main thread
+        # Mainly aimed for scoreboards
+        # Placeholders may auto cache in certain conditions
+        # Will use additional memory, but not a lot
+        # Still in early stages, please report bugs
+        # Please remove VotingPlugin_ from the placeholder listed here
+        CachedPlaceholders: []
+        #- Total_AllTime
+
 #### View up to date placeholders in game with /av placeholders and /av placeholdersplayer (player) to get the list with all values.
 
 #### PlaceHolders:  
