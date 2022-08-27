@@ -10,8 +10,9 @@ Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/P
 
 ## Bungee Setup PLUGINMESSAGING
 - This setup is similar to SOCKETS, but requires a lot less work  
-- Only caveat is it requires players to be online to send the votes to the servers  
-- So if no players are online it will cache the votes to be processed later (Will store the time, so that won't be effected, shouldn't even notice anything happened)  
+- VotingPlugin on every server you want rewards on (including proxy server)  
+- Only caveat is it requires players to be online to send the votes to the servers (offline voting still works as normal)  
+- If no players are online it will cache the votes to be processed later (Will store the time, so that won't be effected, shouldn't even notice anything happened)  
 - Bungeecord also handles all totals/points addition rather than spigot servers, except for ingame commands (Option for this)  
 - All servers point to the same MySQL table
 - Steps for Proxy/Spigot below:
@@ -35,5 +36,5 @@ Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/P
 - Restart may be required for it to work after setting everything
 
 ## Running on velocity:
-As of this writing using the latest release (6.4 or above) and a mysql driver installed, one available [here](http://bencodez.com/job/MySQLDriver/) will allow VotingPlugin to run on velocity with no compatibility layer. Works the exact same as bungeecord.
+As of this writing using the latest release (6.4 or above) and a mysql driver installed, one available [here](http://bencodez.com/job/MySQLDriver/) (install in plugin folder) will allow VotingPlugin to run on velocity with no compatibility layer. Works the exact same as bungeecord.
 
