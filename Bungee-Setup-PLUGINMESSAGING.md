@@ -7,6 +7,7 @@ Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/P
 - If still not working restart all servers and verify everything is set correctly
 - Ensure VotingPlugin is on proxy server with nuvotifier on there as well
 - VotingPlugin on all spigot servers you want rewards on
+- If receiving double rewards at random check all servers names in bungeesettings.yml differ
 
 ## Bungee Setup PLUGINMESSAGING
 - This setup is similar to SOCKETS, but requires a lot less work  
