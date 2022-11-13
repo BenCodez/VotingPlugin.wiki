@@ -2,7 +2,7 @@ Want to hook into my plugin? Here's a basic overview on the API. This is useful 
 
 JavaDoc available [here](http://bencodez.github.io/VotingPlugin/)
 
-### VotingPluginHooks - Class to make getting into the api a bit easier
+### [VotingPluginHooks](https://bencodez.github.io/VotingPlugin/com/bencodez/votingplugin/VotingPluginHooks.html) - Class to make getting into the api a bit easier
 - VotingPluginHooks.getInstance()
 - Method to get main class
 - Method to get user manager
