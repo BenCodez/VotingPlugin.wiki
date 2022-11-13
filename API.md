@@ -20,7 +20,7 @@ JavaDoc available [here](http://bencodez.github.io/VotingPlugin/)
   - Set user points: `user.setPoints(int);`  
 
 #### VoteSite object:
-- Object to handle vote sites
+- [Object to handle vote sites](https://bencodez.github.io/VotingPlugin/com/bencodez/votingplugin/objects/VoteSite.html)
 - The class ConfigVoteSites that handles the file reading/editing
 - Create object:   
     `plugin.getVoteSite(name);`
