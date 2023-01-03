@@ -1,10 +1,92 @@
-This is a work in progress feature.
+This is a work in progress feature. Please use latest dev build if you intend to use this.
 
 Global data handling will make proxy server be primary server to handle time changes. This allows all servers to finishing processing time changes and store top voters before resetting totals.
 
-In order for this feature to work MySQL needs to be used to create another table to handle server communication. This can use the existing mysql settings (without opening another connection) or use different settings.
+In order for this feature to work MySQL needs to be used to create another table to handle server communication. This can use the existing mysql settings (and without opening another connection) or use different settings altogether.
 
 Benefits:
 - Bungee will cache votes during time changes
 - TopVoter rewards should all be given out
 - TopVoter information will all be stored correctly if enabled
+- All servers finish there time handling before totals are reset
+- No one server randomly resetting all totals if it was offline during time change
+
+Related commands:
+- /votingpluginbungee forcetimechange (TimeType)
+
+bungeeconfig.yml settings:
+
+    # Global mysql data handle for between server commmunications
+    # This is NOT required for bungee voting to work
+    # This is still a WIP, use with caution
+    # This will create a different table then from users storing server info to process
+    #
+    # If you use this you need to enable this on BungeeSettings.yml on each server with votingplugin
+    # Make sure server name is set correctly in BungeeSettings.yml or this will not work correctly
+    # 
+    # Please use PLUGINMESSAGING for this, SOCKETS should work as well, but not fully tested
+    #
+    # This will make votes cache until time change has finished processing
+    # In the event a server is offline or time change fails, the time change process
+    # will continue after a set amount of time (in essense skipping a specific server)
+    # This will also respect blocked servers
+    GlobalData:
+      Enabled: false
+      # Use existing connection above
+      UseMainMySQL: true
+      # Mysql settings only used if above is false
+      Host: ''
+      # Default port is 3306
+      Port: 3306 
+      Database: ''
+      Username: ''
+      Password: ''
+      # Max number of connections
+      MaxConnections: 1
+      # Must be the same on all servers
+      Prefix: ''
+      #UseSSL: true
+      #PublicKeyRetrieval: false
+      #Attempt to use mariadb driver
+      #UseMariaDB: false
+      
+    # Time offset for time changes
+    # Must match on all servers
+    TimeHourOffSet: 0
+
+
+BungeeSettings.yml settings:
+
+    # Global mysql data handle for between server commmunications
+    # This is NOT required for bungee voting to work
+    # This is still a WIP, use with caution
+    # This will create a different table then from users storing server info to process
+    #
+    # If you use this you need to enable this on BungeeSettings.yml on each server with votingplugin
+    # Make sure server name is set correctly in BungeeSettings.yml or this will not work correctly
+    # 
+    # Please use PLUGINMESSAGING for this, SOCKETS should work as well, but not fully tested
+    #
+    # This will make votes cache until time change has finished processing
+    # In the event a server is offline or time change fails, the time change process
+    # will continue after a set amount of time (in essense skipping a specific server)
+    # This will also respect blocked servers in bungeeconfig.yml
+    GlobalData:
+      Enabled: false
+      # Use existing mysql connection from config.yml
+      UseMainMySQL: true
+      # Mysql settings only used if above is false
+      Host: ''
+      # Default port is 3306
+      Port: 3306 
+      Database: ''
+      Username: ''
+      Password: ''
+      # Max number of connections
+      MaxConnections: 1
+      # Must be the same on all servers
+      Prefix: ''
+      #UseSSL: true
+      #PublicKeyRetrieval: false
+      #Attempt to use mariadb driver
+      #UseMariaDB: false
