@@ -4,6 +4,8 @@ Global data handling will make proxy server be primary server to handle time cha
 
 In order for this feature to work MySQL needs to be used to create another table to handle server communication. This can use the existing mysql settings (and without opening another connection) or use different settings altogether.
 
+Intended for PLUGINMESSAGING and SOCKETS. May eventually work for MYSQL setup in the future.
+
 Benefits:
 - Bungee will cache votes during time changes
 - TopVoter rewards should all be given out
