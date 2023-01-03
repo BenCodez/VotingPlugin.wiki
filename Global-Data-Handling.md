@@ -1,6 +1,6 @@
 ## This is a work in progress feature. Please use latest dev build if you intend to use this.
 
-Global data handling will make proxy server be primary server to handle time changes. This allows all servers to finishing processing time changes and store top voters before resetting totals.
+Global data handling will make proxy server be primary server to handle time changes instead of every server for itself. This allows all servers to finishing processing time changes and store top voters before resetting totals.
 
 In order for this feature to work MySQL needs to be used to create another table to handle server communication. This can use the existing mysql settings (and without opening another connection) or use different settings altogether.
 
