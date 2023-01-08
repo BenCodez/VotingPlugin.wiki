@@ -8,16 +8,18 @@ Intended for PLUGINMESSAGING and SOCKETS. May eventually work for MYSQL setup in
 
 Benefits:
 - Bungee will cache votes during time changes
-- TopVoter rewards should all be given out
+  - Stores time of vote
+- TopVoter rewards should all be given out on each server
 - TopVoter information will all be stored correctly if enabled
-- All servers finish there time handling before totals are reset
+- All servers finish there time handling before totals are reset, including storing top voters
 - No one server randomly resetting all totals if it was offline during time change
 
 Cons:
-- Slightly longer delay on time change, by only 5-10 seconds though (If a player is online then there is almost no delay)
+- Slightly longer delay on time change, by only 5-10 seconds though (If a player is online on each server then there is almost no delay)
 - If a server is offline or error occurs during time change then it will take 30 minutes to 2 hours before the time change is skipped
   - Votes are cached with times during this, so they should all process afterword
   - This time delay may change in the future
+  - There won't be a major delay if server has been offline for atleast 12 hours
 - Requires another mysql table to use (but can avoid using another connection)
 - Still a work in progress, issues could appear
 
