@@ -11,7 +11,7 @@ Benefits:
   - Stores time of vote
 - TopVoter rewards should all be given out on each server
 - TopVoter information will all be stored correctly if enabled
-- All servers finish there time handling before totals are reset, including storing top voters
+- All servers finish there time handling before totals are reset
 - No one server randomly resetting all totals if it was offline during time change
 
 Cons:
