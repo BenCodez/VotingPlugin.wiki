@@ -1,4 +1,4 @@
-Experimental support for redis. Contact me if you are testing this.
+Experimental support for redis. Contact me if you have trouble.
 
 Primary server/main proxy needs to be set as primary server (by enabling option). This server will handle adding totals and such and forward the vote to the other proxies.
 
