@@ -297,6 +297,9 @@
     /av User (Player) ForceVote (Sitename)
       VotingPlugin.Commands.AdminVote.Vote|VotingPlugin.Admin
       Trigger manual vote
+    /av User (Player) ForceCoolDownEndRewards (Sitename)
+      VotingPlugin.Commands.AdminVote.ForceCoolDownEndRewards|VotingPlugin.Admin
+      Trigger CoolDownEndRewards manually
     /av VoteSite (sitename) Create
       VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
       Create VoteSite
@@ -384,6 +387,9 @@
     /av User (player) ForceAllSites
       VotingPlugin.Commands.AdminVote.ForceAllSites|VotingPlugin.Admin
       Force a allsites reward
+    /av User (player) ForceAlmostAllSites
+      VotingPlugin.Commands.AdminVote.ForceAllSites|VotingPlugin.Admin
+      Force a almostallsites reward
     /av User (player) ForceFirstVote
       VotingPlugin.Commands.AdminVote.ForceFirstVote|VotingPlugin.Admin
       Force a firstvote reward
@@ -399,6 +405,9 @@
     /av RunCMD All (List)
       VotingPlugin.RunCMD.All|VotingPlugin.Admin
       Run command for every user, use %player% for player
+    /av RunSQLQuery (List)
+      VotingPlugin.RunSQLQuery|VotingPlugin.Admin
+      Execute sql query
     /av GiveAll (reward)
       VotingPlugin.GiveAll|VotingPlugin.Admin
       Give all users a reward
@@ -459,7 +468,7 @@
     /av DownloadJenkins
       VotingPlugin.Download|VotingPlugin.Admin
       Download from jenkins. Please use at your own risk
-    /av ForceTimeChanged (TimeType)
+    /av ForceTimeChange (TimeType)
       VotingPlugin.ForceTimeChange|VotingPlugin.Admin
       Force time change, use at your own risk!
     /av Javascript (List)
