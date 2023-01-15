@@ -15,6 +15,7 @@ Benefits:
 - TopVoter information will all be stored correctly if enabled
 - All servers finish there time handling before totals are reset
 - No one server randomly resetting all totals if it was offline during time change
+- Supports TimeHourOffSet
 
 Cons:
 - Slightly longer delay on time change, by only 5-10 seconds though (If a player is online on each server then there is almost no delay)
