@@ -10,7 +10,7 @@ Reward for voting on all sites - Under AllSites
 Reward for voting on all sites minus 1 site - Under AlmostAllSites
 First vote reward - Under FirstVote  
 First vote reward for the day reward - Under FirstVoteToday
-Voting x amount of votes (with per day/week option), also known as Cummulative rewards - Under Cumulative  
+Voting x amount of votes (with per day/week option), also known as Cumulative rewards - Under Cumulative  
 One time reward - Under Milestones  
 VoteStreak rewards - under VoteStreak  
 VoteParty - under VoteParty.Rewards (for player specific rewards)  
