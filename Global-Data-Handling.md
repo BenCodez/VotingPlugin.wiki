@@ -1,4 +1,6 @@
-## This is a work in progress feature. Please use latest dev build if you intend to use this.
+## This is a work in progress feature. Please use latest dev build (if there is one) if you intend to use this. 
+
+## Contact BenCodez if you have problems
 
 Global data handling will make proxy server be primary server to handle time changes instead of every server for itself. This allows all servers to finishing processing time changes and store top voters before resetting totals.
 
