@@ -510,5 +510,6 @@
     /votingpluginbungee vote (player) (site)
     /votingpluginbungee status
     /votingpluginbungee help
+    /votingpluginbungee forcetimechange (DAY/WEEK/MONTH)
     /votingpluginbungee reload
     /votingpluginbungee reloadmysql
