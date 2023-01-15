@@ -6,6 +6,7 @@ By default players will be reminded if they can vote on any website (This change
 
 If player has the permissison "VotingPlugin.Login.RemindVotes.All" then the reminding only runs if they can vote on all vote sites  
 
+You can also remind players to vote when cool down ends for each site in VoteSites.yml under each site, CoolDownEndRewards.
 
 Full default config options (Config.yml):
 
