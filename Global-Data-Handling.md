@@ -19,7 +19,7 @@ Benefits:
 
 Cons:
 - Slightly longer delay on time change, by only 5-10 seconds though (If a player is online on each server then there is almost no delay)
-- If a server is offline or error occurs during time change then it will take 30 minutes to 2 hours before the time change is skipped
+- If a server is offline or error occurs during time change then it will take 30 minutes to 2 hours before the time change is skipped on that server
   - Votes are cached with times during this, so they should all process afterword
   - This time delay may change in the future
   - There won't be a major delay if server has been offline for atleast 12 hours
