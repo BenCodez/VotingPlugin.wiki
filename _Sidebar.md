@@ -11,7 +11,7 @@
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING) (Best method)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
   - [Redis](https://github.com/BenCodez/VotingPlugin/wiki/Redis-Setup)  
-- [Global Data Handling - BETA](https://github.com/BenCodez/VotingPlugin/wiki/Global-Data-Handling)  
+- [Global Data Handling](https://github.com/BenCodez/VotingPlugin/wiki/Global-Data-Handling)  
 
 **Knowledge base:**
 - [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
