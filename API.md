@@ -59,7 +59,10 @@ JavaDoc available [here](http://bencodez.github.io/VotingPlugin/)
 - [SpecialRewardType](https://bencodez.github.io/VotingPlugin/com/bencodez/votingplugin/events/SpecialRewardType.html)
 
 #### [PlayerVoteCoolDownEndEvent](https://bencodez.github.io/VotingPlugin/com/bencodez/votingplugin/events/PlayerVoteCoolDownEndEvent.html):
-- Trigger when player vote cool down ends
+- Trigger when player vote cool down ends on allsites
+
+#### [PlayerVoteSiteCoolDownEndEvent](https://bencodez.github.io/VotingPlugin/com/bencodez/votingplugin/events/PlayerVoteSiteCoolDownEndEvent.html):
+- Trigger when player vote cool down ends on a votesite
 
 #### [VotePartyEvent](https://bencodez.github.io/VotingPlugin/com/bencodez/votingplugin/events/VotePartyEvent.html): 
 - Triggered when a voteparty happens
