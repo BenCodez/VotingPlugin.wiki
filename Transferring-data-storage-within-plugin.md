@@ -11,6 +11,8 @@ Commands:
 /av convertfromdata (data storage) - Convert to current data storage from one specified - imports data  
 /av converttodata (data storage) - Convert from current data storage to one specified - exports data  
 
-Simply run the command, use console to run commands.
+Simply run the command, use console to run commands and view current status.
 
-It is recommended to not be setting data (voting or anything else) while converting, console will output information on progress. More users the longer it will take.
+This can take hours depending on how many users. There will be a console message for every 100 users converted stating how many are left to convert.
+
+It is recommended to not be setting data (voting or anything else) while converting.
