@@ -8,6 +8,8 @@ Each sub proxy will be setup with pluginmessaing or sockets.
 
 You also need to have the same secretkey.key file across all proxies (copy/paste from one server after it generates)
 
+Check connection status with /votingpluginbungee multiproxystatus
+
     # ----------------------------
     # Redis/multi proxy setup
     # Experimental
