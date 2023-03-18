@@ -338,10 +338,13 @@
       Clear all offline votes
     /av Test (Player) (sitename) (number)
       VotingPlugin.Commands.AdminVote.Test|VotingPlugin.Admin
-      Test voting times
+      Test voting speed, for debug
+    /av TestSpam (Player) (sitename) (number)
+      VotingPlugin.Commands.AdminVote.TestSpam|VotingPlugin.Admin
+      Test voting spam speed, for debug
     /av TestReward (Player) (reward) (number)
       VotingPlugin.Commands.AdminVote.TestReward|VotingPlugin.Admin
-      Test reward times
+      Test reward speed, for debug
     /av Placeholders
       VotingPlugin.Commands.AdminVote.Placeholders|VotingPlugin.Admin
       See possible placeholderapi placeholders
@@ -408,6 +411,12 @@
     /av RunSQLQuery (List)
       VotingPlugin.RunSQLQuery|VotingPlugin.Admin
       Execute sql query
+    /av UpdateMySQLColumnSizes
+      VotingPlugin.UpdateMySQLColumn|VotingPlugin.Admin
+      Update current mysql column sizes
+    /av TotalNumberOfUsers
+      VotingPlugin.TotalNumberOfUsers|VotingPlugin.Admin
+      Gets current number of users in VotingPlugin database
     /av GiveAll (reward)
       VotingPlugin.GiveAll|VotingPlugin.Admin
       Give all users a reward
