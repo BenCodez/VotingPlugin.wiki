@@ -1,5 +1,49 @@
 #### There is a placeholderapi expansion available to be downloaded on the expansion cloud of the plugin [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). List of placeholders below. These can be used in other plugins that have placeholderapi support.
 
+## New WIP version for build 731 and above only, see below for current spigot builds
+"No player" - Using a player placeholder without a player to reference  
+".." - Using a placeholder that is not cached, should return a value once pulled again from cache (if enabled)  
+"." - Using a placeholder that is not cached for the specific player, should almost never happen
+
+### Placeholder controls
+- Add _Process to end of placeholder to force a return value rather than . or .. if no cached value is ready
+- Add _NoCache to end of placeholder to skip cache and retrive a live value, uses a direct mysql connection, do not use on main thread
+
+### 
+    # ---------------------------------------
+    # Placeholderapi placeholders settings
+    # ---------------------------------------
+
+    # When enabled the command /vote setprimaryaccount (playername)
+    # will be shown (after restart)
+    # Primary account will be used instead of the players account to get
+    # placeholder and other data such as vote reminding
+    # Mainly to be used for alts and such
+    UsePrimaryAccountForPlaceholders: false
+
+    # Valid Options:
+    # AUTO - Auto cache after they have been used (Recommended)
+    # SPECIFIC - Only cache certain placeholders 
+    # NONE - Don't cache any placeholders
+    PlaceholderCacheLevel: AUTO
+
+    # Placeholder controls
+    # Add _Process to end of placeholder to force a return value rather than . or .. if no cached value is ready
+    # Add _NoCache to end of placeholder to skip cache and retrive a live value, uses a direct mysql connection, do not use on main thread
+    #
+
+    # Set which placeholders to cache at all times
+    # Use for placeholders to are pulled constantly or on the main thread
+    # Mainly aimed for scoreboards that pull placeholders often
+    # Placeholders may auto cache in certain conditions (if enabled above)
+    # Will use additional memory, but not a lot
+    # Still in early stages, please report bugs
+    # Please remove VotingPlugin_ from the placeholder listed here
+    CachedPlaceholders: []
+    #- Total_AllTime
+
+## Build 730 and below (6.11.3 and below)
+
 #### Placeholder return codes:  
 "No player" - Using a player placeholder without a player to reference  
 ".." - Using a placeholder on the main thread that isn't cached and AlwaysWaitForCache set to false  
