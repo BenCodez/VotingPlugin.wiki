@@ -6,7 +6,7 @@
 "." or "..." - Using a placeholder that is not cached for the specific player, should almost never happen  
 
 ### Placeholder controls
-- Add _process to end of placeholder to force a return value rather than . or .. if no cached value is ready
+- Add _process to end of placeholder to force a return value rather than . or .. if no cached value is ready, best option if you always need a value returned, do not use on main thread
 - Add _nocache to end of placeholder to skip cache and retrive a live value, uses a direct mysql connection, do not use on main thread
 
 ### 
