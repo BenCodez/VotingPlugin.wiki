@@ -3,7 +3,7 @@
 ## New WIP version for build 731 and above only, see below for current spigot builds
 "No player" - Using a player placeholder without a player to reference  
 ".." - Using a placeholder that is not cached, should return a value once pulled again from cache (if enabled)  
-"." - Using a placeholder that is not cached for the specific player, should almost never happen
+"." or "..." - Using a placeholder that is not cached for the specific player, should almost never happen  
 
 ### Placeholder controls
 - Add _process to end of placeholder to force a return value rather than . or .. if no cached value is ready
