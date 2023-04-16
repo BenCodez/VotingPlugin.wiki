@@ -140,10 +140,10 @@
       Set players voting points
     /av ResyncMilestones
       VotingPlugin.Commands.AdminVote.ResyncMilestones|VotingPlugin.Admin
-      Resync Milestones
+      Resync Milestones to all time total
     /av ResetMilestoneCount
       VotingPlugin.Commands.AdminVote.ResetMilestoneCount|VotingPlugin.Admin
-      Resets milestone count to alltimetotal
+      Resets milestone count to 0
     /av ResyncMilestonesAlreadyGiven
       VotingPlugin.Commands.AdminVote.ResyncMilestonesGiven|VotingPlugin.Admin
       Resync Milestones already given
@@ -531,3 +531,5 @@
     /votingpluginbungee forcetimechange (DAY/WEEK/MONTH)
     /votingpluginbungee reload
     /votingpluginbungee reloadmysql
+    /votingpluginbungee voteparty force - Force a vote party
+    /votingpluginbungee voteparty setvotecount (number) - Set current vote party votes
