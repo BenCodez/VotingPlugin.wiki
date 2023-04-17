@@ -45,57 +45,68 @@
 #### View up to date placeholders in game with /av placeholders and /av placeholdersplayer (player) to get the list with all values.
 
 #### PlaceHolders:  
-    VotingPlugin_total - Month total
-    VotingPlugin_alltimetotal - Alltime total
-    VotingPlugin_lastmonthtotal - Last month total
-    VotingPlugin_DisableBroadcast - Returns true/false if user has broadcast disabled
-    VotingPlugin_MilestoneCount - User milestonecount
-    VotingPlugin_VoteShopLimit_Diamond - User voteshop limit for diamond
-    VotingPlugin_Total_AllTime - User total for AllTime
-    VotingPlugin_Total_Monthly - User total for Monthly
-    VotingPlugin_Total_Weekly - User total for Weekly
-    VotingPlugin_Total_Daily - User total for Daily
-    VotingPlugin_BestDailyTotal - Best daily total
-    VotingPlugin_BestWeeklyTotal - Best weekly total
-    VotingPlugin_BestMonthlyTotal - Best monthly total
-    VotingPlugin_DailyVoteStreak - Current daily votestreak
-    VotingPlugin_WeeklyVoteStreak - Current weekly votestreak
-    VotingPlugin_MonthVoteStreak - Current month votestreak
-    VotingPlugin_BestDailyVoteStreak - Best daily votestreak
-    VotingPlugin_BestWeeklyVoteStreak - Best weekly votestreak
-    VotingPlugin_BestMonthVoteStreak - Best month votestreak
-    VotingPlugin_Points - User points
-    VotingPlugin_Points_Format - User points
-    VotingPlugin_CanVote - Return true/false if player can vote on all sites
-    VotingPlugin_CanVoteSites - Return number of votesites available
-    VotingPlugin_Next_AnySite - How long until user can vote on anysite
-    VotingPlugin_Next_VOTESITE - How long until user can vote on VOTESITE
-    VotingPlugin_Last_VOTESITE - How long ago user voted on VOTESITE
-    VotingPlugin_CanVote_VOTESITE - Whether or not player can vote on VOTESITE
-    VotingPlugin_Top_All_Position - Get user top voter position
-    VotingPlugin_Top_Month_Position - Get user top voter position
-    VotingPlugin_Top_Week_Position - Get user top voter position
-    VotingPlugin_Top_Daily_Position - Get user top voter position
-    VotingPlugin_VotePartyContributedVotes - See vote party placeholders contributed
-    VotingPlugin_Top_AllVotes_# - Get user votes at position in top voter
-    VotingPlugin_Top_All_# - Get user at postion in top voter
-    VotingPlugin_Top_Month_# - Get user at position in top voter
-    VotingPlugin_Top_MonthVotes_# - Get user votes at position in top voter
-    VotingPlugin_Top_Week_# - Get user at postion in top voter
-    VotingPlugin_Top_WeekVotes_# - Get user votes at position in top voter
-    VotingPlugin_Top_Daily_# - Get user at postion in top voter
-    VotingPlugin_Top_DailyVotes_# - Get user votes at position in top voter
-    VotingPlugin_VotePartyVotesCurrent - Current amount of voteparty votes
-    VotingPlugin_VotePartyVotesNeeded - Voteparty votes needed
-    VotingPlugin_VotePartyVotesRequired - Amount of votes needed for voteparty
-    VotingPlugin_BungeeVotePartyVotesCurrent - Current amount of bungee voteparty votes
-    VotingPlugin_BungeeVotePartyVotesNeeded - Voteparty bungee votes needed
-    VotingPlugin_BungeeVotePartyVotesRequired - Amount of votes needed for bungee  voteparty
-    VotingPlugin_GlobalMonthTotal - Global month total
-    VotingPlugin_GlobalAllTimeTotal - Global alltime total
-    VotingPlugin_GlobalWeeklyTotal - Global weekly total
-    VotingPlugin_GlobalDailyTotal - Global daily total
-    VotingPlugin_TimeUntilDayReset - Time until plugin time day changes
+    votingplugin_total - Month total
+    votingplugin_alltimetotal - Alltime total
+    votingplugin_lastmonthtotal - Last month total
+    votingplugin_disablebroadcast - Returns true/false if user has broadcast disabled
+    votingplugin_milestonecount - User milestonecount
+    votingplugin_total_alltime - User total for AllTime
+    votingplugin_total_monthly - User total for Monthly
+    votingplugin_total_weekly - User total for Weekly
+    votingplugin_total_daily - User total for Daily
+    votingplugin_bestdailytotal - Best daily total
+    votingplugin_bestweeklytotal - Best weekly total
+    votingplugin_bestmonthlytotal - Best monthly total
+    votingplugin_dailyvotestreak - Current daily votestreak
+    votingplugin_weeklyvotestreak - Current weekly votestreak
+    votingplugin_monthvotestreak - Current month votestreak
+    votingplugin_bestdailyvotestreak - Best daily votestreak
+    votingplugin_bestweeklyvotestreak - Best weekly votestreak
+    votingplugin_bestmonthvotestreak - Best month votestreak
+    votingplugin_points - User points
+    votingplugin_points_format - User points
+    votingplugin_canvote - Return true/false if player can vote on all sites
+    votingplugin_canvotesites - Return number of votesites available
+    votingplugin_next_anysite - How long until user can vote on anysite
+    votingplugin_next_test - How long until user can vote on test
+    votingplugin_last_test - How long ago user voted on test
+    votingplugin_canvote_test - Whether or not player can vote on test
+    votingplugin_next_testskull - How long until user can vote on testskull
+    votingplugin_last_testskull - How long ago user voted on testskull
+    votingplugin_canvote_testskull - Whether or not player can vote on testskull
+    votingplugin_next_worldsite - How long until user can vote on worldSite
+    votingplugin_last_worldsite - How long ago user voted on worldSite
+    votingplugin_canvote_worldsite - Whether or not player can vote on worldSite
+    votingplugin_next_pmc - How long until user can vote on PMC
+    votingplugin_last_pmc - How long ago user voted on PMC
+    votingplugin_canvote_pmc - Whether or not player can vote on PMC
+    votingplugin_next_newtest - How long until user can vote on newtest
+    votingplugin_last_newtest - How long ago user voted on newtest
+    votingplugin_canvote_newtest - Whether or not player can vote on newtest
+    votingplugin_top_all_position - Get user top voter position
+    votingplugin_top_month_position - Get user top voter position
+    votingplugin_top_week_position - Get user top voter position
+    votingplugin_top_daily_position - Get user top voter position
+    votingplugin_votepartycontributedvotes - See vote party placeholders contributed
+    votingplugin_top_allvotes_# - Get user votes at position in top voter
+    votingplugin_top_all_# - Get user at postion in top voter
+    votingplugin_top_month_# - Get user at position in top voter
+    votingplugin_top_monthvotes_# - Get user votes at position in top voter
+    votingplugin_top_week_# - Get user at postion in top voter
+    votingplugin_top_weekvotes_# - Get user votes at position in top voter
+    votingplugin_top_daily_# - Get user at postion in top voter
+    votingplugin_top_dailyvotes_# - Get user votes at position in top voter
+    votingplugin_votepartyvotescurrent - Current amount of voteparty votes
+    votingplugin_votepartyvotesneeded - Voteparty votes needed
+    votingplugin_votepartyvotesrequired - Amount of votes needed for voteparty
+    votingplugin_bungeevotepartyvotescurrent - Current amount of bungee voteparty votes
+    votingplugin_bungeevotepartyvotesneeded - Voteparty bungee votes needed
+    votingplugin_bungeevotepartyvotesrequired - Amount of votes needed for bungee  voteparty
+    votingplugin_globalmonthtotal - Global month total
+    votingplugin_globalalltimetotal - Global alltime total
+    votingplugin_globalweeklytotal - Global weekly total
+    votingplugin_globaldailytotal - Global daily total
+    votingplugin_timeuntildayreset - Time until plugin time day changes
 
 ## Build 730 and below (6.11.3 and below)
 
