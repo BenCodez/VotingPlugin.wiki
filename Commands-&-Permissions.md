@@ -267,6 +267,12 @@
     /av User (player) ClearTotal
       VotingPlugin.Commands.AdminVote.ClearTotal|VotingPlugin.Admin
       Clear Totals for player
+    /av User (player) ResetAllVotedSites
+      VotingPlugin.Commands.AdminVote.ResetAllVotedSites|VotingPlugin.Admin
+      Resets all voted
+    /av User (player) ResetVotedSite (Sitename)
+      VotingPlugin.Commands.AdminVote.ResetVotedSite|VotingPlugin.Admin
+      Resets last voted for specific site
     /av User (player) AddMilestoneCount (number)
       VotingPlugin.Commands.AdminVote.AddMilestoneCount|VotingPlugin.Admin
       Add milestonecount
