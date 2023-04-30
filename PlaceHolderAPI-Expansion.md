@@ -42,6 +42,15 @@
     CachedPlaceholders: []
     #- Total_AllTime
 
+    # Custom placeholder returns
+    # For the example below use %votingplugin_custom_points_5%
+    # DO NOT USE ON MAIN THREAD IF POSSIBLE
+    # Keep everything lowercase
+    #CustomPlaceholderReturns:
+    #  'points_5':
+    #    'true': 'User has enough points'
+    #    'false': 'User does not have enough points'
+
 #### View up to date placeholders in game with /av placeholders and /av placeholdersplayer (player) to get the list with all values.
 
 #### PlaceHolders:  
@@ -76,6 +85,8 @@
     votingplugin_top_week_position - Get user top voter position
     votingplugin_top_daily_position - Get user top voter position
     votingplugin_votepartycontributedvotes - See vote party placeholders contributed
+    votingplugin_milestone_numberofvotesuntil_# - Get number of votes until milestone
+    votingplugin_points_# - Return true/false if player has said points
     votingplugin_top_allvotes_# - Get user votes at position in top voter
     votingplugin_top_all_# - Get user at postion in top voter
     votingplugin_top_month_# - Get user at position in top voter
@@ -96,7 +107,7 @@
     votingplugin_globaldailytotal - Global daily total
     votingplugin_timeuntildayreset - Time until plugin time day changes
 
-## Build 730 and below (6.11.3 and below)
+## 6.11.3 and below
 
 #### Placeholder return codes:  
 "No player" - Using a player placeholder without a player to reference  
