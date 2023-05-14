@@ -1,7 +1,7 @@
 ### Spigot Server Files:  
 /plugins/VotingPlugin/
 
-![](https://i.imgur.com/0vQsNYa.png)
+![](https://i.imgur.com/NRZbbcW.png)
 
 Rewards folder - Contains reward files (see screenshot below)  
 TopVoter - Contains TopVoter info when it resets (Stores all previous information) Must be enabled for it to work. Monthly top voter is enabled by default  
@@ -14,9 +14,9 @@ Users.db - Users info when using SQLITE
 VoteSites.yml - Contains all votesites information such as service site, vote delay, rewards for votesites, also as EverySiteReward  
 
 /plugins/VotingPlugin/Rewards/  
-![](https://i.imgur.com/BjKXu4W.png)  
+![](https://i.imgur.com/etHNpAA.png)  
 
-DirectlyDefined - This contains rewards that are set in SpecialRewards or VoteSites that aren't using reward files (DO NOT EDIT FILES IN THIS FOLDER, THEY WILL BE OVERRIDDEN)  
+DirectlyDefined - This contains rewards that are set in SpecialRewards or VoteSites that aren't using reward files, this should almost never generate with newer versions (DO NOT EDIT FILES IN THIS FOLDER, THEY WILL BE OVERRIDDEN)  
 ExampleAdvanced.yml - Contains examples of advanced rewards, works anywhere under rewards
 ExampleBasic.yml - Contains examples of basic rewards, works anywhere under rewards
 
