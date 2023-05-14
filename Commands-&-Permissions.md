@@ -504,6 +504,9 @@
     /av User (Player) ViewData
       VotingPlugin.ViewData|VotingPlugin.Admin
       View playerdata
+    /av User (Player) ViewCache
+      VotingPlugin.ViewCache|VotingPlugin.Admin
+      View playerdata
     /av User (Player) HasPermission (Text)
       VotingPlugin.HasPermission|VotingPlugin.Admin
       View playerdata
@@ -527,7 +530,6 @@
     VotingPlugin.Admin.GenerateServiceSite : Permission for generating votesite message
     VotingPlugin.Login.RemindVotes : Permission to allow timed reminders
     VotingPlugin.Login.RemindVotes.All : Remind if player can vote on all votesites, rather than any
-
 
 ## BungeeCord/Velocity:
 
