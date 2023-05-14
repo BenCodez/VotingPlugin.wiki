@@ -42,11 +42,11 @@
     #- Total_AllTime
 
     # Custom placeholder returns
-    # For the example below use %votingplugin_custom_points_5%
+    # For the example below use %votingplugin_custom_enoughpoints_5%
     # DO NOT USE ON MAIN THREAD IF POSSIBLE
     # Keep everything lowercase
     #CustomPlaceholderReturns:
-    #  'points_5':
+    #  'enoughpoints_5':
     #    'true': 'User has enough points'
     #    'false': 'User does not have enough points'
 
@@ -58,6 +58,8 @@
     votingplugin_lastmonthtotal - Last month total
     votingplugin_disablebroadcast - Returns true/false if user has broadcast disabled
     votingplugin_milestonecount - User milestonecount
+    votingplugin_nextmilestone_votes_until - Get number of votes until next available milestone
+    votingplugin_nextmilestone_votes_required - Get number of votes required for next available milestone
     votingplugin_total_alltime - User total for AllTime
     votingplugin_total_monthly - User total for Monthly
     votingplugin_total_weekly - User total for Weekly
@@ -73,6 +75,7 @@
     votingplugin_bestmonthvotestreak - Best month votestreak
     votingplugin_points - User points
     votingplugin_points_format - User points
+    votingplugin_enoughpoints_# - Return true/false if player has said points
     votingplugin_canvote - Return true/false if player can vote on all sites
     votingplugin_canvotesites - Return number of votesites available
     votingplugin_next_anysite - How long until user can vote on anysite
