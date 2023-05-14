@@ -22,9 +22,9 @@ ExampleBasic.yml - Contains examples of basic rewards, works anywhere under rewa
 
 ### Bungee Server Files:
 
-![](https://i.imgur.com/7XY3tEW.png)
+![](https://i.imgur.com/RYVmnhM.png)
 
 bungeeconfig.yml - Contains all bungee related configs  
-nonvotedplayerscache.yml - Contains users that login for up to 5 days who have not voted. Requires AllowUnJoined set to false in bungeeconfig.yml  
+nonvotedplayerscache.json - Contains users that login for up to 5 days who have not voted. Requires AllowUnJoined set to false in bungeeconfig.yml  
 secretkey.key - Encryption key for SOCKET bungee method  (Must be copied to spigot servers if using the SOCKET method)
-votecache.yml - Contains a vote cache for PLUGINMESSAGNG bungee method  
+votecache.json - Contains a vote cache for PLUGINMESSAGNG bungee method  
