@@ -117,6 +117,9 @@
     /vote Streak (player)
       VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Mod
       View someone's voting streak
+    /vote GivePoints (player) (number)
+      VotingPlugin.Commands.Vote.GivePoints
+      Give someone points from your points
     /vote
       VotingPlugin.Commands.Vote|VotingPlugin.Player
       See voting URLs
@@ -506,6 +509,9 @@
       View playerdata
     /av User (Player) ViewCache
       VotingPlugin.ViewCache|VotingPlugin.Admin
+      View playerdata
+    /av User (Player) ForceCache
+      VotingPlugin.ForceCache|VotingPlugin.Admin
       View playerdata
     /av User (Player) HasPermission (Text)
       VotingPlugin.HasPermission|VotingPlugin.Admin
