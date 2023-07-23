@@ -92,7 +92,7 @@ The following item format works throughout the plugin anywhere an item is specif
             #CloseGUI: true
 
 
-Conditional Items (Recently added):
+Conditional Items (Not available in older versions):
 
     Items:
       Item1:
