@@ -1,13 +1,6 @@
 Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/PLUGINMESSAGE-Example.zip?dl=0)
 
-## Troubleshooting:
-- Check status & working condition with /votingpluginbungee status (Requires players to be online to test)
-- Run bungee test vote with /votingpluginbungee vote (player) (site)
-- NuVotifier forwarding method set to none (And no votifier plugins on spigot servers)
-- If still not working restart all servers and verify everything is set correctly
-- Ensure VotingPlugin is on proxy server with nuvotifier on there as well
-- VotingPlugin on all spigot servers you want rewards on
-- If receiving double rewards at random check all servers names in bungeesettings.yml differ
+This setup requires VotingPlugin on proxy and every backend server you want rewards/voting info on. Votifier must only be on proxy. See below for settings and troubleshooting steps.
 
 ## Bungee Setup PLUGINMESSAGING
 - This setup is similar to SOCKETS, but requires a lot less work  
@@ -38,4 +31,14 @@ Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/P
 
 ## Running on velocity:
 Velocity requires a mysql driver to be installed, one available [here](http://bencodez.com/job/MySQLDriver/) (install as a plugin in plugin folder) will allow VotingPlugin to run on velocity with no compatibility layer. Works the exact same as bungeecord.
+
+
+## Troubleshooting:
+- Check status & working condition with /votingpluginbungee status (Requires players to be online to test)
+- Run bungee test vote with /votingpluginbungee vote (player) (site)
+- NuVotifier forwarding method set to none (And no votifier plugins on spigot servers)
+- If still not working restart all servers and verify everything is set correctly
+- Ensure VotingPlugin is on proxy server with nuvotifier on there as well
+- VotingPlugin on all spigot servers you want rewards on
+- If receiving double rewards at random check all servers names in bungeesettings.yml differ
 
