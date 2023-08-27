@@ -4,7 +4,7 @@ Primary server/main proxy needs to be set as primary server (by enabling option)
 
 Each sub proxy needs a host/port and needs to be set in the primary proxy under MutliProxyServers.
 
-Each sub proxy will be setup with pluginmessaing or sockets.
+Each sub proxy will be setup with pluginmessaing (recommended) or sockets.
 
 You also need to have the same secretkey.key file across all proxies (copy/paste from one server after it generates)
 
