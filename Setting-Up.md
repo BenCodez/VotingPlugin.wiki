@@ -15,3 +15,4 @@ Note: Some permissions on commands may have 2 permissions (Shown on wiki for com
 
 Other articles covering setup:  
 https://serverminer.com/article/how-to-setup-voting-on-your-minecraft-server/
+https://support.witherhosting.com/en/article/how-to-install-and-use-votingplugin-java-6epg7/
