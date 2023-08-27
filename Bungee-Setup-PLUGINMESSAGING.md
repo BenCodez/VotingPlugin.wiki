@@ -1,6 +1,6 @@
 Setup files example available [here](https://www.dropbox.com/s/upkw2xdxkea12fh/PLUGINMESSAGE-Example.zip?dl=0)
 
-This setup requires VotingPlugin on proxy and every backend server you want rewards/voting info on. Votifier must only be on proxy. See below for settings and troubleshooting steps.
+This setup requires VotingPlugin on proxy and every backend server you want rewards/voting info on. Votifier must only be on proxy. Requires mysql. See below for settings and troubleshooting steps.
 
 ## Bungee Setup PLUGINMESSAGING
 - This setup is similar to SOCKETS, but requires a lot less work  
