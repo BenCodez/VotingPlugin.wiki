@@ -1,4 +1,7 @@
-## VotingPlugin on each server with mysql, no vote forwarding, global reward (1 reward on network, semi easy):
+## This setup is the least popular and least efficient method. Use PLUGINMESSAGING instead.
+
+
+VotingPlugin on each server with mysql, no vote forwarding, global reward (1 reward on network, semi easy):
 
 ### Bungeecoord (Optional to run on bungee, but recommended for faster vote rewards, otherwise it will be a big delay):
 - Set BungeeMethod: MYSQL
