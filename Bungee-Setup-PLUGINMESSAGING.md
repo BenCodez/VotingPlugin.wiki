@@ -18,7 +18,7 @@ This setup requires VotingPlugin on proxy and every backend server you want rewa
 - Votifier setup on here only (no forwarding, nuvotifier forwarding method set to none)
 - Set MySQL settings, must match same table as the other servers (MySQL is required)
 
-### Spigot Servers:
+### Spigot/Backend Servers:
 - No votifier installed (Votifier on bungee only) - votes will be ignored anyway (to prevent double votes)
 - BungeeSettings.yml: BungeeMethod: PLUGINMESSAGING  
 - BungeeSettings.yml: UseBungeecord: true  
