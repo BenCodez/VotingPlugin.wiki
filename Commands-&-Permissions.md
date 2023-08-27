@@ -117,9 +117,6 @@
     /vote Streak (player)
       VotingPlugin.Commands.Vote.Streak.Other|VotingPlugin.Mod
       View someone's voting streak
-    /vote GivePoints (player) (number)
-      VotingPlugin.Commands.Vote.GivePoints
-      Give someone points from your points
     /vote
       VotingPlugin.Commands.Vote|VotingPlugin.Player
       See voting URLs
@@ -318,6 +315,9 @@
     /av Config TempExtraDebug
       VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
       Enable extra debug, effective until reload/restart
+    /av Config Update
+      VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
+      Force update Config.yml with new options
     /av VoteSite (sitename) SetServiceSite (string)
       VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
       Set VoteSite SerivceSite
