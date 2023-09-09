@@ -6,7 +6,7 @@ With 6.13+ you can not set timezone with `TimeZone: 'UTC"`
 
 You can view current plugin time with `/av CurrentPluginTime`.
 
-To force time changes use `/av forcetimechanged (TimeType)`. Must also be done from console.
+To force time changes use `/av forcetimechange (TimeType)`. Must also be done from console.
 
 TimeTypes:
 - DAY
