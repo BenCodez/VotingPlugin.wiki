@@ -321,6 +321,9 @@
     /av VoteSite (sitename) SetServiceSite (string)
       VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
       Set VoteSite SerivceSite
+    /av CheckVoteCoolDownRewards
+      VotingPlugin.Commands.AdminVote.VoteSite.CheckVoteCoolDownRewards|VotingPlugin.Admin
+      Force check all vote cooldown rewards
     /av VoteSite (sitename) SetVoteURL (string)
       VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
       Set VoteSite VoteURL
