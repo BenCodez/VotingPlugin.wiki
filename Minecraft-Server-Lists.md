@@ -15,3 +15,6 @@ Domain - Service site
 * servers-minecraft.net - Servers-Minecraft
 * mc-lists.org - MC-Lists
 * crafty.gg - crafty.gg
+* mc-servers.com - MC-Servers.com
+* bestservers.com - BestServers.com
+* minestatus.net - minestatus.net
