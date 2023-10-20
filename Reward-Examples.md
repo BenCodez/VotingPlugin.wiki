@@ -246,6 +246,7 @@ The following is from ExampleBasic and ExampleAdvanced reward files.
     RequirePermission: false
     
     # Permission that must be required if RequirePermission is true
+    # Add ! in front to make it only run when permission isn't there instead
     Permission: 'AdvancedCore.Reward.ExampleAdvanced'
     
     #TempPermission:
