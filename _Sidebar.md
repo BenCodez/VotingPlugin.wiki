@@ -22,7 +22,8 @@
 - [Vote Reminding](https://github.com/BenCodez/VotingPlugin/wiki/Vote-Reminding)  
 - [Time Changes](https://github.com/BenCodez/VotingPlugin/wiki/Time-Changes)  
 - [Minecraft Server Lists](https://github.com/BenCodez/VotingPlugin/wiki/Minecraft-Server-Lists)  
-- [Performance Settings](https://github.com/BenCodez/VotingPlugin/wiki/Performance-Settings)
+- [Performance Settings](https://github.com/BenCodez/VotingPlugin/wiki/Performance-Settings)  
+- [Bedrock Player Support](https://github.com/BenCodez/VotingPlugin/wiki/Bedrock-Player-Support)  
 
 **Troubleshooting**
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
