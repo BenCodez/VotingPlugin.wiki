@@ -18,3 +18,4 @@ Domain - Service site
 * mc-servers.com - MC-Servers.com
 * bestservers.com - BestServers.com
 * minestatus.net - minestatus.net
+* blockatlas.net - blockatlas
