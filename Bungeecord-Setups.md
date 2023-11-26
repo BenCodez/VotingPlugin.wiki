@@ -21,9 +21,9 @@
 - Pretty easy to setup
 - Votifier going to one spigot server only
 
-### [Redis](https://github.com/BenCodez/VotingPlugin/wiki/Redis-Setup)
-- Use PLUGINMESSAGING with redis servers
-- Experimental
+### [Multi-Proxy](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)
+- Use PLUGINMESSAGING with multiple proxies
+- Experimental but working
 
 ## Without running on bungee:
 ### Votifier forwarding to each server (independent storage)
