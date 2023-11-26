@@ -1,5 +1,5 @@
 All available data storage options:
-- FLAT
+- FLAT (Will be removed soon)
 - SQLITE
 - MYSQL
 
