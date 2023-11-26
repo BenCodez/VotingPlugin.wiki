@@ -13,20 +13,21 @@ This setup requires VotingPlugin on proxy and every backend server you want rewa
 
 
 ### Bungee/Proxy (VotingPlugin settings, bungeeconfig.yml):
+- Votifier setup on here only (no forwarding, nuvotifier forwarding method set to none)  
 - BungeeMethod: PLUGINMESSAGING  
 - SendVotesToAllServers: true (for a reward on each server) or false (reward on whatever server player connects to first)  
-- Votifier setup on here only (no forwarding, nuvotifier forwarding method set to none)
 - Set MySQL settings, must match same table as the other servers (MySQL is required)
 
 ### Spigot/Backend Servers:
 - No votifier installed (Votifier on bungee only) - votes will be ignored anyway (to prevent double votes)
-- BungeeSettings.yml: BungeeMethod: PLUGINMESSAGING  
-- BungeeSettings.yml: UseBungeecord: true  
-- BungeeSettings.yml: BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
+- BungeeSettings.yml: 
+  - BungeeMethod: PLUGINMESSAGING  
+  - UseBungeecord: true  
+  - BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
 - VoteSites: VoteSites setup on each server (only servicesites need to match)  
-- Some clear cache settings may need to be set to true (Most will be enabled with UseBungeecord enabled)
-- Config.yml: Set AllowUnJoined to true (Bungee has option and control over this)
-- Config.yml: Set MySQL settings
+- Config.yml: 
+  - Set AllowUnJoined to true (Bungee has option and control over this)
+  - Set MySQL settings
 - Restart may be required for it to work after setting everything
 
 ## Running on velocity:
