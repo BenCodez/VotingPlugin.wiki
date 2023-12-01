@@ -23,6 +23,7 @@ Cons:
   - There won't be a major delay if server has been offline for atleast 12 hours
 - Requires another mysql table to use (but can avoid using another connection)
 - Still a work in progress, issues could appear
+- Server name must be set properly in BungeeSettings.yml
 
 Related commands:
 - /votingpluginbungee forcetimechange (TimeType)
