@@ -8,8 +8,8 @@ Spigot/Backend Servers:
        Config.yml
        # Debug levels:
        # NONE
-       # INFO
-       # EXTRA
+       # INFO - basic debug
+       # EXTRA - General debug with extra info
        # DEV - EXTREME DEBUG, only use in super rare cases
        DebugLevel: NONE
 
