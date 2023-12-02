@@ -9,7 +9,7 @@ Spigot/Backend Servers:
        # Debug levels:
        # NONE
        # INFO - basic debug
-       # EXTRA - General debug with extra info
+       # EXTRA - General debug with extra info, usually use this
        # DEV - EXTREME DEBUG, only use in super rare cases
        DebugLevel: NONE
 
