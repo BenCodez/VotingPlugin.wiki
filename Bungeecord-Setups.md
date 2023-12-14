@@ -13,6 +13,10 @@
 - Almost drop and go, minor setup (Click above for details)
 - No votifier forwarding required
 
+### [BungeeMethod REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-REDIS)
+- STILL WIP
+- Similar to PLUGINMESSAGING
+
 ### [BungeeMethod MYSQL](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-MYSQL)
 - Running on bungeecoord not required, but recommended to avoid reward delays (2-3 minutes at most)
 - Uses MYSQL database to transfer votes between servers (With votingplugin on bungee telling other servers to check for votes, rather than waiting for background task)
