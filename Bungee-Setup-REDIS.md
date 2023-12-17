@@ -23,6 +23,7 @@ This setup requires VotingPlugin on proxy and every backend server you want rewa
   - Input REDIS info  
   - UseBungeecord: true  
   - BungeeBroadcastAlways: false (If true, always broadcast, even on cached votes)  
+  - Set the matching server name as setup on proxy server (REQUIRED or it won't work)  
 - VoteSites: VoteSites setup on each server (only servicesites need to match)  
 - Config.yml: 
   - Set AllowUnJoined to true (Bungee has option and control over this)
