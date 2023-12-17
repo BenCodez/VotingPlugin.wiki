@@ -49,6 +49,7 @@ The following item format works throughout the plugin anywhere an item is specif
             # Skull options
             # Use material PLAYER_HEAD and %player% for player skulls
             #Skull: 'PLAYERNAME'
+            # One place to find skull textures is here: https://minecraft-heads.com/
             #SkullTexture: 'SKULLTEXTURE'
             #SkullURL: 'URL'
              
