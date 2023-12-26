@@ -1,10 +1,4 @@
 ## Running on bungeecord:
-### [BungeeMethod SOCKETS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
-- Hardest method (Would try PLUGINMESSAGING first)
-- Global/per server reward
-- No votifier forwarding required
-- Last resort method generally
-
 ### [BungeeMethod PLUGINMESSAGING](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
 - This is best method currently
 - Bungee server has votifier
@@ -16,6 +10,12 @@
 ### [BungeeMethod REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-REDIS)
 - STILL WIP
 - Similar to PLUGINMESSAGING
+
+### [BungeeMethod SOCKETS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
+- Hardest method (Would try PLUGINMESSAGING first)
+- Global/per server reward
+- No votifier forwarding required
+- Last resort method generally
 
 ### [BungeeMethod MYSQL](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-MYSQL)
 - Running on bungeecoord not required, but recommended to avoid reward delays (2-3 minutes at most)
