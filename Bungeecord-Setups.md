@@ -1,15 +1,16 @@
 ## Running on bungeecord:
 ### [BungeeMethod PLUGINMESSAGING](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
 - This is best method currently
-- Bungee server has votifier
+- Proxy server has votifier only
 - Global/per server reward
 - Pretty easy to setup
 - Almost drop and go, minor setup (Click above for details)
-- No votifier forwarding required
 
 ### [BungeeMethod REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-REDIS)
-- STILL WIP
 - Similar to PLUGINMESSAGING
+- Minor configuration
+- Global/per server rewards
+- Proxy server has votifier only
 
 ### [BungeeMethod SOCKETS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
 - Hardest method (Would try PLUGINMESSAGING first)
@@ -26,7 +27,7 @@
 - Votifier going to one spigot server only
 
 ### [Multi-Proxy](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)
-- Use PLUGINMESSAGING with multiple proxies
+- Use PLUGINMESSAGING or REDIS with multiple proxies
 - Experimental but working
 
 ## Without running on bungee:
