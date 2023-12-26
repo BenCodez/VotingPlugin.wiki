@@ -92,7 +92,6 @@ The following item format works throughout the plugin anywhere an item is specif
             #Close gui on click
             #CloseGUI: true
 
-            #REQUIRES DEV BUILD RIGHT NOW
             #ItemsAdder: CUSTOMITEMNAME
 
 
