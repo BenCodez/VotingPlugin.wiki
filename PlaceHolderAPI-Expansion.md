@@ -110,6 +110,7 @@
     votingplugin_timeuntildayreset - Time until plugin time day changes
     votingplugin_top_lastmonth_# - Get user at position in last month top voter
     votingplugin_top_lastmonthvotes_# - Get user votes at position in last month top voter
+    votingplugin_disablereminders - Returns true/false if user has reminders disabled
 
 ## 6.11.3 and below
 
