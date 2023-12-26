@@ -8,7 +8,7 @@
 **BungeeCord/Velocity Setups:**
 - [Proxy Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecord-Setups)  
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING) (Best method)  
-  - [REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-REDIS)  
+  - [REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-REDIS) (Second best)  
   - [SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
   - [Multi-Proxy](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)  
