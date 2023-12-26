@@ -1,6 +1,6 @@
 ## Running on bungeecord:
 ### [BungeeMethod PLUGINMESSAGING](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
-- This is best method currently
+- This is best and easiest method currently
 - Proxy server has votifier only
 - Global/per server reward
 - Pretty easy to setup
