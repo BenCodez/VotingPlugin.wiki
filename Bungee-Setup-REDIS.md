@@ -1,4 +1,4 @@
-# This is still a new and not very tested method, report any issues
+## This is still a new and not very tested method, report any issues
 
 This setup requires VotingPlugin on proxy and every backend server you want rewards/voting info on. Votifier must only be on proxy. Requires mysql. See below for settings and troubleshooting steps.
 
