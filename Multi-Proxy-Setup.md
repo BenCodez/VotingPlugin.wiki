@@ -18,8 +18,7 @@ Check connection status with /votingpluginbungee multiproxystatus
     # All servers should be on pluginmessaging or sockets setup
     # ----------------------------
 
-    # Support for redis
-    # experimental
+    # Support for multi-proxy
     MultiProxySupport: false
 
     # Enable on primary proxy server with votifier
