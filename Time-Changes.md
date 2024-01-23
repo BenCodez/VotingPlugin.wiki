@@ -2,7 +2,7 @@ VotingPlugin has events to detect time changes which are based on server time.
 
 This can be offset with `TimeHourOffSet: 0` in Config.yml, just change the number.
 
-With 6.13+ you can not set timezone with `TimeZone: 'UTC"`
+With 6.13+ you can set timezone with `TimeZone: 'UTC"`
 
 You can view current plugin time with `/av CurrentPluginTime`.
 
