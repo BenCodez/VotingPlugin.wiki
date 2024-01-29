@@ -17,8 +17,8 @@ VoteSites.yml - Contains all votesites information such as service site, vote de
 ![](https://i.imgur.com/etHNpAA.png)  
 
 DirectlyDefined - This contains rewards that are set in SpecialRewards or VoteSites that aren't using reward files, this should almost never generate with newer versions (DO NOT EDIT FILES IN THIS FOLDER, THEY WILL BE OVERRIDDEN)  
-ExampleAdvanced.yml - Contains examples of advanced rewards, works anywhere under rewards
-ExampleBasic.yml - Contains examples of basic rewards, works anywhere under rewards
+ExampleAdvanced.yml - Contains examples of advanced rewards, works anywhere under rewards  
+ExampleBasic.yml - Contains examples of basic rewards, works anywhere under rewards  
 
 ### Bungee Server Files:
 
@@ -26,5 +26,5 @@ ExampleBasic.yml - Contains examples of basic rewards, works anywhere under rewa
 
 bungeeconfig.yml - Contains all bungee related configs  
 nonvotedplayerscache.json - Contains users that login for up to 5 days who have not voted. Requires AllowUnJoined set to false in bungeeconfig.yml  
-secretkey.key - Encryption key for SOCKET bungee method  (Must be copied to spigot servers if using the SOCKET method)
+secretkey.key - Encryption key for SOCKET bungee method  (Must be copied to spigot servers if using the SOCKET method)  
 votecache.json - Contains a vote cache for PLUGINMESSAGNG bungee method  
