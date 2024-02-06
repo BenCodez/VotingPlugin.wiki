@@ -9,7 +9,25 @@ If you get this message, then your good to go. If you don't set the service site
 
 If you don't, here are some things to try:
 - Verify votifier is running on an open ip/port (port is not in use, common on shared hosts), may need to contact your host for this
-- No firewall or something blocking connections outside of the network  
+- No firewall or something blocking connections outside of the network. Some Basic steps:
+```
+To disable the firewall for an additional port on your server, you will need to configure the firewall settings to allow traffic on that specific port. Here are the general steps to do this:
+
+Access your server's control panel or use a remote desktop connection to log in to your server.
+
+Navigate to the firewall settings or firewall management tool on your server.
+
+Look for the option to add a new rule or allow traffic on a specific port.
+
+Create a new rule to allow inbound or outbound traffic on the additional port that you want to disable the firewall for.
+
+Specify the protocol (TCP or UDP) and the port number that you want to allow.
+
+Save the changes and apply the new firewall rule.
+
+Please note that the exact steps to configure the firewall settings may vary depending on the operating system and the firewall management tool used on your server.
+```
+
 - Some cases deleting the RSA folder and generating new keys fixes the issues if not use an online site [here](https://www.devglan.com/online-tools/rsa-encryption-decryption) to manually generate keys if needed, just set 2048 bit  
 - Use the correct ip for votifier, this heavily depends on your setup (Most cases it's the server ip)
 
