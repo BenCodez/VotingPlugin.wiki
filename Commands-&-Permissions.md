@@ -411,9 +411,15 @@
     /av User (player) ForceFirstVoteToday
       VotingPlugin.Commands.AdminVote.ForceFirstVoteToday|VotingPlugin.Admin
       Force a firstvotetoday reward
+    /av RemoveOfflineUUIDs
+      VotingPlugin.Commands.AdminVote.RemoveOfflineUUIDs|VotingPlugin.Admin
+      Purges database of offline UUIDs, keeps online UUIDs
     /av Placeholders (player)
       VotingPlugin.Commands.AdminVote.Placeholders.Players|VotingPlugin.Admin
       See possible placeholderapi placeholders with player values
+    /av MergeDataFrom (UserStorage)
+      VotingPlugin.Commands.AdminVote.MergeDataFrom|VotingPlugin.Admin
+      Merge player totals from other storage type
     /av
       VotingPlugin.Commands.AdminVote|VotingPlugin.Admin
       Base command
@@ -535,6 +541,7 @@
     VotingPlugin.Signs.Create : Allows access to create signs
     VotingPlugin.TopVoter.Ignore : Allows you to be exempt from top voter
     VotingPlugin.NoRemind : Ignore vote reminding
+    VotingPlugin.BypassWaitUntilVoteDelay : Bypass WaitUntilVoteDelay
     VotingPlugin.Sign.Create : Permission to create sign
     VotingPlugin.Admin.GenerateServiceSite : Permission for generating votesite message
     VotingPlugin.Login.RemindVotes : Permission to allow timed reminders
