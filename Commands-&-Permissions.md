@@ -557,3 +557,4 @@
     /votingpluginbungee reloadmysql
     /votingpluginbungee voteparty force - Force a vote party
     /votingpluginbungee voteparty setvotecount (number) - Set current vote party votes
+    /votingpluginbungee multiproxystatus
