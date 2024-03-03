@@ -6,13 +6,17 @@
 - [Items](https://github.com/BenCodez/VotingPlugin/wiki/Item-Configuration)
 
 **BungeeCord/Velocity Setups:**
+- [Global Data Handling](https://github.com/BenCodez/VotingPlugin/wiki/Global-Data-Handling)  
 - [Proxy Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecord-Setups)  
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING) (Best method)  
   - [REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-REDIS) (Second best)  
   - [SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
-  - [Multi-Proxy](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)  
-- [Global Data Handling](https://github.com/BenCodez/VotingPlugin/wiki/Global-Data-Handling)  
+
+- Multi-Proxy:  
+  - [Multi-Proxy Redis](https://github.com/BenCodez/VotingPlugin/wiki/Multi%E2%80%90Proxy-REDIS)  
+  - [Multi-Proxy Sockets](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)  
+
 
 **Knowledge base:**
 - [Commands & Permissions](https://github.com/Ben12345rocks/VotingPlugin/wiki/Commands-&-Permissions)  
