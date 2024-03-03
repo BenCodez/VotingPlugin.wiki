@@ -1,4 +1,4 @@
-Experimental support for multi-proxy setups. Contact me (BenCodez) if you have trouble. This feature is working and being actively used.
+## Still relatively new feature, but is actively working
 
 Primary server/main proxy needs to be set as primary server (by enabling option). This server will handle adding totals and such and forward the vote to the other proxies.
 
