@@ -15,7 +15,7 @@
 
 - Multi-Proxy:  
   - [Multi-Proxy Redis](https://github.com/BenCodez/VotingPlugin/wiki/Multi%E2%80%90Proxy-REDIS)  
-  - [Multi-Proxy Sockets](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)  
+  - [Multi-Proxy Sockets](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Sockets)  
 
 
 **Knowledge base:**
