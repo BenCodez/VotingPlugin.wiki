@@ -12,7 +12,7 @@
   - [SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
 - [Global Data Handling](https://github.com/BenCodez/VotingPlugin/wiki/Global-Data-Handling)  
-- Multi-Proxy:  
+- [Multi-Proxy Setups](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)  
   - [Multi-Proxy Redis](https://github.com/BenCodez/VotingPlugin/wiki/Multi%E2%80%90Proxy-REDIS)  
   - [Multi-Proxy Sockets](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Sockets)  
 
