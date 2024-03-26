@@ -20,5 +20,3 @@ Domain - Service site
 * minestatus.net - minestatus.net
 * blockatlas.net - blockatlas
 * liste-serveurs.fr - Liste-Serveurs   
-
-End of list
