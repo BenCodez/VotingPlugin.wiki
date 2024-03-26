@@ -1,0 +1,17 @@
+RawData:  
+minecraft-server-list.com/MCSL  
+minecraftservers.org/MinecraftServers.org  
+best-minecraft-servers.co/best-minecraft-servers.co  
+Minecraft-MP.com/Minecraft-MP.com  
+Minecraft-Server.net/Minecraft-Server.net  
+PlanetMinecraft.com/PlanetMinecraft.com  
+topminecraftservers.org/TopMinecraftServers  
+minecraft.buzz/Minecraft.Buzz  
+servers-minecraft.net/Servers-Minecraft  
+mc-lists.org/MC-Lists  
+crafty.gg/crafty.gg  
+mc-servers.com/MC-Servers.com  
+bestservers.com/BestServers.com  
+minestatus.net/minestatus.net  
+blockatlas.net/blockatlas  
+liste-serveurs.fr/Liste-Serveurs  
