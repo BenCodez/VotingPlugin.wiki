@@ -29,6 +29,7 @@
 - [Performance Settings](https://github.com/BenCodez/VotingPlugin/wiki/Performance-Settings)  
 - [Bedrock Player Support](https://github.com/BenCodez/VotingPlugin/wiki/Bedrock-Player-Support)  
 - [Debug](https://github.com/BenCodez/VotingPlugin/wiki/Debugging)  
+- [Minecraft Server Lists](https://github.com/BenCodez/VotingPlugin/wiki/Minecraft-Server-Lists)  
 
 **Troubleshooting**
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
