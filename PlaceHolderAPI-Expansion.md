@@ -88,7 +88,7 @@
     votingplugin_top_daily_position - Get user top voter position
     votingplugin_votepartycontributedvotes - See vote party placeholders contributed
     votingplugin_milestone_numberofvotesuntil_# - Get number of votes until milestone
-    votingplugin_enoughpoints_# - Return true/false if player has said points (changing to enoughpoints in 6.12.3, unreleased)
+    votingplugin_enoughpoints_# - Return true/false if player has said points
     votingplugin_top_allvotes_# - Get user votes at position in top voter
     votingplugin_top_all_# - Get user at postion in top voter
     votingplugin_top_month_# - Get user at position in top voter
