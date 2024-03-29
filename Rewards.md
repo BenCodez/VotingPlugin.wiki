@@ -19,7 +19,7 @@ Not sure where to set rewards? [Where to set rewards](https://github.com/BenCode
     Rewards:
       # main reward
       Rewards:
-      # sub reward
+        # sub reward
 
 ### Directly define rewards (Recommended, no reward files required):
 
