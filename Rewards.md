@@ -1,8 +1,10 @@
 ### For everything that reward files can do can be seen [here](https://github.com/BenCodez/AdvancedCore/wiki/Reward-files).
 
-You can do any of the following for any rewards defined within the plugin (even for some GUI's), reward files don't need to be used, it's just part of the system to allow more complex rewards. 
+You can do any of the following for any rewards defined within the plugin (even for some GUI's), reward files don't need to be used, it's just part of the system to allow more complex rewards. You can configure advanced rewards without reward files.  
 
-You can even configure ingame with /av gui as shown in this video here: https://www.youtube.com/watch?v=EUX43nQtisU
+You can configure ingame with /av gui as shown in this video here: https://www.youtube.com/watch?v=EUX43nQtisU
+
+Not sure where to set rewards? [Where to set rewards](https://github.com/BenCodez/VotingPlugin/wiki/Where-to-set-rewards)  
 
 ### Rewards are defined usually under the Rewards Section 
 (Some other text can replace the Rewards test in some places, i.e. FirstVote, EverySiteReward, AllSites, etc):
@@ -12,6 +14,12 @@ You can even configure ingame with /av gui as shown in this video here: https://
     
     AllSites: #Specific example in SpecialRewards.yml
       # rewards
+
+    # Possible to also chain rewards
+    Rewards:
+      # main reward
+        Rewards:
+        # sub reward
 
 ### Directly define rewards (Recommended, no reward files required):
 
