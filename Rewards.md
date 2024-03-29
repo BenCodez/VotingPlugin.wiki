@@ -18,8 +18,8 @@ Not sure where to set rewards? [Where to set rewards](https://github.com/BenCode
     # Possible to also chain rewards
     Rewards:
       # main reward
-        Rewards:
-        # sub reward
+      Rewards:
+      # sub reward
 
 ### Directly define rewards (Recommended, no reward files required):
 
