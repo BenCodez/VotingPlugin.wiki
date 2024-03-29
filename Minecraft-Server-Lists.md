@@ -21,4 +21,5 @@ Domain - Service site
 * bestservers.com - BestServers.com
 * minestatus.net - minestatus.net
 * blockatlas.net - blockatlas
-* liste-serveurs.fr - Liste-Serveurs   
+* liste-serveurs.fr - Liste-Serveurs
+* best-minecraft-servers.co - Best Minecraft Servers
