@@ -1,4 +1,4 @@
-Most of these rewards can be configured in /av gui, examples for rewards are found at [ExampleBasic](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleAdvanced.yml)
+Most of these rewards can be configured in /av gui, examples for rewards are found at [ExampleBasic](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleAdvanced.yml) or [Wiki page](https://github.com/BenCodez/VotingPlugin/wiki/Reward-Examples)  
 
 Requirements:
 - Permission
