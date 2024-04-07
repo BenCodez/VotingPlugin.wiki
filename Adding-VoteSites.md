@@ -10,7 +10,7 @@ See the default [here](https://github.com/BenCodez/VotingPlugin/blob/master/Voti
   * Create ingame, /av gui (Middle click votesites)
 
 ### Configuration:
-* Define [rewards](https://github.com/BenCodez/AdvancedCore/wiki/Rewards): Anything in the example reward files can be put under Rewards
+* Define [rewards](https://github.com/BenCodez/VotingPlugin/wiki/Rewards): Anything in the example reward files can be put under Rewards, as seen [here](https://github.com/BenCodez/VotingPlugin/wiki/Reward-Examples)
 * Enable the votesite and your all good to go
 * Name - Display name
 * VoteDelay is how often you can vote, this won't prevent votes but is used for stuff like /vnext
