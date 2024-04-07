@@ -3,7 +3,7 @@
 See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/Resources/VoteSites.yml)
 
 ### Creating VoteSite:  
-  * Vote on website, will cause file to be autocreated
+  * Vote on website, will cause file to be autocreated (recommended)
     * SiteName will be the service site by default
     * Service site will also be set (No need to do that manually)
   * Create site manually, take a look at the VoteSites.yml
