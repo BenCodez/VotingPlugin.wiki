@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/m4b5bQA.png)
 
-See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master/VotingPlugin/Resources/VoteSites.yml)
+See the default [here](https://github.com/BenCodez/VotingPlugin/blob/master/VotingPlugin/Resources/VoteSites.yml)
 
 ### Creating VoteSite:  
   * Vote on website, will cause file to be autocreated (recommended)
@@ -10,7 +10,7 @@ See the default [here](https://github.com/Ben12345rocks/VotingPlugin/blob/master
   * Create ingame, /av gui (Middle click votesites)
 
 ### Configuration:
-* Define [rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Rewards): Anything in the example reward files can be put under Rewards
+* Define [rewards](https://github.com/BenCodez/AdvancedCore/wiki/Rewards): Anything in the example reward files can be put under Rewards
 * Enable the votesite and your all good to go
 * Name - Display name
 * VoteDelay is how often you can vote, this won't prevent votes but is used for stuff like /vnext
