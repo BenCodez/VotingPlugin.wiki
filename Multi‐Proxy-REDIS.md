@@ -1,6 +1,6 @@
 ## Still new, could contain bugs, requires dev builds currently
 
-Each proxy needs their own local proxy setup. PLUGINMESSAGING or REDIS recommended. If using redis please set a prefix to prevent issues.
+Each proxy needs their own local proxy setup. PLUGINMESSAGING or REDIS recommended. Use PLUGINMESSAGING for initial setup to reduce first setup pains. If using redis (on each proxy to backend servers) please set a prefix to prevent issues.
 
 Check connection status with /votingpluginbungee multiproxystatus - should see a message on each proxy
 
