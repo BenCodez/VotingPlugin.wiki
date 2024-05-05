@@ -165,6 +165,9 @@
     /av ServiceSites/Status
       VotingPlugin.Commands.AdminVote.ServiceSites|VotingPlugin.Admin
       See a list of all service sites the server got
+    /av CorrectServiceSites
+      VotingPlugin.Commands.AdminVote.CorrectServiceSites|VotingPlugin.Admin
+      Attempt to correct invalid services sites
     /av Help/? (number)
       VotingPlugin.Commands.AdminVote.Help|VotingPlugin.Admin
       See this page
