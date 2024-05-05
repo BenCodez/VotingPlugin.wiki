@@ -1,4 +1,4 @@
-## Still new, could contain bugs, requires dev builds currently
+## Still new, could contain bugs
 
 Each proxy needs their own local proxy setup. PLUGINMESSAGING or REDIS recommended. Use PLUGINMESSAGING for initial setup to reduce first setup pains. If using redis (on each proxy to backend servers) please set a prefix to prevent issues.
 
