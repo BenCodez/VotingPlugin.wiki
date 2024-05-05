@@ -57,9 +57,12 @@
     votingplugin_alltimetotal - Alltime total
     votingplugin_lastmonthtotal - Last month total
     votingplugin_disablebroadcast - Returns true/false if user has broadcast disabled
+    votingplugin_disablereminders - Returns true/false if user has reminders disabled
     votingplugin_milestonecount - User milestonecount
-    votingplugin_nextmilestone_votes_until - Get number of votes until next available milestone
+    votingplugin_milestone_numberofvotesuntil_20 - Get number of votes until milestone
+    votingplugin_milestone_numberofvotesuntil_1 - Get number of votes until milestone
     votingplugin_nextmilestone_votes_required - Get number of votes required for next available milestone
+    votingplugin_nextmilestone_votes_until - Get number of votes until next available milestone
     votingplugin_total_alltime - User total for AllTime
     votingplugin_total_monthly - User total for Monthly
     votingplugin_total_weekly - User total for Weekly
@@ -75,22 +78,36 @@
     votingplugin_bestmonthvotestreak - Best month votestreak
     votingplugin_points - User points
     votingplugin_points_format - User points
-    votingplugin_enoughpoints_# - Return true/false if player has said points
     votingplugin_canvote - Return true/false if player can vote on all sites
     votingplugin_canvotesites - Return number of votesites available
     votingplugin_next_anysite - How long until user can vote on anysite
-    VotingPlugin_Next_VOTESITE - How long until user can vote on VOTESITE
-    VotingPlugin_Last_VOTESITE - How long ago user voted on VOTESITE
-    VotingPlugin_CanVote_VOTESITE - Whether or not player can vote on VOTESITE
+    votingplugin_sitesavailable - Get number of sites available to be voted on
+    votingplugin_next_test - How long until user can vote on test
+    votingplugin_last_test - How long ago user voted on test
+    votingplugin_canvote_test - Whether or not player can vote on test
+    votingplugin_next_testskull - How long until user can vote on testskull
+    votingplugin_last_testskull - How long ago user voted on testskull
+    votingplugin_canvote_testskull - Whether or not player can vote on testskull
+    votingplugin_next_worldsite - How long until user can vote on worldSite
+    votingplugin_last_worldsite - How long ago user voted on worldSite
+    votingplugin_canvote_worldsite - Whether or not player can vote on worldSite
+    votingplugin_next_pmc - How long until user can vote on PMC
+    votingplugin_last_pmc - How long ago user voted on PMC
+    votingplugin_canvote_pmc - Whether or not player can vote on PMC
+    votingplugin_next_newtest - How long until user can vote on newtest
+    votingplugin_last_newtest - How long ago user voted on newtest
+    votingplugin_canvote_newtest - Whether or not player can vote on newtest
     votingplugin_top_all_position - Get user top voter position
+    votingplugin_enoughpoints_# - Return true/false if player has said points
     votingplugin_top_month_position - Get user top voter position
+    votingplugin_top_lastmonth_position - Get user top voter position for lastmonth
     votingplugin_top_week_position - Get user top voter position
     votingplugin_top_daily_position - Get user top voter position
     votingplugin_votepartycontributedvotes - See vote party placeholders contributed
-    votingplugin_milestone_numberofvotesuntil_# - Get number of votes until milestone
-    votingplugin_enoughpoints_# - Return true/false if player has said points
     votingplugin_top_allvotes_# - Get user votes at position in top voter
     votingplugin_top_all_# - Get user at postion in top voter
+    votingplugin_top_lastmonth_# - Get user at position in last month top voter
+    votingplugin_top_lastmonthvotes_# - Get user votes at position in last month top voter
     votingplugin_top_month_# - Get user at position in top voter
     votingplugin_top_monthvotes_# - Get user votes at position in top voter
     votingplugin_top_week_# - Get user at postion in top voter
@@ -108,9 +125,8 @@
     votingplugin_globalweeklytotal - Global weekly total
     votingplugin_globaldailytotal - Global daily total
     votingplugin_timeuntildayreset - Time until plugin time day changes
-    votingplugin_top_lastmonth_# - Get user at position in last month top voter
-    votingplugin_top_lastmonthvotes_# - Get user votes at position in last month top voter
-    votingplugin_disablereminders - Returns true/false if user has reminders disabled
+    votingplugin_timeuntilweekreset - Time until plugin time week changes
+    votingplugin_timeuntilmonthreset - Time until plugin time month changes
 
 ## 6.11.3 and below
 
