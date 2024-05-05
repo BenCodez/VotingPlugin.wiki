@@ -2,7 +2,7 @@ This list is a work in progress, but end goal is to contain all websites with th
 
 Want me to add one? Please message me (BenCodez) and I will add it, you also need to specify the service site if you do this.
 
-Dev builds only: if AdvancedServiceSiteHandling is true plugin will auto correct invalid service site settings using this list below.
+If AdvancedServiceSiteHandling is true plugin will auto correct invalid service site settings using this list below. Can also use /av correctservicesites to also correct service sites
 
 Domain - Service site
 
