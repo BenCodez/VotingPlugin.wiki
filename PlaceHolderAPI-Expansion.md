@@ -82,21 +82,10 @@
     votingplugin_canvotesites - Return number of votesites available
     votingplugin_next_anysite - How long until user can vote on anysite
     votingplugin_sitesavailable - Get number of sites available to be voted on
-    votingplugin_next_test - How long until user can vote on test
-    votingplugin_last_test - How long ago user voted on test
-    votingplugin_canvote_test - Whether or not player can vote on test
-    votingplugin_next_testskull - How long until user can vote on testskull
-    votingplugin_last_testskull - How long ago user voted on testskull
-    votingplugin_canvote_testskull - Whether or not player can vote on testskull
-    votingplugin_next_worldsite - How long until user can vote on worldSite
-    votingplugin_last_worldsite - How long ago user voted on worldSite
-    votingplugin_canvote_worldsite - Whether or not player can vote on worldSite
-    votingplugin_next_pmc - How long until user can vote on PMC
-    votingplugin_last_pmc - How long ago user voted on PMC
-    votingplugin_canvote_pmc - Whether or not player can vote on PMC
-    votingplugin_next_newtest - How long until user can vote on newtest
-    votingplugin_last_newtest - How long ago user voted on newtest
-    votingplugin_canvote_newtest - Whether or not player can vote on newtest
+    votingplugin_next_anysite - How long until user can vote on anysite
+    VotingPlugin_Next_VOTESITE - How long until user can vote on VOTESITE
+    VotingPlugin_Last_VOTESITE - How long ago user voted on VOTESITE
+    VotingPlugin_CanVote_VOTESITE - Whether or not player can vote on VOTESITE
     votingplugin_top_all_position - Get user top voter position
     votingplugin_enoughpoints_# - Return true/false if player has said points
     votingplugin_top_month_position - Get user top voter position
