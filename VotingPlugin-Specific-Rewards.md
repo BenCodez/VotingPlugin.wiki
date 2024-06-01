@@ -1,5 +1,17 @@
 ## Specific rewards for VotingPlugin (Not in AdvancedCore by default)
 
+    #Vote total requirements (Still in dev builds as of writing)
+    VoteTotal:
+      # If enabled you only need atleast the amount of votes required, otherwise it has to match
+      AtleastMode: false
+      # Value of -1 is disabled (default value)
+      Daily: -1
+      Weekly: -1
+      Monthly: -1
+      AllTime: -1
+      Points: -1
+      MilestoneCount: -1
+
     # Voting points to be given
     Points: 10
 
