@@ -141,6 +141,12 @@
     /av ResyncMilestones
       VotingPlugin.Commands.AdminVote.ResyncMilestones|VotingPlugin.Admin
       Resync Milestones to all time total
+    /av PauseRewards
+      VotingPlugin.Commands.AdminVote.PauseRewards|VotingPlugin.Admin
+      Pause rewards globally
+    /av ResumeRewards
+      VotingPlugin.Commands.AdminVote.ResumeRewards|VotingPlugin.Admin
+      Resume rewards globally
     /av ResetMilestoneCount
       VotingPlugin.Commands.AdminVote.ResetMilestoneCount|VotingPlugin.Admin
       Resets milestone count to 0
