@@ -1,6 +1,6 @@
 ## Specific rewards for VotingPlugin (Not in AdvancedCore by default)
 
-    #Vote total requirements (Still in dev builds as of writing)
+    #Vote total requirements
     VoteTotal:
       # If enabled you only need atleast the amount of votes required, otherwise it has to match
       AtleastMode: false
