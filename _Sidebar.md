@@ -30,6 +30,8 @@
 - [Bedrock Player Support](https://github.com/BenCodez/VotingPlugin/wiki/Bedrock-Player-Support)  
 - [Debug](https://github.com/BenCodez/VotingPlugin/wiki/Debugging)  
 - [Minecraft Server Lists](https://github.com/BenCodez/VotingPlugin/wiki/Minecraft-Server-Lists)  
+- [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
+- [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
 
 **Troubleshooting**
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
@@ -48,7 +50,5 @@
   - [World Example](https://github.com/BenCodez/VotingPlugin/wiki/World-Example)
 
 **More setups:**
-- [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
-- [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 - [Web Support](https://github.com/Ben12345rocks/VotingPlugin/wiki/Web-Support)  
 - [JSON Messaging](https://github.com/Ben12345rocks/AdvancedCore/wiki/Json-Messaging)  
