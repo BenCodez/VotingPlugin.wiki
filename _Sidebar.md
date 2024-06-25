@@ -32,6 +32,7 @@
 - [Minecraft Server Lists](https://github.com/BenCodez/VotingPlugin/wiki/Minecraft-Server-Lists)  
 - [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 - [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
+- [Online/Offline Mode](https://github.com/BenCodez/VotingPlugin/wiki/Online-Offline-Mode)  
 
 **Troubleshooting**
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
