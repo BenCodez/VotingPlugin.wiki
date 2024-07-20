@@ -8,6 +8,7 @@ TopVoter - Contains TopVoter info when it resets (Stores all previous informatio
 BungeeSettings.yml - Contains most important bungee settings  
 Config.yml - User storage info, formats, vote reminding  
 GUI.yml - Options to disable GUI's, configs for CHEST GUI's and BOOK GUI's  
+Shop.yml - Options for VoteShop (6.17+)
 ServerData.yml - Plugin related information such as vote party and month/week/day info for top voter (Shouldn't need to edit this file)  
 SpecialRewards.yml - Rewards for AllSites, FirstVote, Top voter rewards, voteparty, milestones, cumulative  
 Users.db - Users info when using SQLITE  
