@@ -52,6 +52,8 @@ The following item format works throughout the plugin anywhere an item is specif
             # One place to find skull textures is here: https://minecraft-heads.com/
             #SkullTexture: 'SKULLTEXTURE'
             #SkullURL: 'URL'
+            #Get texture from a player uuid
+            #SkullUUID: 'PLAYER UUID'
              
             # Hide enchants     
             #ItemFlags:
