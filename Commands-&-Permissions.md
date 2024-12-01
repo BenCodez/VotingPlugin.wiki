@@ -237,6 +237,9 @@
     /av ClearTotal
       VotingPlugin.Commands.AdminVote.ClearTotal.All|VotingPlugin.Admin
       Reset totals for all players
+    /av ResetTotal (TopVoter)
+      VotingPlugin.Commands.AdminVote.ResetTotal.All|VotingPlugin.Admin
+      Reset specific totals for all players (DAY/WEEK/MONTH)
     /av ClearOfflineVoteRewards
       VotingPlugin.Commands.AdminVote.ClearOfflineVoteRewards|VotingPlugin.Admin
       Reset offline votes/rewards
@@ -324,9 +327,6 @@
     /av Config TempExtraDebug
       VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
       Enable extra debug, effective until reload/restart
-    /av Config Update
-      VotingPlugin.Commands.AdminVote.Config.Edit|VotingPlugin.Admin
-      Force update Config.yml with new options
     /av VoteSite (sitename) SetServiceSite (string)
       VotingPlugin.Commands.AdminVote.VoteSite.Edit|VotingPlugin.Admin
       Set VoteSite SerivceSite
@@ -420,6 +420,9 @@
     /av User (player) ForceFirstVoteToday
       VotingPlugin.Commands.AdminVote.ForceFirstVoteToday|VotingPlugin.Admin
       Force a firstvotetoday reward
+    /av PurgeNoData
+      VotingPlugin.PurgeNoData
+      Purge players from database with no data and haven't been online for a number of days (Set in Config.yml)
     /av RemoveOfflineUUIDs
       VotingPlugin.Commands.AdminVote.RemoveOfflineUUIDs|VotingPlugin.Admin
       Purges database of offline UUIDs, keeps online UUIDs
@@ -465,6 +468,12 @@
     /av ClearOfflineRewards
       VotingPlugin.ClearOfflineRewards|VotingPlugin.Admin
       Clear offline rewards
+    /av ForceRunOfflineRewards
+      VotingPlugin.ForceRunOfflineRewards|VotingPlugin.Admin
+      Force run all offline rewards as if they were online for all players
+    /av ForceRunOfflineRewards (player)
+      VotingPlugin.ForceRunOfflineRewards|VotingPlugin.Admin
+      Force run all offline rewards as if they were online for a specific player
     /av GUI
       VotingPlugin.AdminGUI|VotingPlugin.Admin
       Open AdminGUI
