@@ -63,6 +63,7 @@
     votingplugin_milestone_numberofvotesuntil_1 - Get number of votes until milestone
     votingplugin_nextmilestone_votes_required - Get number of votes required for next available milestone
     votingplugin_nextmilestone_votes_until - Get number of votes until next available milestone
+    votingplugin_lastmilestone_votes_since - Get number of votes since last milestone
     votingplugin_total_alltime - User total for AllTime
     votingplugin_total_monthly - User total for Monthly
     votingplugin_total_weekly - User total for Weekly
