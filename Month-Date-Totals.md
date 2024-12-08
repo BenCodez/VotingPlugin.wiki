@@ -3,7 +3,7 @@
 
 By defaut VotingPlugin uses MonthTotal to store month totals, and has to reset that each month.
 
-Using month date totals solves a few issues with that. When enabled the format is MonthTotal-MONTH-YEAR, e.g. Month-DECEMBER-2024
+Using month date totals solves a few issues with that. When enabled the format is MonthTotal-MONTH-YEAR, e.g. Month-DECEMBER-2024. This will ensure month totals reset instantly and keep a history of month totals.
 
 MonthTotal will still stay in sync and reset as it should as if this feature is disabled, incase it gets disabled.
 
