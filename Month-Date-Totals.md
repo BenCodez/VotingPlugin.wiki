@@ -7,6 +7,8 @@ Using month date totals solves a few issues with that. When enabled the format i
 
 MonthTotal will still stay in sync and reset as it should as if this feature is disabled, incase it gets disabled.
 
+More details to come
+
 
 
     ###########################################
