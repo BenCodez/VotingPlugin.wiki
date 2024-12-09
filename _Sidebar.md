@@ -33,6 +33,7 @@
 - [PlaceHolderAPI Expansion](https://github.com/Ben12345rocks/VotingPlugin/wiki/PlaceHolderAPI-Expansion)  
 - [Signs](https://github.com/Ben12345rocks/VotingPlugin/wiki/Signs)  
 - [Online/Offline Mode](https://github.com/BenCodez/VotingPlugin/wiki/Online-Offline-Mode)  
+- [WIP MonthDateTotals](https://github.com/BenCodez/VotingPlugin/wiki/Month-Date-Totals)  
 
 **Troubleshooting**
 - [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)  
