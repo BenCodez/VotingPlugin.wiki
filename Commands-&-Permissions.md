@@ -556,7 +556,6 @@
     VotingPlugin.Mod : Allows mod commands
     VotingPlugin.Admin : Allows admincommands
     VotingPlugin.Admin.Debug : Permission to view debug info ingame
-    VotingPlugin.Signs.Create : Allows access to create signs
     VotingPlugin.TopVoter.Ignore : Allows you to be exempt from top voter
     VotingPlugin.NoRemind : Ignore vote reminding
     VotingPlugin.BypassWaitUntilVoteDelay : Bypass WaitUntilVoteDelay
