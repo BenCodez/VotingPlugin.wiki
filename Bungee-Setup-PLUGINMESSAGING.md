@@ -15,6 +15,7 @@ This setup requires VotingPlugin on proxy and every backend server you want rewa
 
 - In order to prevent exploits there are now 2 options
 - These 2 settings must match on all servers
+- Please ensure plugin messaging is working before enabling
 - PluginMessageChannel:
   - Defaults to vp:vp
   - Channel used to send messages
