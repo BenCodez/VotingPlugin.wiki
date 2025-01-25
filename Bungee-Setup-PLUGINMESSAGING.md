@@ -9,8 +9,20 @@ This setup requires VotingPlugin on proxy and every backend server you want rewa
 - If no players are online it will cache the votes to be processed later (Will store the time, so that won't be effected, shouldn't even notice anything happened)  
 - Bungeecord also handles all totals/points addition rather than spigot servers, except for ingame commands (Option for this)  
 - All servers point to the same MySQL table
-- Steps for Proxy/Spigot below:
+- Steps for Proxy/Spigot below
 
+## Prevent Exploits (Recommended if possible):
+
+- In order to prevent exploits there are now 2 options
+- These 2 settings must match on all servers
+- PluginMessageChannel:
+  - Defaults to vp:vp
+  - Channel used to send messages
+  - Recommend changing if possible
+- PluginMessageEncryption:
+  - Defaults to false
+  - When enabled secretkey.key must match on all servers (Generates when enabled)
+  - Encrypts all messaging data and prevents someone trying to force votes
 
 ### Bungee/Proxy (VotingPlugin settings, bungeeconfig.yml):
 - Votifier setup on here only (no forwarding, nuvotifier forwarding method set to none)  
