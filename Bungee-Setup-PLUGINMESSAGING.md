@@ -11,9 +11,9 @@ This setup requires VotingPlugin on proxy and every backend server you want rewa
 - All servers point to the same MySQL table
 - Steps for Proxy/Spigot below
 
-## Prevent Exploits (Recommended if possible):
+## Prevent Exploits (A bit overkill):
 
-- In order to prevent exploits there are now 2 options
+- There are now 2 options to make it harder to exploit, but it is a little overkill
 - These 2 settings must match on all servers
 - Please ensure plugin messaging is working before enabling
 - PluginMessageChannel:
