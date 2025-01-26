@@ -19,7 +19,6 @@ This setup requires VotingPlugin on proxy and every backend server you want rewa
 - PluginMessageChannel:
   - Defaults to vp:vp
   - Channel used to send messages
-  - Recommend changing if possible
 - PluginMessageEncryption:
   - Defaults to false
   - When enabled secretkey.key must match on all servers (Generates when enabled)
