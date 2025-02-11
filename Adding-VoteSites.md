@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/m4b5bQA.png)
 
-See the default [here](https://github.com/BenCodez/VotingPlugin/blob/master/VotingPlugin/Resources/VoteSites.yml)
+See the default [here](https://github.com/BenCodez/VotingPlugin/blob/master/VotingPlugin/src/main/resources/VoteSites.yml)
 
 ### Creating VoteSite:  
   * Vote on website, will cause file to be autocreated (recommended)
