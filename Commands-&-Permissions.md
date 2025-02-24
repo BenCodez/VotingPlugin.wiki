@@ -228,6 +228,9 @@
     /av Sites (sitename)
       VotingPlugin.Commands.AdminVote.Sites.Site|VotingPlugin.Admin
       View Site Info
+    /av TopPoints
+      VotingPlugin.Commands.AdminVote.TopPoints|VotingPlugin.Admin
+      Open the top points GUI
     /av UUID (player)
       VotingPlugin.Commands.AdminVote.UUID|VotingPlugin.Admin
       View UUID of player
