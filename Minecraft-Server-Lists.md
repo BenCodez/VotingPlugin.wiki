@@ -8,7 +8,6 @@ Domain - Service site
 
 * minecraft-server-list.com - MCSL
 * minecraftservers.org - MinecraftServers.org
-* best-minecraft-servers.co - best-minecraft-servers.co
 * Minecraft-MP.com - Minecraft-MP.com
 * Minecraft-Server.net - Minecraft-Server.net
 * PlanetMinecraft.com - PlanetMinecraft.com
@@ -23,3 +22,8 @@ Domain - Service site
 * blockatlas.net - blockatlas
 * liste-serveurs.fr - Liste-Serveurs
 * best-minecraft-servers.co - Best Minecraft Servers
+* minecraftbestservers.com - Minecraft Server List
+* curseforge.com - curseforge
+* minecraft.menu - Minecraft Menu
+* minecraft-serverlist.com - minecraft-serverlist-com
+* play-minecraft-servers.com - play-minecraft-servers.com
