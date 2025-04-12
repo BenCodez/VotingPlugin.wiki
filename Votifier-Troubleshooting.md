@@ -1,4 +1,12 @@
-Use a testing service such as https://mctools.org/votifier-tester or https://mcservertime.com/votifier-tester (or the actual voting website) and do a test vote. Even though it may say that it successfully sent a test vote doesn't mean it's working properly. When doing a vote you will receive a message in console similar to this:
+[VotifierPlus setup guide](https://github.com/BenCodez/VotifierPlus/wiki/Setup-guide) or any other votifier plugin like NuVotifier
+
+
+Testing sites:  
+https://mctools.org/votifier-tester   
+https://mcservertime.com/votifier-tester  
+https://votifier.bencodez.com  
+
+Use a testing service such as above or the actual voting website and do a test vote. Even though it may say that it successfully sent a test vote doesn't mean it's working properly. When doing a vote you will receive a message in console similar to this (If you get this it generally means votifier is working):
 
 `[19:01:21] [Votifier I/O/INFO]: [VotifierPlus] Debug: Received vote record -> Vote (from:SERVICESITEHERE username:BenCodez address:Address timeStamp:TestVote)`  
 `[19:01:21] [Server thread/INFO]: [VotingPlugin] Received a vote from service site 'SERVICESITEHERE' by player 'BenCodez'!`
