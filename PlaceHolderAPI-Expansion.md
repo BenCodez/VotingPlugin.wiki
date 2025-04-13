@@ -83,6 +83,7 @@
     votingplugin_canvotesites - Return number of votesites available
     votingplugin_next_anysite - How long until user can vote on anysite
     votingplugin_sitesavailable - Get number of sites available to be voted on
+    votingplugin_sitesavailabletotal - Get total number of sites available to be voted on
     votingplugin_next_anysite - How long until user can vote on anysite
     VotingPlugin_Next_VOTESITE - How long until user can vote on VOTESITE
     VotingPlugin_Last_VOTESITE - How long ago user voted on VOTESITE
@@ -95,14 +96,14 @@
     votingplugin_top_daily_position - Get user top voter position
     votingplugin_votepartycontributedvotes - See vote party placeholders contributed
     votingplugin_top_allvotes_# - Get user votes at position in top voter
-    votingplugin_top_all_# - Get user at postion in top voter
+    votingplugin_top_all_# - Get username at postion in top voter
     votingplugin_top_lastmonth_# - Get user at position in last month top voter
     votingplugin_top_lastmonthvotes_# - Get user votes at position in last month top voter
-    votingplugin_top_month_# - Get user at position in top voter
+    votingplugin_top_month_# - Get username at position in top voter
     votingplugin_top_monthvotes_# - Get user votes at position in top voter
-    votingplugin_top_week_# - Get user at postion in top voter
+    votingplugin_top_week_# - Get username at postion in top voter
     votingplugin_top_weekvotes_# - Get user votes at position in top voter
-    votingplugin_top_daily_# - Get user at postion in top voter
+    votingplugin_top_daily_# - Get username at postion in top voter
     votingplugin_top_dailyvotes_# - Get user votes at position in top voter
     votingplugin_votepartyvotescurrent - Current amount of voteparty votes
     votingplugin_votepartyvotesneeded - Voteparty votes needed
