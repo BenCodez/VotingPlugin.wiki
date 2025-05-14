@@ -3,6 +3,7 @@
 3. [Create/Setup VoteSites](https://github.com/BenCodez/VotingPlugin/wiki/Adding-VoteSites) (Multiple methods):  
     * (Easiest) Vote on website, will cause a site to be auto-generated (enabled by default) with the correct service site  
        * votifier must be setup properly for this to work
+    * Use [VotingPluginEditor](https://github.com/BenCodez/VotingPluginEditor)
     * Create ingame, /av gui (Middle click votesites and enter name, then enter values)
     * Add manually to VoteSites.yml, just  (See the examples in the file)
 
