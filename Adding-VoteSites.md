@@ -6,6 +6,7 @@ See the default [here](https://github.com/BenCodez/VotingPlugin/blob/master/Voti
   * Vote on website, will cause file to be autocreated (recommended)
     * SiteName will be the service site by default
     * Service site will also be set (No need to do that manually)
+  * Use [VotingPluginEditor](https://github.com/BenCodez/VotingPluginEditor)
   * Create site manually, take a look at the VoteSites.yml
   * Create ingame, /av gui (Middle click votesites)
 
