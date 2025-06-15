@@ -61,6 +61,9 @@ The following item format works throughout the plugin anywhere an item is specif
             
             # CustomModelData nbt tag
             #CustomModelData: 100
+
+            # Item models, 1.21.5+ only
+            #ItemModel: "custom:modelname"
               
             # Set power of firework
             #Power: 1
