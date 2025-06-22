@@ -9,6 +9,7 @@
 - [Proxy Setups](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungeecord-Setups)  
   - [PLUGINMESSAGING](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING) (Best method)  
   - [REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-REDIS) (Second best)  
+  - [MQTT](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-MQTT)  
   - [SOCKETS](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
   - [MYSQL](https://github.com/Ben12345rocks/VotingPlugin/wiki/Bungee-Setup-MYSQL)  
 - [Global Data Handling](https://github.com/BenCodez/VotingPlugin/wiki/Global-Data-Handling)  
