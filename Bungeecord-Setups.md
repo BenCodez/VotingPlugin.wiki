@@ -12,6 +12,12 @@
 - Global/per server rewards
 - Proxy server has votifier only
 
+### [BungeeMethod MQTT](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-MQTT)
+- Similar to PLUGINMESSAGING
+- Minor configuration
+- Global/per server rewards
+- Proxy server has votifier only
+
 ### [BungeeMethod SOCKETS](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-SOCKETS)  
 - Hardest method (Would try PLUGINMESSAGING first)
 - Global/per server reward
@@ -19,12 +25,7 @@
 - Last resort method generally
 
 ### [BungeeMethod MYSQL](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-MYSQL)
-- Running on bungeecoord not required, but recommended to avoid reward delays (2-3 minutes at most)
-- Uses MYSQL database to transfer votes between servers (With votingplugin on bungee telling other servers to check for votes, rather than waiting for background task)
-- Can also broadcast cross server
-- Only 1 reward per network only
-- Pretty easy to setup
-- Votifier going to one spigot server only
+- NOT RECOMMENDED AT THIS TIME
 
 ### [Multi-Proxy](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)
 - Use PLUGINMESSAGING or REDIS with multiple proxies
