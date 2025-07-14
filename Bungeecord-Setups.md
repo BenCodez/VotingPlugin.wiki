@@ -26,6 +26,7 @@
 
 ### [BungeeMethod MYSQL](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-MYSQL)
 - NOT RECOMMENDED AT THIS TIME
+- Changed in recent dev builds, but use other methods if possible first
 
 ### [Multi-Proxy](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Setup)
 - Use PLUGINMESSAGING or REDIS with multiple proxies
