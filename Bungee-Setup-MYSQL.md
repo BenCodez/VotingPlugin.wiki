@@ -1,4 +1,4 @@
-# This method has changed in recent dev builds
+# This method has changed in recent dev builds, still a WIP
 
 This setup requires VotingPlugin on proxy and every backend server you want rewards/voting info on. Votifier must only be on proxy. Requires mysql. See below for settings and troubleshooting steps.
 
@@ -7,6 +7,7 @@ This setup requires VotingPlugin on proxy and every backend server you want rewa
 - VotingPlugin on every server you want rewards on (including proxy server)  
 - Bungeecord also handles all totals/points addition rather than spigot servers, except for ingame commands (Option for this)  
 - All servers point to the same MySQL table
+- This will create a table called VotingPlugin_message_queue for sending messages
 - Steps for Proxy/Spigot below:
 
 ### Bungee/Proxy (VotingPlugin settings, bungeeconfig.yml):
