@@ -27,3 +27,8 @@
       Style: 'SOLID'
       # Delay until bar goes away (in ticks)
       Delay: 30
+
+    DiscordSRV:
+      Enabled: true
+      Message: MESSAGE HERE
+      ChannelID: CHANNELID
