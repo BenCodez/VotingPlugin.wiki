@@ -45,6 +45,9 @@ The following item format works throughout the plugin anywhere an item is specif
 
             # Set glowing effect on item (enchanted item effect)
             Glow: false
+            
+            # Hide item tool tip
+            #HideToolTip: false
               
             # Skull options
             # Use material PLAYER_HEAD and %player% for player skulls
