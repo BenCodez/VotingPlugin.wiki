@@ -27,3 +27,4 @@ Domain - Service site
 * minecraft.menu - Minecraft Menu
 * minecraft-serverlist.com - minecraft-serverlist-com
 * play-minecraft-servers.com - play-minecraft-servers.com
+* minecraftservers.blog - minecraftservers.blog
