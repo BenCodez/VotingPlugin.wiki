@@ -1,3 +1,5 @@
+## New updated wiki available here https://wiki.bencodez.com/en/VotingPlugin/Proxy-Setups
+
 ## Running on bungeecord:
 ### [BungeeMethod PLUGINMESSAGING](https://github.com/BenCodez/VotingPlugin/wiki/Bungee-Setup-PLUGINMESSAGING)  
 - This is the best and easiest method currently
