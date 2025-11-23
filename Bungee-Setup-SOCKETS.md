@@ -1,62 +1,60 @@
-## VotingPlugin on each spigot server + Bungee (No votifier forwarding, most complicated, try PLUGINMESSAING first):
-### Important information:
-  - Ports available for sockets and ability for servers to communicate with each other
-  - Same encryption file on all servers (VotingPlugin/secretkey.key) 
-  - Socket servers setup (in configs), bungee and spigot servers with the other server information on each server (Similar to votifier forwarding)
-  - Test with /votingpluginbungee vote (player) (site) - If this doesn't work then it is not setup correctly
-  - Global broadcasts: enable in bungee and/or spigot servers configs
-  - BungeeMethod: SOCKETS set on each server (is by default)
+> Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers
 
-### On Bungee:
-  - NuVotifier
-  - VotingPlugin:
-    - MySQL same as other servers
-    - Socket servers setup (Bungee server and relevant spigot servers)
-    - Option to give reward on each server or all of them
-  - bungeeconfig.yml settings (add these):
+> All servers use the same mysql table
 
-        # Server to send vote to if player is offline
-        FallBackServer: factions
+> Running on velocity requires a mysql driver to be installed, one available as a plugin here if needed http://bencodez.com/job/MySQLDriver/
 
-        # Bungee communication, Add this to each spigot server
-        # For socket method
-        BungeeServer:
-          Host: '127.0.0.1'
-          Port: 1297
-          
-        # Bungee communication, add each spigot server here
-        # For socket method
-        SpigotServers:
-          lobby:
-            Host: '127.0.0.1'
-            Port: 1298
-          factions:
-            Host: '127.0.0.1'
-            Port: 1999
-    
-  
-### On each spigot server:
-  - No votifier
-  - VotingPlugin:
-    - MySQL same as other servers
-    - usebungeecord: true
-    - Socket server setup (Add info to bungee and vise versa)
-    - Setup votesites on each server (Needs to be the same names)
-  - BungeeSettings.yml settings (add these):
+> Requires ability for servers to communicate via sockets, which isn't always possible (Requires a open port for each server)
 
-        # Bungee communication, add bungee host/port here
-        # For socket method
-        BungeeServer:
-          Host: '127.0.0.1'
-          Port: 1297
-          
-        # Bungee communication, add this to bungee server
-        # For socket method
-        SpigotServer:
-          Host: '127.0.0.1'
-          Port: 1298
 
-### Troubleshooting:
+
+
+# Method SOCKETS
+- Uses sockets to communicate between servers
+- Requires a port for each server (similar to votifier)
+
+
+## Required Settings
+### Proxy (bungeeconfig.yml):
+- `BungeeMethod: SOCKETS`
+- MySQL database information
+- Set host/port (Use 0.0.0.0 for the ip if unsure)
+- specify all servers socket info
+
+### Backend Servers:
+BungeeSettings.yml:
+- `BungeeMethod: SOCKETS`
+- `UseBungeecord: true`
+- 'Server: SERVERNAMEHERE` (Set server name on each server, matching names from proxy server)
+- Set host/port - each server needs a different port (Use 0.0.0.0 for the ip if unsure)
+- Specify proxy socket info
+
+Config.yml:
+- MySQL database information
+- `AllowUnjoined: true` (Proxy handles this)
+
+---
+
+See default config files for every setting, as this is very customizable. 
+
+If you want one reward per vote across the entire network then disable SendVotesToAllServers
+
+
+## Troubleshooting:
+Testing communication:
 - Check status & working condition with /votingpluginbungee status
-- Run bungee test vote with /votingplguinbungee vote (player) (site)
-- If still not working restart all servers and verify everything is set correctly
+- See console for results
+
+Test voting:
+- Run bungee test vote with /votingpluginbungee vote (player) (site)
+
+Double/Extra Rewards:
+- Ensure server names in BungeeSettings.yml differ and match names in proxy server
+- NuVotifier forwarding method set to none (And no votifier plugins on spigot servers)
+
+Not working:
+- Restart all servers
+- Ensure required settings are set
+- Ensure ports are open and servers can reach eachother
+- Test communication and run test votes (if that works check votiifer)
+
