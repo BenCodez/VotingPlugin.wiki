@@ -1,5 +1,12 @@
-## Currently 2 options available for multi-proxy setups:
+> Setup each proxy as it's own proxy network for VotingPlugin before setting multi-proxy up, each proxy can use a different proxy method
 
-[Multi-Proxy SOCKETS](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Sockets)  
+> Note if using REDIS (Not for multi-proxy method) you will need to set a different redis prefix for each proxy network (This is so that all proxies can use REDIS at the same time without issue)
 
-[Multi-Proxy REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Multi%E2%80%90Proxy-REDIS)  
+> Check connection status with /votingpluginbungee multiproxystatus - should see a message on each proxy in console
+
+
+
+## 2 Methods available:
+- [REDIS](/VotingPlugin/Multi‐Proxy-REDIS) (Recommeneded)
+- [Sockets](/VotingPlugin/Multi-Proxy-Sockets)
+
