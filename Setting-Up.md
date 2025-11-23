@@ -21,7 +21,7 @@ If you run a network, you’ll still need to configure VotingPlugin on **each** 
 Choose one of the available proxy setup methods here:  
 👉 [Proxy Setups](https://wiki.bencodez.com/en/VotingPlugin/Proxy-Setups)
 
-Make sure your chosen method (**PLUGINMESSAGING**, **SOCKET**, or **MYSQL**) is consistent across all connected servers.
+Make sure your chosen method (**PLUGINMESSAGING**, **SOCKET**, **MQTT**, **REDIS**, or **MYSQL**) is consistent across all connected servers.
 
 ---
 
