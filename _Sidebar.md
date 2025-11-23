@@ -1,4 +1,4 @@
-### [New wiki](https://wiki.bencodez.com)
+## [New wiki](https://wiki.bencodez.com)
 
 
 [Home](https://github.com/BenCodez/VotingPlugin/wiki)  
