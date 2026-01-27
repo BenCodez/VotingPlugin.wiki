@@ -1,11 +1,4 @@
 ---
-title: Proxy method SOCKETS
-description: Details of SOCKETS setup
-published: true
-date: 2025-08-31T00:22:50.356Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-31T00:22:49.805Z
 ---
 
 > Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers

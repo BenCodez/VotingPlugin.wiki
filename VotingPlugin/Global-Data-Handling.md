@@ -1,11 +1,4 @@
 ---
-title: Global Data Handling
-description: Sync time changes between multiple servers
-published: true
-date: 2025-11-06T02:31:25.255Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:11.336Z
 ---
 
 # Global Data Handling (Work in Progress)

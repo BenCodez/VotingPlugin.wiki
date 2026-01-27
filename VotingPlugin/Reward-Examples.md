@@ -1,11 +1,4 @@
 ---
-title: Reward-Examples
-description: 
-published: true
-date: 2025-08-30T22:18:21.944Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:21.108Z
 ---
 
 The following is from ExampleBasic and ExampleAdvanced reward files.

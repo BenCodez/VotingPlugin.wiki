@@ -1,11 +1,4 @@
 ---
-title: Proxy method MYSQL
-description: Details of MYSQL setup
-published: true
-date: 2026-01-24T17:37:32.925Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-31T00:27:03.022Z
 ---
 
 > Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers

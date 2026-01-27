@@ -1,11 +1,4 @@
 ---
-title: PlaceHolderAPI placeholders
-description: 
-published: true
-date: 2025-11-07T02:34:23.168Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:20.126Z
 ---
 
 # 🧩 PlaceholderAPI Support

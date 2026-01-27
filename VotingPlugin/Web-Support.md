@@ -1,11 +1,4 @@
 ---
-title: Web Support
-description: 
-published: true
-date: 2025-11-07T02:35:01.516Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:31.670Z
 ---
 
 ## 🌐 Displaying Votes Online (MySQL Required)

@@ -1,11 +1,4 @@
 ---
-title: FAQ
-description: 
-published: true
-date: 2025-11-07T02:39:25.597Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:10.405Z
 ---
 
 # ❓ VotingPlugin — Quick FAQ

@@ -1,11 +1,4 @@
 ---
-title: Vote Reminders
-description: 
-published: true
-date: 2026-01-19T01:56:35.139Z
-tags: 
-editor: markdown
-dateCreated: 2026-01-19T01:56:35.139Z
 ---
 
 # Vote Reminders (New System)

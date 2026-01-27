@@ -1,11 +1,4 @@
 ---
-title: Multi Proxy Sockets
-description: 
-published: true
-date: 2025-09-01T15:47:18.586Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:16.369Z
 ---
 
 > Each proxy needs a open port for communication

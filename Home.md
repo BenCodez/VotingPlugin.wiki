@@ -1,11 +1,4 @@
 ---
-title: Welcome
-description: 
-published: true
-date: 2026-01-10T22:45:21.544Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:20:27.063Z
 ---
 
 Welcome

@@ -1,11 +1,4 @@
 ---
-title: Proxy method PLUGINMESSAGING
-description: Details of PLUGINMESSAGING setup
-published: true
-date: 2025-08-31T00:11:00.080Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:00.302Z
 ---
 
 > Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers

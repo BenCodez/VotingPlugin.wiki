@@ -1,11 +1,4 @@
 ---
-title: Multi Proxy REDIS
-description: 
-published: true
-date: 2025-09-01T15:48:09.971Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:17.279Z
 ---
 
 > Setup each proxy as it's own proxy network for VotingPlugin before setting multi-proxy up, each proxy can use a different proxy method

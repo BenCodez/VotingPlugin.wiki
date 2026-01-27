@@ -1,11 +1,4 @@
 ---
-title: VoteMilestones
-description: 
-published: true
-date: 2026-01-26T02:35:50.692Z
-tags: 
-editor: markdown
-dateCreated: 2026-01-26T02:35:50.692Z
 ---
 
 # VoteMilestones

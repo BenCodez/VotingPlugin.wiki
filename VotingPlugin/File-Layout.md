@@ -1,11 +1,4 @@
 ---
-title: File Layout
-description: 
-published: true
-date: 2025-11-06T02:41:24.539Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:09.653Z
 ---
 
 > 📁 **Default configurations are available here:**  

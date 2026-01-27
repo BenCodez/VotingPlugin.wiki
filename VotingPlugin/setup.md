@@ -1,11 +1,4 @@
 ---
-title: Setup
-description: 
-published: true
-date: 2025-11-23T20:05:39.646Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-31T03:20:39.536Z
 ---
 
 # Setup VotingPlugin

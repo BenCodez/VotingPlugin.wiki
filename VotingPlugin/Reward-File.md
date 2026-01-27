@@ -1,11 +1,4 @@
 ---
-title: Reward-File
-description: 
-published: true
-date: 2025-08-30T22:18:22.666Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:22.178Z
 ---
 
 ![](http://i.imgur.com/hKOAj4Z.png)

@@ -1,11 +1,4 @@
 ---
-title: Vote Reminding
-description: 
-published: true
-date: 2025-11-07T02:27:40.177Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:29.070Z
 ---
 
 # 🗳️ Vote Reminding

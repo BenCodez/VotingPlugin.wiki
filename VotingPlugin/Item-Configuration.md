@@ -1,11 +1,4 @@
 ---
-title: Item Configuration
-description: 
-published: true
-date: 2025-08-31T03:31:39.538Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:13.003Z
 ---
 
 The following item format works throughout the plugin anywhere an item is specified. 

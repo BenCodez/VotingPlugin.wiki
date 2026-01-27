@@ -1,11 +1,4 @@
 ---
-title: Special Rewards
-description: 
-published: true
-date: 2025-09-01T02:58:27.182Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:26.142Z
 ---
 
 In addition to the standard rewards for each site, you can also specify a reward for:

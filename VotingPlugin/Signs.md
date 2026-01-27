@@ -1,11 +1,4 @@
 ---
-title: Signs
-description: 
-published: true
-date: 2025-11-23T19:44:30.085Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:25.397Z
 ---
 
 ## ⭐ Vote Signs / Leaderboard Signs

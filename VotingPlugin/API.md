@@ -1,11 +1,4 @@
 ---
-title: API
-description: 
-published: true
-date: 2025-11-23T19:39:23.432Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:17:53.911Z
 ---
 
 # 🧩 VotingPlugin Developer API

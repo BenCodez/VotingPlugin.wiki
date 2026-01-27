@@ -1,11 +1,4 @@
 ---
-title: VotingPlugin Specific Rewards
-description: 
-published: true
-date: 2025-09-01T02:59:08.144Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:30.743Z
 ---
 
 ## Specific rewards for VotingPlugin (Not in AdvancedCore by default)

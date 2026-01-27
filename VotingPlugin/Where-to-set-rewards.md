@@ -1,11 +1,4 @@
 ---
-title: Where to set rewards
-description: 
-published: true
-date: 2025-11-06T02:44:14.351Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:32.400Z
 ---
 
 # Rewards Overview

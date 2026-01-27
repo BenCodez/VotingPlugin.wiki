@@ -1,11 +1,4 @@
 ---
-title: World Example
-description: 
-published: true
-date: 2025-09-01T03:00:50.117Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:33.123Z
 ---
 
 You can restrict any rewards to within certain worlds

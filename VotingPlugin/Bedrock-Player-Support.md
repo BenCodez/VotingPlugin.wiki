@@ -1,11 +1,4 @@
 ---
-title: Bedrock Player Support
-description: 
-published: true
-date: 2025-08-31T03:33:53.924Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:17:57.836Z
 ---
 
 > Bedrock support generally works most of the time, if you have trouble please contact BenCodez

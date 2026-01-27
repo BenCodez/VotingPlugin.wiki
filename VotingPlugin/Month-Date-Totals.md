@@ -1,11 +1,4 @@
 ---
-title: Month Date Totals
-description: 
-published: true
-date: 2025-11-07T02:19:25.651Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:14.680Z
 ---
 
 # 📅 Month Date Totals

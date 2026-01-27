@@ -1,11 +1,4 @@
 ---
-title: Proxy method MQTT
-description: Details of MQTT setup
-published: true
-date: 2025-08-31T00:18:41.870Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-31T00:18:41.324Z
 ---
 
 > Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers

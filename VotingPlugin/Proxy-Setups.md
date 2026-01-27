@@ -1,11 +1,4 @@
 ---
-title: Proxy-Setups
-description: Details of proxy setups
-published: true
-date: 2025-11-06T02:26:59.944Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:02.764Z
 ---
 
 > ⚙️ **Running on Velocity**

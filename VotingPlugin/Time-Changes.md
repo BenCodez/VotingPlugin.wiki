@@ -1,11 +1,4 @@
 ---
-title: Time Changes
-description: 
-published: true
-date: 2025-11-10T01:11:56.600Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:26.884Z
 ---
 
 # ⏰ Time Change Handling

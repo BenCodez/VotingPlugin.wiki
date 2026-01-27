@@ -1,11 +1,4 @@
 ---
-title: VotingPlugin
-description: 
-published: true
-date: 2025-11-07T01:46:59.760Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-31T02:55:49.572Z
 ---
 
 # VotingPlugin — Overview

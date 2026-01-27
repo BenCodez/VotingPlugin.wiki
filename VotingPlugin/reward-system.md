@@ -1,11 +1,4 @@
 ---
-title: Reward System
-description: 
-published: true
-date: 2025-11-07T01:57:39.522Z
-tags: 
-editor: markdown
-dateCreated: 2025-09-02T01:43:37.375Z
 ---
 
 # VotingPlugin Reward System

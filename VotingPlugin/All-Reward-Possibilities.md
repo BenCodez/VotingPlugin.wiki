@@ -1,11 +1,4 @@
 ---
-title: All Reward Possibilities
-description: 
-published: true
-date: 2025-11-07T02:15:45.341Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:17:56.051Z
 ---
 
 # 🎁 VotingPlugin Reward System — Complete Reference

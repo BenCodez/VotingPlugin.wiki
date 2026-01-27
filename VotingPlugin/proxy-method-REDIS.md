@@ -1,11 +1,4 @@
 ---
-title: Proxy method REDIS
-description: Details of REDIS setup
-published: true
-date: 2025-08-31T00:16:25.441Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-31T00:16:24.909Z
 ---
 
 > Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers

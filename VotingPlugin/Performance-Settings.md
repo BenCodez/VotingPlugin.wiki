@@ -1,11 +1,4 @@
 ---
-title: Performance Settings
-description: 
-published: true
-date: 2025-11-07T02:04:13.072Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:19.128Z
 ---
 
 # ⚙️ VotingPlugin Performance & Optimization Guide

@@ -1,11 +1,4 @@
 ---
-title: Commands & Permissions
-description: 
-published: true
-date: 2025-08-31T03:29:15.212Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:03.502Z
 ---
 
 ## Commands and Permissions (From /av perms, use /av perms (player) to see what the specific player has):

@@ -1,11 +1,4 @@
 ---
-title: Rewards
-description: 
-published: true
-date: 2025-08-30T22:18:23.670Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:22.882Z
 ---
 
 ### For everything that reward files can do can be seen [here](https://github.com/BenCodez/AdvancedCore/wiki/Reward-files).

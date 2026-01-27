@@ -1,11 +1,4 @@
 ---
-title: Minecraft Server Lists
-description: 
-published: true
-date: 2025-10-26T01:06:28.481Z
-tags: 
-editor: markdown
-dateCreated: 2025-08-30T22:18:13.937Z
 ---
 
 This list is a work in progress, but end goal is to contain all websites with their service sites to help simplify setting up.
