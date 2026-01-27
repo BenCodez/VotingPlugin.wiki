@@ -1,6 +1,7 @@
 [New wiki](https://wiki.bencodez.com)
 
 - [Home](https://github.com/BenCodez/VotingPlugin/wiki/Home)
+- [Overview](https://github.com/BenCodez/VotingPlugin/wiki/VotingPlugin)
 
 ## Setup / Configuration
 - [Setup](https://github.com/BenCodez/VotingPlugin/wiki/setup)
@@ -56,4 +57,3 @@
 
 ## Misc
 - [Web Support](https://github.com/BenCodez/VotingPlugin/wiki/Web-Support)
-- [VotingPlugin](https://github.com/BenCodez/VotingPlugin/wiki/VotingPlugin)
