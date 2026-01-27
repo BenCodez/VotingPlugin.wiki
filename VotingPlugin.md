@@ -1,12 +1,3 @@
----
----
-
-# VotingPlugin — Overview
-
-VotingPlugin is a highly configurable Minecraft voting and rewards system designed for **Spigot/Paper** servers, with optional **BungeeCord/Velocity** proxy support.  
-It focuses on **reliability, flexibility, and performance**, handling high vote volumes with ease.
-
----
 
 ## Highlights
 - **Stable & Reliable** – Handles offline players, delayed callbacks, and high vote loads.

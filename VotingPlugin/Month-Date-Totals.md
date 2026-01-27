@@ -1,26 +1,3 @@
----
----
-
-# 📅 Month Date Totals
-
-## 🧪 Feature Overview
-
-This feature is **still a WIP**, but is considered **stable for general use**.
-
-By default, **VotingPlugin** stores monthly totals under the key `MonthTotal`, which resets automatically each month.  
-However, this default system doesn’t preserve previous months’ totals after a reset.
-
-The **Month Date Totals** system introduces a new format:  
-**`MonthTotal-MONTH-YEAR`**, for example:  
-`MonthTotal-DECEMBER-2024`
-
-This allows VotingPlugin to:
-
-- ✅ Automatically reset monthly totals instantly on the first of each month  
-- 📊 Keep a full history of past months’ totals (viewable anytime)  
-- 🔄 Keep the standard `MonthTotal` value in sync for legacy features  
-
----
 
 ## 📘 Example Behavior
 

@@ -1,37 +1,3 @@
----
----
-
-> Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers
-
-> All servers use the same mysql table
-
-> Running on velocity requires a mysql driver to be installed, one available as a plugin here if needed http://bencodez.com/job/MySQLDriver/
-
-
-
-# Method REDIS
-- Uses REDIS to communicate between servers
-- The most reliable method currently for large networks 
-
-
-## Required Settings
-### Proxy (bungeeconfig.yml):
-- `BungeeMethod: REDIS`
-- MySQL database information
-- Input REDIS info
-
-### Backend Servers:
-BungeeSettings.yml:
-- `BungeeMethod: REDIS`
-- `UseBungeecord: true`
-- 'Server: SERVERNAMEHERE` (Set server name on each server, matching names from proxy server)
-- Input REDIS info
-
-Config.yml:
-- MySQL database information
-- `AllowUnjoined: true` (Proxy handles this)
-
----
 
 See default config files for every setting, as this is very customizable. 
 

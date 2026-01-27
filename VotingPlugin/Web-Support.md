@@ -1,13 +1,3 @@
----
----
-
-## 🌐 Displaying Votes Online (MySQL Required)
-
-If you want to **show vote statistics on your website**, you can use external web integrations that connect directly to your **VotingPlugin MySQL database**.
-
-> ⚠️ These are **third-party resources** — they are not created or maintained by the VotingPlugin author, but are widely used and compatible.
-
----
 
 ### 🧱 Available Web Integrations
 

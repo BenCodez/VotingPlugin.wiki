@@ -1,16 +1,3 @@
----
----
-
-# 🧩 VotingPlugin Developer API
-
-Want to hook into VotingPlugin for your own plugin or addon?  
-This guide provides an overview of the public API, available events, and examples for extending or integrating with VotingPlugin.
-
-**JavaDocs**  
-- VotingPlugin: https://bencodez.github.io/VotingPlugin/  
-- AdvancedCore: https://bencodez.github.io/AdvancedCore/
-
----
 
 ## ⚙️ Getting Started with the API
 

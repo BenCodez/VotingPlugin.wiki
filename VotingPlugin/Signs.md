@@ -1,11 +1,3 @@
----
----
-
-## ⭐ Vote Signs / Leaderboard Signs
-
-This page explains how to create **VotingPlugin leaderboard signs**, place heads, set skulls, and configure the 3×3 update area.
-
----
 
 ## 🪧 Adding a Sign  
 ![Adding a sign](http://i.imgur.com/w2PRmQv.png)

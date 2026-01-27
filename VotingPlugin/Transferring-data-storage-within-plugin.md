@@ -1,12 +1,3 @@
----
----
-
-# 💾 Data Storage Options
-
-VotingPlugin supports multiple data storage systems for player votes, totals, and statistics.  
-You can freely switch between them using built-in conversion commands.
-
----
 
 ## 📦 Available Storage Types
 

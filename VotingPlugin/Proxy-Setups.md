@@ -1,24 +1,3 @@
----
----
-
-> ⚙️ **Running on Velocity**
->
-> Velocity requires a MySQL driver to be installed.  
-> You can download a prebuilt plugin here if needed:  
-> 🔗 [MySQLDriver (Jenkins)](http://bencodez.com/job/MySQLDriver/)
-
-> 💾 **Database Requirement**
->
-> All proxy methods require **MySQL**, with every server — including the proxy — pointing to the **same database**.  
-> The **proxy** manages vote forwarding, user vote totals, and synchronization between servers.  
-> Backend servers handle all **rewards, milestones, and streaks** locally.
-
-> 📨 **Votifier Configuration**
->
-> **Votifier** (or **VotifierPlus/NuVotifier**) only needs to run on the **proxy**.  
-> VotingPlugin automatically handles forwarding votes to backend servers.
-
----
 
 # Proxy Methods
 

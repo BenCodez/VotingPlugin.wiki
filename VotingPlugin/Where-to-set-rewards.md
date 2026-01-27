@@ -1,11 +1,3 @@
----
----
-
-# Rewards Overview
-
-> 🧭 **Quick reference guide** to where rewards are defined throughout VotingPlugin.
-
----
 
 ## 🗳️ VoteSites.yml
 

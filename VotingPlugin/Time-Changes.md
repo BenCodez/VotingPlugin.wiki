@@ -1,11 +1,3 @@
----
----
-
-# ⏰ Time Change Handling
-
-VotingPlugin uses **Java’s LocalDateTime** with **ZoneId.of()** to handle time-based features — like daily, weekly, and monthly resets.
-
----
 
 ## ⚙️ Configuration Options
 

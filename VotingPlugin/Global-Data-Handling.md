@@ -1,14 +1,3 @@
----
----
-
-# Global Data Handling (Work in Progress)
-
-> ⚠️ **Work in Progress Feature**
->
-> This feature is still being developed, but is stable.  
-> Contact **BenCodez** if you encounter any problems or unexpected behavior.
-
----
 
 ## Overview
 

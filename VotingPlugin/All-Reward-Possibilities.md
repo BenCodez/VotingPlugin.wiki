@@ -1,15 +1,3 @@
----
----
-
-# 🎁 VotingPlugin Reward System — Complete Reference
-
-Most reward types and logic can be configured easily through `/av gui`.  
-For manual editing, examples are provided here:  
-- [ExampleBasic.yml](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/src/main/resources/Rewards/ExampleBasic.yml)  
-- [ExampleAdvanced.yml](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/src/main/resources/Rewards/ExampleAdvanced.yml)  
-- [Reward Examples (Wiki)](https://wiki.bencodez.com/en/VotingPlugin/Reward-Examples)
-
----
 
 ## ⚙️ Reward Requirements
 

@@ -1,12 +1,3 @@
----
----
-
-# ⚙️ VotingPlugin Performance & Optimization Guide
-
-This page provides a **brief overview of configuration options** in VotingPlugin that can help **improve performance**, reduce background processing, and fine-tune MySQL load handling.  
-*(This page is still a work in progress — more sections will be added soon.)*
-
----
 
 ## 🗄️ MySQL Settings
 
