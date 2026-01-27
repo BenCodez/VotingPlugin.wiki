@@ -1,8 +1,19 @@
-## New wiki that is a work in progress: https://wiki.bencodez.com
+---
+title: Welcome
+description: 
+published: true
+date: 2026-01-10T22:45:21.544Z
+tags: 
+editor: markdown
+dateCreated: 2025-08-30T22:20:27.063Z
+---
 
+Welcome
 
-### Welcome to the VotingPlugin wiki!  
-### Use the sidebar to navigate!  
-### Spigot Page:  https://www.spigotmc.org/resources/votingplugin.15358/
+This wiki is still a WIP in progress.
 
-###  Think I can add a wiki page? Let me know.
+You can request changes on github https://github.com/BenCodez/Wiki
+
+Backup site is also available at https://wiki-backup.bencodez.com (Auto redirected if this page goes down)
+
+[VotingPlugin](/VotingPlugin)

@@ -1,3 +1,13 @@
+---
+title: Sidebar
+description: sidebar for github wiki
+published: true
+date: 2026-01-27T00:14:29.606Z
+tags: 
+editor: markdown
+dateCreated: 2026-01-27T00:14:29.606Z
+---
+
 [New wiki](https://wiki.bencodez.com)
 
 
