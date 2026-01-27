@@ -1,3 +1,9 @@
+# VotingPlugin Reward System
+
+**VotingPlugin** includes a powerful and flexible reward system for Minecraft servers.  
+Rewards can be **defined directly inside configuration files** or **referenced from standalone YAML reward files** for reuse and better organization.
+
+---
 
 ## 🧩 1. Directly Defined Rewards (Inline)
 
@@ -98,7 +104,8 @@ Then reference it in your `VoteSites.yml`:
         - 'MyCustomReward'
 ```
 
-> ✅ Using reward files keeps your configurations modular and reusable.
+> �
+ Using reward files keeps your configurations modular and reusable.
 
 ---
 

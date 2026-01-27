@@ -1,3 +1,9 @@
+# ⚙️ VotingPlugin Performance & Optimization Guide
+
+This page provides a **brief overview of configuration options** in VotingPlugin that can help **improve performance**, reduce background processing, and fine-tune MySQL load handling.  
+*(This page is still a work in progress — more sections will be added soon.)*
+
+---
 
 ## 🗄️ MySQL Settings
 
@@ -6,7 +12,8 @@ Increasing connections can improve responsiveness slightly, but using **more tha
 
     MaxConnections: 1
 
-✅ **Recommended:** `1` or `2`  
+�
+ **Recommended:** `1` or `2`  
 ⚠️ Avoid setting this too high — it only increases resource usage.
 
 ---
@@ -31,7 +38,8 @@ To further reduce background load, lower the number of players processed:
     # Set to -1 for no limit
     MaxiumNumberOfTopVotersToLoad: 1000
 
-✅ **Recommendation:** Limit to a few hundred for large player bases.
+�
+ **Recommendation:** Limit to a few hundred for large player bases.
 
 ---
 
@@ -174,7 +182,8 @@ They can be heavy on performance — especially on large servers.
 
 ---
 
-✅ **Summary of Recommended Performance Settings**
+�
+ **Summary of Recommended Performance Settings**
 
 | Option | Recommended | Reason |
 |--------|--------------|--------|

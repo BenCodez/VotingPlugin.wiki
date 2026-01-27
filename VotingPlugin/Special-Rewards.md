@@ -1,6 +1,3 @@
----
----
-
 In addition to the standard rewards for each site, you can also specify a reward for:
 - All Sites - A reward for voting on all sites
 - First Vote - Reward for first time voting

@@ -1,6 +1,3 @@
----
----
-
 > Bedrock support generally works most of the time, if you have trouble please contact BenCodez
 
 

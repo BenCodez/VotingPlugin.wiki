@@ -1,3 +1,9 @@
+# 💾 Data Storage Options
+
+VotingPlugin supports multiple data storage systems for player votes, totals, and statistics.  
+You can freely switch between them using built-in conversion commands.
+
+---
 
 ## 📦 Available Storage Types
 
@@ -43,7 +49,8 @@ Example:
 
 ---
 
-## ✅ Recommendation
+## �
+ Recommendation
 
 - Use **MySQL** for large or multi-server setups.  
 - Use **SQLite** for small standalone servers.  

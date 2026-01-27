@@ -1,3 +1,8 @@
+# ⏰ Time Change Handling
+
+VotingPlugin uses **Java’s LocalDateTime** with **ZoneId.of()** to handle time-based features — like daily, weekly, and monthly resets.
+
+---
 
 ## ⚙️ Configuration Options
 
@@ -13,7 +18,8 @@ Examples:
 
 ---
     
-📅 Weekly Offset (6.19.1+)
+�
+ Weekly Offset (6.19.1+)
 
 You can shift the weekly reset by a number of days using:
 
@@ -41,7 +47,8 @@ The offset is applied after timezone and hour offset adjustments.
 For example, if your server’s week normally resets Monday at midnight and TimeWeekOffSet: 2,
 the weekly reset will now occur Wednesday at midnight instead.
 
-#### ✅ Common Working Examples
+#### �
+ Common Working Examples
 
 | Example | Description |
 |:--|:--|
@@ -93,7 +100,8 @@ set this in `ServerData.yml`:
 
 ---
 
-## ✅ Summary
+## �
+ Summary
 
 | Setting | Description |
 |----------|-------------|

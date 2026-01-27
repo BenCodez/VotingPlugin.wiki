@@ -1,6 +1,3 @@
----
----
-
 Service sites is the identifier that tells VotingPlugin which incoming vote is which votesite.
 
 Majority of voting websites follow the format of using the base of the url, but not all do. 

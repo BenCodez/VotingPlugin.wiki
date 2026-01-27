@@ -1,6 +1,3 @@
----
----
-
 The following is from ExampleBasic and ExampleAdvanced reward files.
 
     # This is a reward file

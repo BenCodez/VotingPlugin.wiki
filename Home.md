@@ -1,6 +1,3 @@
----
----
-
 Welcome
 
 This wiki is still a WIP in progress.

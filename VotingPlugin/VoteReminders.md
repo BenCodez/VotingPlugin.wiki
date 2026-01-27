@@ -1,3 +1,16 @@
+# Vote Reminders (New System)
+
+The **Vote Reminders** system reminds players when they are able to vote again.  
+This is a **fully redesigned replacement** for the old `VoteReminding` system, providing **greater flexibility, precision, and control**.
+
+Unlike the legacy system, reminders are:
+- **Config-driven** (not hardcoded intervals)
+- **Priority-based**
+- **Condition-aware**
+- **Cooldown-aware (per reminder + global)**
+- **Reward-based** (uses the standard reward API)
+
+---
 
 ## 📌 Key Concepts
 
@@ -230,7 +243,8 @@ Look for log entries starting with:
 
 ---
 
-## ✅ Recommended Setup
+## �
+ Recommended Setup
 
 Most servers should start with:
 - `LOGIN` reminder

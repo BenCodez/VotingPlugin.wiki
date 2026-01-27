@@ -1,3 +1,8 @@
+# Rewards Overview
+
+> 🧭 **Quick reference guide** to where rewards are defined throughout VotingPlugin.
+
+---
 
 ## 🗳️ VoteSites.yml
 
@@ -37,6 +42,7 @@
 
 ---
 
-> ✅ **Summary:**  
+> �
+ **Summary:**  
 > All rewards, regardless of where they are defined, share the same reward structure.  
 > You can reference [ExampleBasic.yml](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/src/main/resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced.yml](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/src/main/resources/Rewards/ExampleAdvanced.yml) for examples.

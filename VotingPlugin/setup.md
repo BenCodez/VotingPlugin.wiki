@@ -1,3 +1,8 @@
+# Setup VotingPlugin
+
+Follow these steps to set up VotingPlugin on your server.
+
+---
 
 ## 1. Verify Votifier Installation
 Make sure your vote listener plugin is correctly installed and working:

@@ -1,3 +1,13 @@
+# ❓ VotingPlugin — Quick FAQ
+
+### 1) `/vote` says “vote here: www.votelinkhere.com”
+This is **VentureChat** intercepting the `/vote` command.  
+Remove or change VentureChat’s `/vote` alias so VotingPlugin handles it instead.
+
+- Check VentureChat’s config for command aliases and **remove `/vote`** there.
+- Restart/reload VentureChat and test `/vote` again.
+
+---
 
 ### 2) How do I add rewards for **crate keys**?
 Put the crate plugin’s give-key command under a reward’s **Commands** list. Example:

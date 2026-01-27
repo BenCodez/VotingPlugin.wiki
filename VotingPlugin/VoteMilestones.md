@@ -1,3 +1,12 @@
+# VoteMilestones
+
+VoteMilestones allow you to run rewards when a player’s **vote totals, points, or site counts** reach specific conditions.
+
+This system replaces legacy milestone systems such as `FirstVote`, `Cumulative`, and `MileStones`, while remaining fully backward-compatible through automatic migration.
+
+This page explains **how VoteMilestones really work**, followed by **lots of real examples**.
+
+---
 
 ## Where VoteMilestones are configured
 

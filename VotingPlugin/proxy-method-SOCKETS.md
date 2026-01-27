@@ -1,3 +1,39 @@
+> Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers
+
+> All servers use the same mysql table
+
+> Running on velocity requires a mysql driver to be installed, one available as a plugin here if needed http://bencodez.com/job/MySQLDriver/
+
+> Requires ability for servers to communicate via sockets, which isn't always possible (Requires a open port for each server)
+
+
+
+
+# Method SOCKETS
+- Uses sockets to communicate between servers
+- Requires a port for each server (similar to votifier)
+
+
+## Required Settings
+### Proxy (bungeeconfig.yml):
+- `BungeeMethod: SOCKETS`
+- MySQL database information
+- Set host/port (Use 0.0.0.0 for the ip if unsure)
+- specify all servers socket info
+
+### Backend Servers:
+BungeeSettings.yml:
+- `BungeeMethod: SOCKETS`
+- `UseBungeecord: true`
+- 'Server: SERVERNAMEHERE` (Set server name on each server, matching names from proxy server)
+- Set host/port - each server needs a different port (Use 0.0.0.0 for the ip if unsure)
+- Specify proxy socket info
+
+Config.yml:
+- MySQL database information
+- `AllowUnjoined: true` (Proxy handles this)
+
+---
 
 See default config files for every setting, as this is very customizable. 
 

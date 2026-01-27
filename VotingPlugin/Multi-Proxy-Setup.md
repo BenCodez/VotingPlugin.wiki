@@ -1,6 +1,3 @@
----
----
-
 > This should only be used if each proxy has different backend servers, otherwise votes will duplicate
 
 > Setup each proxy as it's own proxy network for VotingPlugin before setting multi-proxy up, each proxy can use a different proxy method

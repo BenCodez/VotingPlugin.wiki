@@ -1,3 +1,9 @@
+# 🗳️ Vote Reminding
+
+VotingPlugin includes a **vote reminding** system to notify players when they can vote again on one or more sites.  
+This helps increase player participation without needing manual announcements or automation tools.
+
+---
 
 ## ⚙️ How It Works
 
@@ -76,7 +82,8 @@ VoteReminding:
 
 ---
 
-## ✅ Summary
+## �
+ Summary
 
 | Feature | Description |
 |----------|--------------|

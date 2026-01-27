@@ -1,3 +1,10 @@
+# 🧩 PlaceholderAPI Support
+
+VotingPlugin provides full **PlaceholderAPI** integration for use in other plugins (scoreboards, menus, holograms, etc.).  
+You can download the official expansion from the [PlaceholderAPI Expansion Cloud](https://www.spigotmc.org/resources/placeholderapi.6245/).  
+*(Required only for versions before 6.14 — included automatically in newer builds.)*
+
+---
 
 ## ℹ️ Placeholder Behavior
 

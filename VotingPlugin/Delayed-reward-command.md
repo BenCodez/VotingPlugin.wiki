@@ -1,6 +1,3 @@
----
----
-
 In this example fly will be enabled with /fly and disable with /fly one hour later. Works with any reward
 
     Rewards:

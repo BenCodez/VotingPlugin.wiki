@@ -1,3 +1,29 @@
+## Verify Votifier Is Working
+
+> ℹ️ If Votifier is working, you will see this in **console** (even if VotingPlugin isn’t fully configured yet):  
+> `[VotingPlugin] Received a vote from service site 'SERVICESITEHERE' by player 'BenCodez'!`
+
+**Votifier plugins:**  
+- [VotifierPlus setup guide](https://github.com/BenCodez/VotifierPlus/wiki/Setup-guide) (recommended)  
+- NuVotifier (also supported)
+
+### Testing Sites
+- https://mctools.org/votifier-tester  
+- https://mcservertime.com/votifier-tester  
+- https://votifier.bencodez.com
+
+Run a test vote (tester or a real site). A healthy setup typically shows **both** lines:
+- From your votifier: `Debug: Received vote record -> Vote (from:SERVICESITEHERE username:BenCodez …)`
+- From VotingPlugin: `[VotingPlugin] Received a vote from service site 'SERVICESITEHERE' by player 'BenCodez'!`
+
+**About `SERVICESITEHERE`:**  
+This must match the `ServiceSite` you set in `VoteSites.yml` so VotingPlugin links the incoming vote to the correct site.  
+If no site is set, VotingPlugin can auto-generate one automatically.
+
+> �
+ If you see the VotingPlugin message above, your votifier is working and VotingPlugin is receiving votes.
+
+---
 
 ## If You **Don’t** See the Console Message
 

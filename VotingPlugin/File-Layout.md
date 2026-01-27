@@ -1,3 +1,7 @@
+> 📁 **Default configurations are available here:**  
+> [https://github.com/BenCodez/VotingPlugin/tree/master/VotingPlugin/src/main/resources](https://github.com/BenCodez/VotingPlugin/tree/master/VotingPlugin/src/main/resources)
+
+---
 
 ## Spigot Server Files
 **Path:** `/plugins/VotingPlugin/`

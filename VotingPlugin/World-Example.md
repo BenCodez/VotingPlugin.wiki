@@ -1,6 +1,3 @@
----
----
-
 You can restrict any rewards to within certain worlds
 
     Rewards:

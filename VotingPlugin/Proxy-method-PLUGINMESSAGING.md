@@ -1,3 +1,33 @@
+> Votifier+VotingPlugin on proxy server, and only VotingPlugin is required on backend servers
+
+> All servers use the same mysql table
+
+> Running on velocity requires a mysql driver to be installed, one available as a plugin here if needed http://bencodez.com/job/MySQLDriver/
+
+
+
+# Method PLUGINMESSAGING
+- Uses PLUGINMESSAGING to communicate between servers (Requires online players to send messages, does not effect offline votes)
+- Nearly a drop and play method, not recommended for large networks
+
+
+
+## Required Settings
+### Proxy (bungeeconfig.yml):
+- `BungeeMethod: PLUGINMESSAGING`
+- MySQL database information
+
+### Backend Servers:
+BungeeSettings.yml:
+- `BungeeMethod: PLUGINMESSAGING`
+- `UseBungeecord: true`
+- 'Server: SERVERNAMEHERE` (Set server name on each server, matching names from proxy server)
+
+Config.yml:
+- MySQL database information
+- `AllowUnjoined: true` (Proxy handles this)
+
+---
 
 See default config files for every setting, as this is very customizable. 
 

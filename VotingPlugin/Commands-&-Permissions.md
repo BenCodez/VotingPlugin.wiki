@@ -1,6 +1,3 @@
----
----
-
 ## Commands and Permissions (From /av perms, use /av perms (player) to see what the specific player has):
 
 | splits permissions up, meaning it can be either one before/after the |
