@@ -569,12 +569,12 @@
 
 ## BungeeCord/Velocity:
 
-    /votingpluginbungee vote (player) (site)
-    /votingpluginbungee status
-    /votingpluginbungee help
-    /votingpluginbungee forcetimechange (DAY/WEEK/MONTH)
-    /votingpluginbungee reload
-    /votingpluginbungee reloadmysql
-    /votingpluginbungee voteparty force - Force a vote party
-    /votingpluginbungee voteparty setvotecount (number) - Set current vote party votes
-    /votingpluginbungee multiproxystatus
+    /votingpluginproxy vote (player) (site)
+    /votingpluginproxy status
+    /votingpluginproxy help
+    /votingpluginproxy forcetimechange (DAY/WEEK/MONTH)
+    /votingpluginproxy reload
+    /votingpluginproxy reloadall
+    /votingpluginproxy voteparty force - Force a vote party
+    /votingpluginproxy voteparty setvotecount (number) - Set current vote party votes
+    /votingpluginproxy multiproxystatus
