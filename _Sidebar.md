@@ -16,6 +16,7 @@
 
 ## 🌐 Proxy & Network Setups
 - [Proxy Setups](https://github.com/BenCodez/VotingPlugin/wiki/Proxy-Setups)
+- [Global Data Handling](https://github.com/BenCodez/VotingPlugin/wiki/Global-Data-Handling)
 
 ### Proxy Methods
 - [PLUGINMESSAGING](https://github.com/BenCodez/VotingPlugin/wiki/Proxy-method-PLUGINMESSAGING)
@@ -29,11 +30,10 @@
 - [Multi-Proxy REDIS](https://github.com/BenCodez/VotingPlugin/wiki/Multi‐Proxy-REDIS)
 - [Multi-Proxy SOCKETS](https://github.com/BenCodez/VotingPlugin/wiki/Multi-Proxy-Sockets)
 
-- [Global Data Handling](https://github.com/BenCodez/VotingPlugin/wiki/Global-Data-Handling)
 
 ---
 
-## 🗳 Voting Systems (7.0+)
+## 🗳 Voting Systems
 
 - [VoteMilestones](https://github.com/BenCodez/VotingPlugin/wiki/VoteMilestones)
 - [Vote Streak System](https://github.com/BenCodez/VotingPlugin/wiki/VoteStreak-System)
