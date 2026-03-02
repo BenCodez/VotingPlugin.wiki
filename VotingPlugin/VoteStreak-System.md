@@ -30,7 +30,7 @@ VoteStreaks:
     Enabled: true
     Requirements:
       Amount: 3
-      VotesRequired: 3
+      VotesRequired: 3 # votes required in specific time peroid to count (3 votes in one day in this exammple)
     AllowMissedAmount: 1
     AllowMissedPeriod: 7
     Rewards:
