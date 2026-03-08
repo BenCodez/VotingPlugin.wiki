@@ -43,6 +43,7 @@
 - [Webhooks](https://github.com/BenCodez/VotingPlugin/wiki/webhooks)
 - [Time Changes](https://github.com/BenCodez/VotingPlugin/wiki/Time-Changes)
 - [Month Date Totals](https://github.com/BenCodez/VotingPlugin/wiki/Month-Date-Totals)
+- [VoteShop](https://github.com/BenCodez/VotingPlugin/wiki/voteshop)  
 
 ---
 
