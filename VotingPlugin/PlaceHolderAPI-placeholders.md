@@ -78,6 +78,7 @@ Some placeholders take a dynamic segment:
 | `%votingplugin_alltimetotal%` | All-time total |
 | `%votingplugin_lastmonthtotal%` | Last month total |
 | `%votingplugin_disablebroadcast%` | Returns true/false if user has broadcast disabled |
+| `%votingplugin_canlike_namemc%` | Returns `Complete` if the player has claimed the NameMC like reward; otherwise returns `Incomplete` |
 | `%votingplugin_total_alltime%` | User total for AllTime |
 | `%votingplugin_total_monthly%` | User total for Monthly |
 | `%votingplugin_total_weekly%` | User total for Weekly |
