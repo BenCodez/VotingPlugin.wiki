@@ -1,3 +1,5 @@
+# VotingPlugin-Specific Rewards
+
 ## Specific rewards for VotingPlugin (Not in AdvancedCore by default)
 
     #Vote total requirements

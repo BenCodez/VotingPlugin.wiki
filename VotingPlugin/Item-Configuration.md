@@ -1,3 +1,5 @@
+# Item Configuration
+
 The following item format works throughout the plugin anywhere an item is specified. 
 
         Items:

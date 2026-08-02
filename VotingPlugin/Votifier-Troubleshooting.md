@@ -1,3 +1,5 @@
+# Votifier Troubleshooting
+
 ## Verify Votifier Is Working
 
 > ℹ️ If Votifier is working, you will see this in **console** (even if VotingPlugin isn’t fully configured yet):  
