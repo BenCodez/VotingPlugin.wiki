@@ -104,8 +104,7 @@ Then reference it in your `VoteSites.yml`:
         - 'MyCustomReward'
 ```
 
-> âœ
- Using reward files keeps your configurations modular and reusable.
+> âœ… Using reward files keeps your configurations modular and reusable.
 
 ---
 

@@ -45,18 +45,12 @@ If a server is offline, the process will automatically skip that server after a 
 
 ## Benefits
 
-âœ
- Bungee will **cache votes** safely during time changes (stores timestamps)  
-âœ
- **TopVoter rewards** distribute correctly across all servers  
-âœ
- Ensures **consistent TopVoter data** when enabled  
-âœ
- All servers **finish processing time changes together**  
-âœ
- Prevents random resets if a server was offline  
-âœ
- Supports **TimeHourOffSet** configuration for time alignment
+âœ… Bungee will **cache votes** safely during time changes (stores timestamps)  
+âœ… **TopVoter rewards** distribute correctly across all servers  
+âœ… Ensures **consistent TopVoter data** when enabled  
+âœ… All servers **finish processing time changes together**  
+âœ… Prevents random resets if a server was offline  
+âœ… Supports **TimeHourOffSet** configuration for time alignment
 
 ---
 

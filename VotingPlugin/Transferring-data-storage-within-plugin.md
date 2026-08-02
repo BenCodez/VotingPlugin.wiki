@@ -49,8 +49,7 @@ Example:
 
 ---
 
-## âœ
- Recommendation
+## âœ… Recommendation
 
 - Use **MySQL** for large or multi-server setups.  
 - Use **SQLite** for small standalone servers.  

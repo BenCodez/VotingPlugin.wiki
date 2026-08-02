@@ -359,8 +359,7 @@ Allows players to select one of multiple rewards (GUI prompt).
 
 ---
 
-## âœ
- Summary
+## âœ… Summary
 
 | Category | Examples / Features |
 |-----------|--------------------|

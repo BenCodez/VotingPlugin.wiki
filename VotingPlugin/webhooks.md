@@ -184,8 +184,7 @@ WebhookReward:
     - webhook: "discord-staff"
       content:
         enabled: true
-        message: "âœ
- {PLAYER} voted on {SERVICE_SITE}"
+        message: "âœ… {PLAYER} voted on {SERVICE_SITE}"
 ```
 
 Why this format?

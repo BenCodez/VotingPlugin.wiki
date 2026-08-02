@@ -20,8 +20,7 @@ Run a test vote (tester or a real site). A healthy setup typically shows **both*
 This must match the `ServiceSite` you set in `VoteSites.yml` so VotingPlugin links the incoming vote to the correct site.  
 If no site is set, VotingPlugin can auto-generate one automatically.
 
-> âœ
- If you see the VotingPlugin message above, your votifier is working and VotingPlugin is receiving votes.
+> âœ… If you see the VotingPlugin message above, your votifier is working and VotingPlugin is receiving votes.
 
 ---
 

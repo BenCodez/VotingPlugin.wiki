@@ -18,8 +18,7 @@ Examples:
 
 ---
     
-ðŸ“
- Weekly Offset (6.19.1+)
+ðŸ“… Weekly Offset (6.19.1+)
 
 You can shift the weekly reset by a number of days using:
 
@@ -47,8 +46,7 @@ The offset is applied after timezone and hour offset adjustments.
 For example, if your serverâ€™s week normally resets Monday at midnight and TimeWeekOffSet: 2,
 the weekly reset will now occur Wednesday at midnight instead.
 
-#### âœ
- Common Working Examples
+#### âœ… Common Working Examples
 
 | Example | Description |
 |:--|:--|
@@ -100,8 +98,7 @@ set this in `ServerData.yml`:
 
 ---
 
-## âœ
- Summary
+## âœ… Summary
 
 | Setting | Description |
 |----------|-------------|

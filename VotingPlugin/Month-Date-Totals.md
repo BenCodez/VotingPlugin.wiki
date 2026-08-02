@@ -1,5 +1,4 @@
-# �
- Month Date Totals
+# 📅 Month Date Totals
 
 ## 🧪 Feature Overview
 
@@ -14,8 +13,7 @@ The **Month Date Totals** system introduces a new format:
 
 This allows VotingPlugin to:
 
-- �
- Automatically reset monthly totals instantly on the first of each month  
+- ✅ Automatically reset monthly totals instantly on the first of each month  
 - 📊 Keep a full history of past months’ totals (viewable anytime)  
 - 🔄 Keep the standard `MonthTotal` value in sync for legacy features  
 

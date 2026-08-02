@@ -243,8 +243,7 @@ Look for log entries starting with:
 
 ---
 
-## âœ
- Recommended Setup
+## âœ… Recommended Setup
 
 Most servers should start with:
 - `LOGIN` reminder
