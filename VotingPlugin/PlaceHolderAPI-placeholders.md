@@ -13,6 +13,17 @@ Install **PlaceholderAPI** and then install the VotingPlugin expansion.
 | **..** | Value not cached yet — should return once cache updates |
 | **.** or **...** | Placeholder not cached for the specific player (rare) |
 
+### Inside VotingPlugin reward outputs
+
+PlaceholderAPI expansion is output-path specific in VotingPlugin 7.1.1:
+
+- player `Messages` pass their final text through PlaceholderAPI;
+- reward `ActionBar.Message` and `BossBar.Message` do not have a dedicated PlaceholderAPI pass;
+- with the release default JavaScript engine disabled, `%votingplugin_*%` expansion placeholders normally remain literal in those action-bar and boss-bar messages;
+- reward-local replacements such as `%player%` still work where the reward handler supplies them.
+
+Enabling JavaScript can incidentally change that processing path, but do not enable the JavaScript engine solely as a PlaceholderAPI workaround.
+
 ---
 
 ## ⚙️ Placeholder Controls

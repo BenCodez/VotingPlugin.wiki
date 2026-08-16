@@ -164,11 +164,15 @@ OfflineForward:
 
 ## Backend vs Proxy Broadcast Behavior
 
-Backend VoteBroadcast: - Controls message formatting and timing logic -
-Runs per-server
+**Backend `VoteBroadcast`:**
 
-ProxyBroadcast: - Controls where broadcasts are routed across the
-network - Determines which backend server(s) receive the broadcast
+- Controls message formatting and timing logic.
+- Runs per server.
+
+**Proxy `ProxyBroadcast`:**
+
+- Controls where broadcasts are routed across the network.
+- Determines which backend server or servers receive the broadcast.
 
 Recommended setup for networks:
 

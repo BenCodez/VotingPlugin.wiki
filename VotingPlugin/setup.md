@@ -1,5 +1,7 @@
 # Setup VotingPlugin
 
+> **Release baseline:** This guide targets VotingPlugin **7.1.1**, released July 23, 2026. The 7.1.1 plugin and proxy artifacts are compiled for **Java 21**.
+
 ## 1. Install a vote listener
 
 Use a compatible listener such as:
@@ -7,7 +9,7 @@ Use a compatible listener such as:
 - [VotifierPlus](https://github.com/BenCodez/VotifierPlus)
 - [NuVotifier](https://github.com/NuVotifier/NuVotifier)
 
-See [Votifier Troubleshooting](/VotingPlugin/Votifier-Troubleshooting) when votes are not reaching the server.
+See [Votifier Troubleshooting](Votifier-Troubleshooting) when votes are not reaching the server.
 
 ## 2. Configure a proxy network when applicable
 
@@ -21,9 +23,9 @@ Choose one `BungeeMethod` value and use it consistently across the connected ser
 - `MYSQL`
 - `SOCKETS`
 
-These names match the current `BungeeSettings.yml` defaults in the VotingPlugin source.
+These names match the 7.1.1 `BungeeSettings.yml` defaults.
 
-See [Proxy Setups](/VotingPlugin/Proxy-Setups).
+See [Proxy Setups](Proxy-Setups).
 
 ## 3. Configure vote sites
 
@@ -40,7 +42,7 @@ VoteSites:
       Messages:
         Player: '&aThanks for voting on %ServiceSite%!'
       Commands:
-        - 'give %player% diamond 1'
+      - 'give %player% diamond 1'
 ```
 
 | Field | Description |
@@ -56,14 +58,19 @@ Use `/av servicesites` or the console output from a received vote to confirm the
 
 Rewards can be created with `/av gui`, directly in a vote-site or special-reward section, or in files under `/plugins/VotingPlugin/Rewards/`.
 
-See [Rewards](/VotingPlugin/Rewards) and [Reward Examples](/VotingPlugin/Reward-Examples).
+See [Rewards](Rewards) and [Reward Examples](Reward-Examples).
 
 ## 5. Permissions
 
-`VotingPlugin.Player` grants the main player commands by default. See [Commands and Permissions](/VotingPlugin/Commands-&-Permissions) for all nodes.
+`VotingPlugin.Player` grants the main player commands by default. See [Commands and Permissions](Commands-&-Permissions) for all nodes.
 
 ## 6. Restart and test
 
-Restart the server and proxy after changing network settings. Then send a real or administrative test vote and verify the service site, storage, forwarding, and rewards in the logs.
+Restart the server and proxy after changing network settings.
+
+- `/av vote <player> <site>` or `/votingpluginproxy vote <player> <site>` tests VotingPlugin processing and proxy communication.
+- A real or listener-generated vote tests the public Votifier port, token/key, service-site value, and complete delivery path.
+
+Run both tests and verify service-site matching, storage, forwarding, and rewards in the logs. An administrative test alone does not prove the public vote listener is reachable.
 
 > **AI disclosure:** This documentation update was written with assistance from ChatGPT.
