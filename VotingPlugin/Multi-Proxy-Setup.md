@@ -11,7 +11,7 @@
 
 
 ## 2 Methods available:
-- [REDIS](/VotingPlugin/Multi-Proxy-REDIS) (Recommended)
-- [Sockets](/VotingPlugin/Multi-Proxy-Sockets)
+- [REDIS](Multi-Proxy-REDIS) (Recommended)
+- [Sockets](Multi-Proxy-Sockets)
 
 > **AI disclosure:** This documentation update was written with assistance from ChatGPT.
