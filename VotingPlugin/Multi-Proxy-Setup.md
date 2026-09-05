@@ -14,4 +14,3 @@
 - [REDIS](Multi-Proxy-REDIS) (Recommended)
 - [Sockets](Multi-Proxy-Sockets)
 
-> **AI disclosure:** This documentation update was written with assistance from ChatGPT.
