@@ -31,3 +31,5 @@ Domain - Service site
 * play-minecraft-servers.com - play-minecraft-servers.com
 * minecraftservers.blog - minecraftservers.blog
 * top-mcservers.com - TOPMCSERVERS
+* minecraftservers-list.com - MinecraftServersList
+* 9minecraftserver.com - 9minecraftserver.com
