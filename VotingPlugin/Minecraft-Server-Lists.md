@@ -33,3 +33,4 @@ Domain - Service site
 * minecraftservers.blog - minecraftservers.blog
 * top-mcservers.com - TOPMCSERVERS
 * 9minecraftserver.com - 9minecraftserver.com
+* craftvote.com - CraftVote
