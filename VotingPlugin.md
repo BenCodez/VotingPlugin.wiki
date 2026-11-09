@@ -49,13 +49,13 @@ Path: `/plugins/VotingPlugin/`
 
 ## Quick Start
 
-1. Install **VotifierPlus** or another compatible vote listener.
-2. Place VotingPlugin in the server's `/plugins/` directory.
-3. Configure `/plugins/VotingPlugin/VoteSites.yml`.
-4. Configure rewards and other preferences.
-5. Restart and send a test vote.
+**New server administrators:** Start with the dedicated [Getting Started](Getting-Started) section rather than configuring everything at once.
 
-> Proxy networks must also configure `bungeeconfig.yml`, `BungeeSettings.yml`, and a shared MySQL database.
+- [Standalone Server Quick Start](Getting-Started-Standalone) — install VotingPlugin and VotifierPlus on one Paper/Spigot server, add your first site and reward.
+- [Proxy Network Quick Start](Getting-Started-Proxy) — connect Velocity/BungeeCord, shared SQL storage, and backend rewards.
+- [Verify Your First Vote](Getting-Started-Verification) — test VotingPlugin processing separately from the public vote listener and website.
+
+For individual settings, the [existing Setup reference](setup) and [File Layout](File-Layout) are still available. The current stable release is 7.1.1 (Java 21).
 
 ## How a Vote Is Processed
 
