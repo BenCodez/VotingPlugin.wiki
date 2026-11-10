@@ -34,3 +34,4 @@ Domain - Service site
 * top-mcservers.com - TOPMCSERVERS
 * 9minecraftserver.com - 9minecraftserver.com
 * craftvote.com - CraftVote
+* radarmc.org - RadarMC
