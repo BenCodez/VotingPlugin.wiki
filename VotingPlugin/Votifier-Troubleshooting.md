@@ -1,5 +1,7 @@
 # Votifier Troubleshooting
 
+**Advanced problems?** Use the [end-to-end troubleshooting guide](Troubleshooting-Advanced) for duplicate rewards, SQL errors, proxy forwarding, offline deliveries, identity mismatches, and period resets.
+
 ## Verify the listener path
 
 A healthy real or listener-generated test normally produces both:

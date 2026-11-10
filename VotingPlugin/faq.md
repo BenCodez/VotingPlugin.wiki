@@ -1,5 +1,7 @@
 # ❓ VotingPlugin — Quick FAQ
 
+For failures spanning listener, storage, proxy forwarding, and rewards, use [Advanced Troubleshooting](Troubleshooting-Advanced).
+
 ## 1) `/vote` says “vote here: www.votelinkhere.com”
 
 This is usually **VentureChat** intercepting `/vote`. Remove or change VentureChat's `/vote` alias, restart or reload VentureChat, and test again.
