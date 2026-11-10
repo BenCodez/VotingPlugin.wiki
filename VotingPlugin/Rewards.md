@@ -4,6 +4,7 @@ VotingPlugin uses the bundled AdvancedCore reward system. The same reward effect
 
 Start with:
 
+- [Rewards Cookbook — copyable examples](Reward-Cookbook)
 - [Where to Set Rewards](Where-to-set-rewards)
 - [All Reward Possibilities](All-Reward-Possibilities)
 - [Reward File Format](Reward-File)

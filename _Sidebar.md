@@ -58,6 +58,7 @@
 ---
 
 ## 🎁 Rewards
+- [Rewards Cookbook — Copyable Recipes](https://github.com/BenCodez/VotingPlugin/wiki/Reward-Cookbook)
 - [Rewards Overview — Start Here](https://github.com/BenCodez/VotingPlugin/wiki/Rewards)
 - [Special Rewards](https://github.com/BenCodez/VotingPlugin/wiki/Special-Rewards)
 - [Reward System Concepts](https://github.com/BenCodez/VotingPlugin/wiki/reward-system)
