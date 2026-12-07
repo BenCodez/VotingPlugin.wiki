@@ -73,3 +73,4 @@ Then send a real/listener-generated vote to verify the public listener path.
 - On a proxy, verify the selected `BungeeMethod`, shared database, server names, and transport connection.
 
 Do not publish private keys, tokens, database credentials, broker credentials, or full unredacted configuration files in support reports.
+

@@ -111,3 +111,4 @@ VoteLogging:
 ```
 
 This stops VoteLogging from writing any new entries.
+

@@ -179,3 +179,4 @@ Record:
 **Do not share** SQL passwords, Votifier private keys, Votifier v2 tokens, proxy/Redis/MQTT credentials, authentication cookies, or full unredacted logs. Disable extra debug after the test.
 
 Back to [First Vote Verification](Getting-Started-Verification) or the [FAQ](faq).
+

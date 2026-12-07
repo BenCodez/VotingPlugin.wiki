@@ -408,3 +408,4 @@ conditions match.
 | `%total%`         | Same as amount          |
 | `%votemilestone%` | Milestone ID            |
 | `%total_type%`    | Total type enum         |
+

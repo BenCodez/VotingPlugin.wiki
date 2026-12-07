@@ -66,3 +66,4 @@ Use [All Reward Possibilities](All-Reward-Possibilities) for syntax and [Advance
 VotingPlugin may queue a reward until the player is available. Avoid assuming that online-only effects, permissions, worlds, inventories, GUI choices, action bars, or player commands can run identically while offline. Test the actual proxy/standalone delivery path.
 
 Do not edit generated files under `Rewards/DirectlyDefined`; change the inline source configuration instead.
+

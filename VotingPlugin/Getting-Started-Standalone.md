@@ -114,3 +114,4 @@ See [Verify Your First Vote](Getting-Started-Verification) for example messages 
 - Move on to [Reward Examples](Reward-Examples) or [VoteShop](voteshop).
 
 **Next:** [First-vote verification](Getting-Started-Verification) · [Getting Started index](Getting-Started)
+

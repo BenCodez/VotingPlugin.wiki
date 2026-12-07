@@ -63,3 +63,4 @@ Use `/vote previousmonthtotals`
 - Both options support proxy setups and automatically synchronize across servers when `GlobalData` is enabled.
 
 > 🧠 **Tip:** Keep `StoreMonthTotalsWithDate` enabled even if you don’t use the new system yet — it future-proofs your data with no downside.
+

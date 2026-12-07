@@ -112,3 +112,4 @@ See [Online / Offline Mode](Online-Offline-Mode) and [Bedrock Player Support](Be
 ## Further reading
 
 [File Layout](File-Layout) · [Storage Migration](Transferring-data-storage-within-plugin) · [Getting Started](Getting-Started) · [FAQ](faq)
+

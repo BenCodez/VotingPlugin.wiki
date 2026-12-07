@@ -554,3 +554,4 @@ The following is from ExampleBasic and ExampleAdvanced reward files.
       RepeatOnStartup: false
       # If any reward requirement fails to pass, the reward will stop repeating
       AutoStop: truee
+

@@ -55,3 +55,4 @@ VotingPlugin data and plan an identity/data migration before doing so.
 - Send a test vote and check which username the voting site actually delivers.
 - Follow [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting)
   if the listener does not receive the expected name.
+

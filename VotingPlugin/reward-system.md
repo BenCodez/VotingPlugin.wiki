@@ -187,3 +187,4 @@ All reward definitions (inline or file-based) use the **same syntax**.
   - Votes, milestones, streaks, top voter, vote party, cooldowns, and more.  
 
 > 🏁 Always create your own `.yml` files — example files are templates only.
+

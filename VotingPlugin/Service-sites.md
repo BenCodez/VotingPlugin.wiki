@@ -125,3 +125,4 @@ If VotingPlugin never logs that it received the vote, follow
 [Votifier Troubleshooting](https://github.com/BenCodez/VotingPlugin/wiki/Votifier-Troubleshooting).
 Known examples are listed under
 [Minecraft Server Lists](https://github.com/BenCodez/VotingPlugin/wiki/Minecraft-Server-Lists).
+

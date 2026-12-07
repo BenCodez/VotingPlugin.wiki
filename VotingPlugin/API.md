@@ -136,3 +136,4 @@ Use the [7.1.1 `events` source directory](https://github.com/BenCodez/VotingPlug
 - Use soft dependency handling if your plugin can operate without VotingPlugin.
 - Avoid reflection when a public API is available.
 - Test integrations with both cached/offline votes and normal online votes.
+

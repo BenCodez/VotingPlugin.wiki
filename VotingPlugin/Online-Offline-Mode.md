@@ -34,3 +34,4 @@ Before changing it:
 If you are unsure which UUID type your authentication/proxy setup provides,
 check a known player's UUID at the proxy and backend before changing this
 setting.
+

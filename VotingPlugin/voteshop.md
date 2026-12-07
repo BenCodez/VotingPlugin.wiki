@@ -278,3 +278,4 @@ The plugin will place the item at the end of the menu.
 - Use **Slot: -2** for navigation buttons like Back.
 - Use **DisplayItem** for cleaner configs.
 - Use **Limits** for daily or weekly rewards.
+

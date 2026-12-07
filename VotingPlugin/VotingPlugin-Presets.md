@@ -97,3 +97,4 @@ change it. Send a test vote and compare the received service site with the
 Presets are starting points. Review the generated site, display item, delay,
 and rewards in `VoteSites.yml`, then test the site before advertising it to
 players.
+

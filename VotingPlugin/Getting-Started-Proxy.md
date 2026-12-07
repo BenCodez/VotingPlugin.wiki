@@ -116,3 +116,4 @@ The in-game preset wizard (`/av VotePresets`) and `AutoCreateVoteSites` can help
 If rewards repeat, verify `SendVotesToAllServers`, backend eligibility, and that **VotifierPlus forwarding is disabled**. If a vote never reaches a backend, check SQL connection, `Server` names, `BungeeMethod` and online-player/plugin-message requirements.
 
 **Next:** [First-vote verification](Getting-Started-Verification) · [Proxy method PLUGINMESSAGING](Proxy-method-PLUGINMESSAGING) · [Advanced Proxy Setups](Proxy-Setups)
+

@@ -219,3 +219,4 @@ AdvancedPriority:
 - **Offline rewards differ:** Online-player actions (GUIs, player-context commands, titles, permissions, world checks) may be queued or have different behavior. Test while offline and after rejoining; do not assume every effect works offline.
 
 More: [Rewards Overview](Rewards) · [Reward File](Reward-File) · [All Reward Possibilities](All-Reward-Possibilities) · [First Vote Verification](Getting-Started-Verification)
+

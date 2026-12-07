@@ -32,3 +32,4 @@ Do **not** use `StorageType`; VotingPlugin does not read that key. Configure the
 - Back up the database before installing an integration that performs migrations or writes to VotingPlugin tables.
 
 Test a copy of the data first when an integration has not been verified against your VotingPlugin release.
+

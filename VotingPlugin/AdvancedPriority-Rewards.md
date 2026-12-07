@@ -137,3 +137,4 @@ The command runs after the `AdvancedPriority` selection. Put a fallback **inside
 Each child can use normal reward requirements and effects, including permission, world, chance, online/offline, server restrictions, items, money, commands, and messages. Requirements that depend on a live player cannot pass while the reward is processed without the required online context.
 
 Keep child names unique, preserve intentional YAML order, and test one player for every branch before deploying a complex reward.
+

@@ -78,3 +78,4 @@ VotingPlugin.Commands.AdminVote.ClearDiscordMessageID
 - **Other edit errors:** automatic recovery is intentionally limited to
   Discord's `Unknown Message` response. Correct channel, permission, or
   DiscordSRV connection errors instead of repeatedly clearing the stored ID.
+

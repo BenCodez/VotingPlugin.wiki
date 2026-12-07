@@ -59,3 +59,4 @@
 
 > 🧠 **Tip:**  
 > Proxy and backend servers share one SQL database for the supported proxy layout. Keep storage settings, communication method, prefixes, and server names consistent across participating instances.
+

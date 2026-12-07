@@ -119,3 +119,4 @@ Conditional Items (Not available in older versions):
           true:
             Material: 'EMERALD_BLOCK'
             Amount: 1
+

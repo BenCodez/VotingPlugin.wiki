@@ -110,3 +110,4 @@ set this in `ServerData.yml`:
 | `/av CurrentPluginTime` | Displays plugin time. |
 | `/av ForceTimeChange <DAY\|WEEK\|MONTH>` | Forces the selected time change on one standalone or backend server. |
 | `/votingpluginproxy forcetimechange <DAY\|WEEK\|MONTH>` | Requires `GlobalData.Enabled: true` in the proxy's `bungeeconfig.yml` and every participating backend's `BungeeSettings.yml`; coordinates the change across those backends. |
+

@@ -137,3 +137,4 @@ See [Proxy Setups](Proxy-Setups).
 Report issues on the [VotingPlugin GitHub repository](https://github.com/BenCodez/VotingPlugin/issues) or ask in the support Discord.
 
 > Keep VotingPlugin and your vote-listener plugin updated for the best compatibility.
+

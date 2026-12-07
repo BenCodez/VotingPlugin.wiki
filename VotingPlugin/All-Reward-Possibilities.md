@@ -379,3 +379,4 @@ Allows players to select one of multiple rewards (GUI prompt).
 | **Effects** | Items, Money, EXP, Commands, Potions, Titles, BossBar, ActionBar, Fireworks, Sound, Effects |
 | **Advanced Logic** | Priority, AdvancedPriority, SpecialChance, Lucky, Javascript, RandomReward, ChoiceRewards |
 | **Meta Options** | Delayed execution, Server restrictions, Date-based triggers, RewardType handling |
+

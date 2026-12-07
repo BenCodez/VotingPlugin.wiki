@@ -112,3 +112,4 @@ First determine whether the failure is Java heap exhaustion or a container PID l
 Only a Pterodactyl node administrator should change the host-wide setting. When logs confirm PID exhaustion, the node administrator can review `container_pid_limit` in `/etc/pterodactyl/config.yml` and restart the required node services after making an appropriate change.
 
 > Do not increase a node-wide process limit as a substitute for diagnosing Java heap usage, runaway processes, or plugin errors.
+

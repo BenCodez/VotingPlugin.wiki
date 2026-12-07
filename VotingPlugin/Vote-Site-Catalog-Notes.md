@@ -33,3 +33,4 @@ The existing `AdvancedServiceSiteHandling` option uses these mappings to help re
 ## Related documentation
 
 [Runtime-consumed Minecraft Server Lists](Minecraft-Server-Lists) · [Vote-site Presets](VotingPlugin-Presets) · [Service Sites](Service-sites) · [Votifier Troubleshooting](Votifier-Troubleshooting)
+

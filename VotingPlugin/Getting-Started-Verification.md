@@ -68,3 +68,4 @@ Example text varies by listener build and debug settings. The important evidence
 - [FAQ](faq)
 
 If you open a support ticket, include your VotingPlugin version, server/proxy type, redacted listener and VotingPlugin log excerpts around a **single test vote**, and the relevant non-secret `ServiceSite` and reward configuration.
+

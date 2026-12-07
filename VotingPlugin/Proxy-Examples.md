@@ -175,3 +175,4 @@ The proxy checks whether a player is known; an enabled backend should not reject
 | Player name/UUID mismatches | Align online/offline mode and Bedrock prefix across nodes |
 
 For more detail: [Proxy Setups](Proxy-Setups) · [PLUGINMESSAGING](Proxy-method-PLUGINMESSAGING) · [Votifier Troubleshooting](Votifier-Troubleshooting) · [Getting Started](Getting-Started).
+

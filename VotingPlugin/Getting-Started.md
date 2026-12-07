@@ -49,3 +49,4 @@ For the exact steps and copyable examples, choose **[Standalone](Getting-Started
 Next, customize [Rewards](Rewards), [VoteShop](voteshop), [Vote Reminders](VoteReminders), and [Vote Streaks](VoteStreak-System). For the full option-by-option reference, use [Setup](setup), [File Layout](File-Layout), and [Commands & Permissions](Commands-&-Permissions).
 
 **Have a problem?** Start with the [first-vote troubleshooting table](Getting-Started-Verification), then [Votifier Troubleshooting](Votifier-Troubleshooting). Never post private keys, tokens, or database passwords.
+

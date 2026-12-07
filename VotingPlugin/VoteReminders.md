@@ -263,3 +263,4 @@ Most servers should start with:
 ✔ Legacy-compatible  
 
 The new Vote Reminders system is **powerful by design**, while remaining simple to configure.
+

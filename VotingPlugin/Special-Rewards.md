@@ -130,3 +130,4 @@ To disable a reward section, set it to `{}` or remove it. Example:
 ```yaml
 FirstVote: {}
 ```
+

@@ -66,3 +66,4 @@ This binds the sign to that skull and forces updates to occur at that exact loca
 ### 🔢 Important  
 Signs should be placed **in order** (1 → 5).  
 If not placed sequentially, the heads may **not** update correctly.
+

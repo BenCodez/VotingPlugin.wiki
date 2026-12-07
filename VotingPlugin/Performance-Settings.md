@@ -149,3 +149,4 @@ This is a starting point, not a universal optimum. Features that a server
 actively uses should not be disabled solely for theoretical performance gains.
 Use `/av status`, `/av debug`, server timings, and database metrics to confirm
 whether a change actually helps.
+

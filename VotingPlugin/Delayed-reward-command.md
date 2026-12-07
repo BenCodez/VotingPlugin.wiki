@@ -15,3 +15,4 @@ In this example fly will be enabled with /fly and disable with /fly one hour lat
           Seconds: 0
         Commands:
         - fly %player%
+

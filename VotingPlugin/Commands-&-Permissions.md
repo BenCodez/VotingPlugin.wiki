@@ -687,3 +687,4 @@ to view a specific player's permissions. For another page, use
     /votingpluginproxy voteparty setvotecount (number) - Set current vote party votes
     /votingpluginproxy multiproxystatus
 ```
+

@@ -264,3 +264,4 @@ Common causes:
 - Retry-safe, rate-limit-aware, and extensible
 
 This system is designed to grow without breaking existing configurations.
+

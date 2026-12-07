@@ -196,3 +196,4 @@ Some placeholders take a dynamic segment:
 > 🧠 **Performance tip:**  
 > Use caching (`AUTO` or `SPECIFIC`) for placeholders displayed frequently (like scoreboards).  
 > The `_process` or `_nocache` suffixes should only be used on async operations.
+

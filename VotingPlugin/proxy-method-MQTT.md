@@ -75,3 +75,4 @@ With `BungeeManageTotals: true` (the supported release default), totals are owne
 5. Then send a real/listener-generated vote to test Votifier and public network reachability.
 
 For duplicates, verify unique backend `Server` names, unique MQTT client IDs, `SendVotesToAllServers`, backend `ProcessRewards`, and disabled Votifier forwarding.
+

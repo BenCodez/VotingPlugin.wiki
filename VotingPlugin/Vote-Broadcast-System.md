@@ -229,3 +229,4 @@ The new Vote Broadcast system provides:
 -   Network-wide broadcast scope control
 
 It is designed for both standalone servers and large proxy networks.
+

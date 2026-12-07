@@ -132,3 +132,4 @@ This compact version preserves the older proxy-flow overview. The detailed archi
 ---
 
 *For the release implementation, see [`VotingPluginProxy.java` at tag 7.1.1](https://github.com/BenCodez/VotingPlugin/blob/7.1.1/VotingPlugin/src/main/java/com/bencodez/votingplugin/proxy/VotingPluginProxy.java).*
+
