@@ -35,3 +35,4 @@ Domain - Service site
 * 9minecraftserver.com - 9minecraftserver.com
 * craftvote.com - CraftVote
 * radarmc.org - RadarMC
+* minecraftserverslist.org - minecraftserverslist.org
