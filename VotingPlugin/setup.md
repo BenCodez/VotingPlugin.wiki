@@ -4,6 +4,8 @@
 
 > **Release baseline:** This guide targets VotingPlugin **7.1.1**, released July 23, 2026. The 7.1.1 plugin and proxy artifacts are compiled for **Java 21**.
 
+**Testing 7.2-SNAPSHOT?** Start with the [7.2 upgrade checklist](Upgrade-and-Rollback#preparing-for-72), especially for SQLite or Velocity. After verifying the service names for all intended sites, set `AutoCreateVoteSites: false` in `Config.yml` to stop automatic site creation and its periodic warning. The default remains `true`.
+
 **Upgrading an existing server?** Follow [Upgrading and Rollback](Upgrade-and-Rollback) before replacing JARs or migrating data.
 
 ## 1. Install a vote listener
