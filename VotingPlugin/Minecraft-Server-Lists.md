@@ -36,3 +36,4 @@ Domain - Service site
 * craftvote.com - CraftVote
 * radarmc.org - RadarMC
 * minecraftserverslist.org - minecraftserverslist.org
+* minecraftvote.net - minecraftvote.net
